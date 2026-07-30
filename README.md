@@ -19,10 +19,6 @@
   <code>PyDeck</code>
 </p>
 
-<p align="center">
-  <strong>Academic PGCP-BDA Project — CDAC Noida</strong><br>
-  <strong>Quality status:</strong> 75/75 automated tests passed
-</p>
 
 ---
 
