@@ -1,0 +1,130 @@
+{
+  "source_file": "model_data/03_anaemia/cbc_anaemia_classification_976.csv",
+  "rows": 976,
+  "columns": 9,
+  "class_distribution": {
+    "0": 566,
+    "1": 410
+  },
+  "champion": "extra_trees_tuned",
+  "validation_comparison": [
+    {
+      "accuracy": 0.9846153846153847,
+      "balanced_accuracy": 0.9833800992877185,
+      "macro_f1": 0.9841896164968514,
+      "positive_recall": 0.975609756097561,
+      "roc_auc": 0.9942801640405785,
+      "pr_auc": 0.9909064787959561,
+      "model": "extra_trees_tuned"
+    },
+    {
+      "accuracy": 0.9846153846153847,
+      "balanced_accuracy": 0.9833800992877185,
+      "macro_f1": 0.9841896164968514,
+      "positive_recall": 0.975609756097561,
+      "roc_auc": 0.9933088711418088,
+      "pr_auc": 0.9898406966998411,
+      "model": "random_forest_tuned"
+    },
+    {
+      "accuracy": 0.9794871794871794,
+      "balanced_accuracy": 0.9789553205266566,
+      "macro_f1": 0.9789553205266566,
+      "positive_recall": 0.975609756097561,
+      "roc_auc": 0.9936326354413987,
+      "pr_auc": 0.9910781683042758,
+      "model": "regularized_logistic"
+    },
+    {
+      "accuracy": 0.9794871794871794,
+      "balanced_accuracy": 0.9789553205266566,
+      "macro_f1": 0.9789553205266566,
+      "positive_recall": 0.975609756097561,
+      "roc_auc": 0.9902870710123031,
+      "pr_auc": 0.9795404139107297,
+      "model": "xgboost_tuned"
+    },
+    {
+      "accuracy": 0.9743589743589743,
+      "balanced_accuracy": 0.9745305417655946,
+      "macro_f1": 0.9737373737373738,
+      "positive_recall": 0.975609756097561,
+      "roc_auc": 0.9924454996762356,
+      "pr_auc": 0.9895178093859873,
+      "model": "rbf_svm"
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.9591836734693877,
+    "balanced_accuracy": 0.9614890885750962,
+    "macro_f1": 0.9583333333333333,
+    "positive_recall": 0.975609756097561,
+    "roc_auc": 0.9929396662387677,
+    "pr_auc": 0.9904758421747049
+  },
+  "repeated_cv_mean": {
+    "macro_f1": 0.958364818689515,
+    "balanced_accuracy": 0.959359628295864,
+    "roc_auc": 0.9930349652821168,
+    "recall": 0.959349593495935
+  },
+  "repeated_cv_std": {
+    "macro_f1": 0.009512559374790189,
+    "balanced_accuracy": 0.010320614077482929,
+    "roc_auc": 0.002937070807743978,
+    "recall": 0.021200658228301295
+  },
+  "confusion_matrix": [
+    [
+      108,
+      6
+    ],
+    [
+      2,
+      80
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9818181818181818,
+      "recall": 0.9473684210526315,
+      "f1-score": 0.9642857142857143,
+      "support": 114.0
+    },
+    "1": {
+      "precision": 0.9302325581395349,
+      "recall": 0.975609756097561,
+      "f1-score": 0.9523809523809523,
+      "support": 82.0
+    },
+    "accuracy": 0.9591836734693877,
+    "macro avg": {
+      "precision": 0.9560253699788583,
+      "recall": 0.9614890885750962,
+      "f1-score": 0.9583333333333333,
+      "support": 196.0
+    },
+    "weighted avg": {
+      "precision": 0.9602364412995642,
+      "recall": 0.9591836734693877,
+      "f1-score": 0.9593051506316812,
+      "support": 196.0
+    }
+  },
+  "feature_columns": [
+    "sex",
+    "age_years",
+    "rbc_count",
+    "pcv_hct_percent",
+    "mcv_fl",
+    "mch_pg",
+    "mchc_g_dl",
+    "mentzer_index",
+    "hct_per_rbc",
+    "mch_mchc_ratio"
+  ],
+  "excluded_features": [
+    "haemoglobin_g_dl"
+  ],
+  "selection_protocol": "Validation model selection; untouched test once."
+}

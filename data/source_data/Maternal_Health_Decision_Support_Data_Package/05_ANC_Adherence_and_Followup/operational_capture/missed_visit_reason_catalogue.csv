@@ -1,0 +1,14 @@
+﻿reason_code,display_label
+TRANSPORT_UNAVAILABLE,Transport unavailable
+FARE_UNAFFORDABLE,Travel fare unaffordable
+CHILDCARE,Childcare responsibility
+HOUSEHOLD_WORK,Household responsibilities
+DAILY_WAGE_LOSS,Daily-wage or work loss
+NO_COMPANION,No accompanying person
+REMINDER_NOT_RECEIVED,Reminder not received or acknowledged
+PATIENT_UNWELL,Patient unwell
+MIGRATION_TRAVEL,Travelled or migrated temporarily
+WEATHER_ROAD,Weather or road disruption
+FACILITY_WAIT,Expected long waiting time
+FORGOT,Forgot appointment
+OTHER,Other reported reason

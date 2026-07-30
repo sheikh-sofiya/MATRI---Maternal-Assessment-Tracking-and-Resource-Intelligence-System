@@ -1,0 +1,6 @@
+﻿rule_id,condition,action,source_basis
+ER001,"Current convulsion, seizure or unconsciousness",Immediate emergency referral; do not wait for ML prediction,Maternal and Newborn Health Toolkit danger signs
+ER002,Current vaginal bleeding during pregnancy,Urgent obstetric assessment and suitable facility referral,Maternal and Newborn Health Toolkit danger signs
+ER003,Severe headache or blurred vision with markedly raised blood pressure,Urgent high-risk pregnancy assessment,PMSMA and maternal danger-sign guidance
+ER004,"Severe abdominal pain with bleeding, shock symptoms or reduced fetal movement",Emergency referral,Maternal emergency assessment guidance
+ER005,"Very low haemoglobin with breathlessness, fainting or cardiac symptoms",Urgent clinician review and referral,Anaemia screening and referral principles

@@ -1,0 +1,16 @@
+SQLite integrity: ok
+Foreign-key issues: 0
+beneficiaries: 180
+field_workers: 15
+health_officials: 12
+hospitals: 173
+vital_readings: 540
+anc_visits: 395
+lab_reports: 180
+model_assessments: 180
+scheme_applications: 900
+scheme_documents: 1
+notifications: 232
+emergency_cases: 7
+patient_resources: 377
+Excluded demo identity matches: 0

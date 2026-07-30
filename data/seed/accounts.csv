@@ -1,0 +1,33 @@
+username,password,role,entity_id,full_name
+sita,Sita@123,beneficiary,BEN00011,Sita Devi
+asha.sunita,Asha@123,field_worker,FW015,Sunita Sharma
+dr.rajesh,Doctor@123,health_official,HO011,Dr. Rajesh Kumar
+asha.fw001,Asha@123,field_worker,FW001,Komal Sharma
+asha.fw002,Asha@123,field_worker,FW002,Sangeeta Das
+asha.fw003,Asha@123,field_worker,FW003,Nisha Das
+asha.fw004,Asha@123,field_worker,FW004,Komal Ansari
+asha.fw005,Asha@123,field_worker,FW005,Mamata Mandal
+asha.fw006,Asha@123,field_worker,FW006,Savita Verma
+asha.fw007,Asha@123,field_worker,FW007,Deepa Mandal
+asha.fw008,Asha@123,field_worker,FW008,Deepa Khan
+asha.fw009,Asha@123,field_worker,FW009,Farida Das
+asha.fw010,Asha@123,field_worker,FW010,Sunita Devi
+asha.fw011,Asha@123,field_worker,FW011,Anita Singh
+asha.fw012,Asha@123,field_worker,FW012,Nisha Devi
+asha.fw013,Asha@123,field_worker,FW013,Deepa Sahu
+asha.fw014,Asha@123,field_worker,FW014,Heena Verma
+official.ho001,Doctor@123,health_official,HO001,Dr. Rupa Yadav
+official.ho002,Doctor@123,health_official,HO002,Dr. Meena Singh
+official.ho003,Doctor@123,health_official,HO003,Dr. Sangeeta Mandal
+official.ho004,Doctor@123,health_official,HO004,Dr. Shabnam Begum
+official.ho005,Doctor@123,health_official,HO005,Dr. Asha Sahu
+official.ho006,Doctor@123,health_official,HO006,Dr. Rukmini Patel
+official.ho007,Doctor@123,health_official,HO007,Dr. Meena Das
+official.ho008,Doctor@123,health_official,HO008,Dr. Rani Ansari
+official.ho009,Doctor@123,health_official,HO009,Dr. Komal Singh
+official.ho010,Doctor@123,health_official,HO010,Dr. Rupa Bai
+official.ho012,Doctor@123,health_official,HO012,Dr. Neha Patil
+ben00015,Patient@123,beneficiary,BEN00015,Shabnam Khan
+ben00026,Patient@123,beneficiary,BEN00026,Farida Devi
+ben00030,Patient@123,beneficiary,BEN00030,Meena Begum
+ben00041,Patient@123,beneficiary,BEN00041,Kavita Meena

@@ -1,0 +1,9 @@
+imported ui.styles
+imported ui.components
+imported ui.location_capture
+imported ui.auth_ui
+imported ui.beneficiary_ui
+imported ui.field_worker_ui
+imported ui.health_official_ui
+imported app
+UI_IMPORT_SMOKE_OK

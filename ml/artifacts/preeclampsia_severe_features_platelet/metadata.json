@@ -1,0 +1,103 @@
+{
+  "task": "preeclampsia_severe_features_platelet",
+  "source_file": "/mnt/data/_decision_package/Maternal_Health_Decision_Support_Data_Package/02_Complication_Screening/Preeclampsia/real_reference/platelet_severity_reference.csv",
+  "data_class": "REAL_REFERENCE",
+  "rows": 174,
+  "features": [
+    "age_years",
+    "parity",
+    "gestational_week",
+    "ast_sgot_u_l",
+    "alt_sgpt_u_l",
+    "bun_mg_dl",
+    "serum_creatinine_mg_dl",
+    "platelet_count_10e9_l",
+    "plateletcrit_percent",
+    "mean_platelet_volume_fl",
+    "platelet_distribution_width",
+    "platelet_large_cell_ratio_percent",
+    "ast_alt_ratio",
+    "bun_creatinine_ratio",
+    "platelet_mass_proxy",
+    "platelet_size_dispersion"
+  ],
+  "target": "severe_features_label",
+  "class_names": [
+    "0",
+    "1"
+  ],
+  "class_distribution": {
+    "1": 87,
+    "0": 87
+  },
+  "unique_feature_profiles": 174,
+  "duplicate_profile_rows": 0,
+  "split_strategy": "StratifiedGroupKFold; identical feature profiles kept in one fold",
+  "train_rows": 139,
+  "test_rows": 35,
+  "primary_scoring": "average_precision",
+  "champion_model": "ExtraTrees",
+  "champion_cv_score": 0.9335946919087675,
+  "champion_test_metrics": {
+    "accuracy": 0.8571428571428571,
+    "balanced_accuracy": 0.857843137254902,
+    "macro_f1": 0.8571428571428571,
+    "weighted_f1": 0.8571428571428571,
+    "macro_recall": 0.857843137254902,
+    "log_loss": 0.3302668908767549,
+    "confusion_matrix": [
+      [
+        15,
+        2
+      ],
+      [
+        3,
+        15
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8823529411764706,
+        "f1-score": 0.8571428571428571,
+        "support": 17.0
+      },
+      "1": {
+        "precision": 0.8823529411764706,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8571428571428571,
+        "support": 18.0
+      },
+      "accuracy": 0.8571428571428571,
+      "macro avg": {
+        "precision": 0.857843137254902,
+        "recall": 0.857843137254902,
+        "f1-score": 0.8571428571428571,
+        "support": 35.0
+      },
+      "weighted avg": {
+        "precision": 0.8585434173669468,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8571428571428571,
+        "support": 35.0
+      }
+    },
+    "precision_positive": 0.8823529411764706,
+    "recall_positive": 0.8333333333333334,
+    "f1_positive": 0.8571428571428571,
+    "roc_auc": 0.957516339869281,
+    "pr_auc": 0.9673120089786758,
+    "brier_score": 0.09716724349437306
+  },
+  "champion_params": {
+    "model__n_estimators": 350,
+    "model__min_samples_leaf": 4,
+    "model__max_features": 0.7,
+    "model__max_depth": 5
+  },
+  "leakage_exclusions": [
+    "record_id",
+    "delivery_method"
+  ],
+  "limitation": "Only 174 records; delivery method excluded because it may occur after severity assessment."
+}

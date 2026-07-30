@@ -1,0 +1,15 @@
+﻿food_name,food_group,main_nutrient_focus,diet_type,region_scope
+Lentils,Pulse,"Protein, iron, folate",Vegetarian,All India
+Chickpeas,Pulse,Protein and iron,Vegetarian,All India
+Green leafy vegetables,Vegetable,Iron and folate,Vegetarian,Use locally available varieties
+Ragi,Cereal/Millet,Calcium and energy,Vegetarian,Common in several Indian regions
+Sesame seeds,Oilseed,Calcium and iron,Vegetarian,All India
+Milk,Dairy,Calcium and protein,Vegetarian,All India
+Curd,Dairy,Calcium and protein,Vegetarian,All India
+Paneer,Dairy,Protein and calcium,Vegetarian,All India
+Groundnuts,Nut/Legume,Protein and energy,Vegetarian,All India
+Soybean,Legume,Protein,Vegetarian,Where locally available
+Seasonal fruits,Fruit,Vitamin C and dietary variety,Vegetarian,Use local seasonal options
+Egg,Animal food,Protein and micronutrients,Non-vegetarian/Ovo-vegetarian,Where acceptable
+Fish,Animal food,Protein and micronutrients,Non-vegetarian,Coastal and local availability
+Chicken,Animal food,Protein and iron,Non-vegetarian,Where acceptable

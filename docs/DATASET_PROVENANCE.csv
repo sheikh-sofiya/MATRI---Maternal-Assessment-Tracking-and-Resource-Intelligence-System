@@ -1,0 +1,12 @@
+module,file,rows,source_basis,pipeline_type,data_use_note
+Overall maternal-risk screening,nfhs5_maternal_risk_complete_cases_8930.csv,8930,Uploaded NFHS-5-derived complete-case maternal records,ML,"All supplied model-ready rows preserved; label is a screening level, not a clinical diagnosis."
+Preeclampsia severe-feature screening,platelet_preeclampsia_severity_study_174.csv,174,Uploaded platelet-index preeclampsia study,ML,Small independent study; repeated CV and untouched test reported.
+Anaemia CBC-pattern screening,cbc_anaemia_classification_976.csv,976,Uploaded CBC anaemia dataset,ML,Haemoglobin removed from model inputs to avoid direct label leakage.
+ANC attendance support,bdhs_anc_attendance_3839.csv,3839,Uploaded Bangladesh DHS ANC dataset,ML,Survey cluster V001 separated across train/validation/test; target-derived fields removed.
+Hypertensive cardiac pattern,hypertensive_pregnancy_cardiac_study_100.csv,100,Uploaded small hypertensive-pregnancy cardiac study,Exploratory ML,Not used alone for clinical escalation.
+Eclampsia danger-sign screening,eclampsia_warning_screening_149864.csv,149864,Uploaded real-derived operational screening table,Rules,Full row coverage; rule replay is not clinical accuracy.
+Antepartum haemorrhage screening,aph_warning_screening_91495.csv,91495,Uploaded real-derived operational screening table,Rules,Full row coverage.
+Postpartum haemorrhage screening,pph_risk_screening_69831.csv,69831,Uploaded real-derived operational screening table,Rules,Full row coverage.
+Nutrition/resource recommendation,nutrition_resource_recommendations_27220.csv,27220,Uploaded NFHS/food-guideline-derived recommendation table,Rules,Rule-engine label normalized to a neutral name; no rows removed.
+Government scheme screening,scheme_eligibility_screening_28408.csv,28408,Uploaded NFHS/profile-derived scheme screening plus official guideline rules,Rules,Engine-label field normalized to a neutral name; no rows removed.
+Hospital directory,verified_hospital_directory.csv,30273,Uploaded hospital directory,Geospatial reference,Only available verified contacts are shown; no phone numbers invented.

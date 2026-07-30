@@ -1,0 +1,9 @@
+Hospital directory cleaning summary
+
+Raw rows: 30,273
+Rows with valid coordinates, recognised state, non-empty district and hospital name: 10827
+Rows with a usable primary contact: 812
+Rows flagged with obstetric-related text: 864
+
+The flags are text-derived and must be verified before emergency use.
+OpenStreetMap routing can calculate travel time, but capability and phone details should come from a verified administrative directory.

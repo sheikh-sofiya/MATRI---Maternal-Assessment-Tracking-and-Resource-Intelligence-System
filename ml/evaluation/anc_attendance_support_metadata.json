@@ -1,0 +1,67 @@
+{
+  "source_file": "model_data/04_anc_adherence/bdhs_anc_attendance_3839.csv",
+  "rows": 3839,
+  "features": 26,
+  "target_distribution": {
+    "1": 2357,
+    "0": 1482
+  },
+  "group_split": "Survey cluster V001 separated across train, validation and test",
+  "leakage_removed": [
+    "CASEID",
+    "ANC_skilled",
+    "Skilled_4_ANC",
+    "Skilled_8_ANC",
+    "V005",
+    "Sampling_Weight",
+    "V001"
+  ],
+  "champion": "ensemble_lr_0.35_xgb_0.65",
+  "threshold": 0.27719513761329595,
+  "test_metrics": {
+    "accuracy": 0.6590604026845638,
+    "balanced_accuracy": 0.6047687108252564,
+    "macro_f1": 0.5893232286403806,
+    "positive_recall": 0.908883826879271,
+    "roc_auc": 0.7435645480667591,
+    "pr_auc": 0.8243297074179399
+  },
+  "confusion_matrix": [
+    [
+      92,
+      214
+    ],
+    [
+      40,
+      399
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.696969696969697,
+      "recall": 0.3006535947712418,
+      "f1-score": 0.4200913242009132,
+      "support": 306.0
+    },
+    "1": {
+      "precision": 0.6508972267536705,
+      "recall": 0.908883826879271,
+      "f1-score": 0.7585551330798479,
+      "support": 439.0
+    },
+    "accuracy": 0.6590604026845638,
+    "macro avg": {
+      "precision": 0.6739334618616837,
+      "recall": 0.6047687108252564,
+      "f1-score": 0.5893232286403806,
+      "support": 745.0
+    },
+    "weighted avg": {
+      "precision": 0.6698209527752866,
+      "recall": 0.6590604026845638,
+      "f1-score": 0.6195350988289029,
+      "support": 745.0
+    }
+  },
+  "selection_protocol": "No test-set tuning: weights/threshold frozen from validation before final test."
+}

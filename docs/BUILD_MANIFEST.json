@@ -1,0 +1,90 @@
+{
+  "project": "MATRI - Maternal Assessment and Tracking Resource Intelligence",
+  "version": "5.1 Final Corrected Realistic Release",
+  "built_at_utc": "2026-07-30T04:20:51.806617+00:00",
+  "roles": [
+    "Beneficiary",
+    "Field Worker / ASHA Worker",
+    "Health Official"
+  ],
+  "primary_pages_per_role": 2,
+  "file_count_hashed": 240,
+  "total_hashed_size_bytes": 137247095,
+  "database_counts": {
+    "beneficiaries": 180,
+    "field_workers": 15,
+    "health_officials": 12,
+    "hospitals": 173,
+    "vital_readings": 540,
+    "anc_visits": 395,
+    "lab_reports": 180,
+    "model_assessments": 180,
+    "scheme_applications": 900,
+    "notifications": 232,
+    "emergency_cases": 7,
+    "patient_resources": 377,
+    "scheme_documents": 1
+  },
+  "models": [
+    {
+      "module": "Overall maternal risk",
+      "champion": "Tuned Random Forest",
+      "rows": 451,
+      "attributes": 10,
+      "macro_f1": 0.7072,
+      "roc_auc": 0.8324
+    },
+    {
+      "module": "Preeclampsia severe-feature screening",
+      "champion": "Tuned Extra Trees",
+      "rows": 174,
+      "attributes": 16,
+      "macro_f1": 0.8571,
+      "roc_auc": 0.9575
+    },
+    {
+      "module": "Anaemia CBC-pattern screening",
+      "champion": "RBF-SVM",
+      "rows": 284,
+      "attributes": 9,
+      "macro_f1": 0.9434,
+      "roc_auc": 0.9956
+    },
+    {
+      "module": "ANC inadequate-visit support",
+      "champion": "Calibrated 90% XGBoost + 10% Ridge Logistic ensemble",
+      "rows": 3839,
+      "attributes": 38,
+      "macro_f1": 0.6701,
+      "roc_auc": 0.7512,
+      "pr_auc": 0.8384,
+      "recall": 0.728
+    },
+    {
+      "module": "Hypertensive cardiac research pattern",
+      "champion": "Regularized Logistic Regression + SelectKBest",
+      "rows": 100,
+      "input_attributes": 11,
+      "selected_attributes": 8,
+      "macro_f1": 0.8677,
+      "roc_auc": 0.9287,
+      "pr_auc": 0.9469
+    }
+  ],
+  "verification": {
+    "automated_tests": "15/15 passed",
+    "python_compileall": "passed",
+    "ui_import_smoke": "passed after final corrections",
+    "internal_import_contract": "passed",
+    "sqlite_integrity": "ok",
+    "foreign_key_issues": 0,
+    "report_docx_visual_qa": "25 A4 pages rendered and reviewed",
+    "one_page_pdf_visual_qa": "1 A4 landscape page rendered and reviewed",
+    "live_streamlit_browser_test": "not run in artifact container; local acceptance checklist included"
+  },
+  "final_deliverables": [
+    "docs/final_submission/MATRI_CDAC_NOIDA_PGCP_BDA_Project_Report.docx",
+    "docs/final_submission/MATRI_CDAC_NOIDA_PGCP_BDA_Project_Report.pdf",
+    "docs/final_submission/MATRI_One_Page_Faculty_Explanation.pdf"
+  ]
+}

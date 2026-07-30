@@ -1,0 +1,4 @@
+﻿dataset,algorithm,accuracy,macro_f1,macro_recall,clinical_validation
+source_grounded_synthetic_holdout,LogisticRegression,0.6827,0.6425,0.6807,No
+source_grounded_synthetic_holdout,RandomForest,0.7733,0.7469,0.7413,No
+source_grounded_synthetic_holdout,ExtraTrees,0.7299,0.6845,0.7198,No

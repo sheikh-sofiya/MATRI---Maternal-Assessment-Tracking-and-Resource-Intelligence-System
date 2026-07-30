@@ -1,0 +1,13 @@
+integrity_check: ok
+foreign_key_violations: 0
+beneficiaries 180
+field_workers 15
+health_officials 12
+hospitals 173
+vital_readings 1080
+lab_reports 720
+model_assessments 720
+anc_visits 395
+scheme_applications 900
+tasks 90
+notifications 407

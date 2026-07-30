@@ -1,0 +1,43 @@
+{
+  "anc": {
+    "Age_gap_in_year": 0,
+    "Division": 5,
+    "Place_residence": 0,
+    "Religion": 1,
+    "Mothers_Edu": 3,
+    "Birth_order": 2,
+    "Wealth_index": 0,
+    "BMI": "1",
+    "Media_Exposed": 1,
+    "Employment": 1,
+    "Internet_Use": "0",
+    "Migration": 0,
+    "Wanted_pregnancy": 0,
+    "Number_children": 2,
+    "Sex_HH": 1,
+    "Family_size": 1,
+    "Age_gap": 0,
+    "Mothers_age_last_birth": 2,
+    "marital_Status": 1,
+    "Husbands_occupation": 1,
+    "Husband_Edu": 3,
+    "Specialized_ANC": 1,
+    "Desire_child": 0,
+    "Newspaper": 0,
+    "Radio": 0,
+    "TV": 1
+  },
+  "cardiac": {
+    "age_years": 25,
+    "parity_group": "primi",
+    "body_surface_area_m2": 1.7,
+    "pulse_rate_bpm": 84,
+    "cardiac_index": 3.0,
+    "left_ventricular_mass_index": 60,
+    "interventricular_septal_thickness": 0.7,
+    "lv_posterior_wall_thickness": 0.8,
+    "ejection_fraction_percent": 67,
+    "fractional_shortening_percent": 33,
+    "e_a_ratio": 1.25
+  }
+}

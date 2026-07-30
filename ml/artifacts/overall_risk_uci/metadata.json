@@ -1,0 +1,107 @@
+{
+  "task": "overall_risk_uci",
+  "source_file": "/mnt/data/_decision_package/Maternal_Health_Decision_Support_Data_Package/01_Risk_Prediction/real_reference/uci_maternal_risk_reference.csv",
+  "data_class": "REAL_REFERENCE",
+  "rows": 451,
+  "features": [
+    "age_years",
+    "systolic_bp_mmhg",
+    "diastolic_bp_mmhg",
+    "blood_sugar_source_units",
+    "body_temperature_f",
+    "heart_rate_bpm",
+    "pulse_pressure_mmhg",
+    "mean_arterial_pressure_mmhg",
+    "body_temperature_c",
+    "shock_index"
+  ],
+  "target": "risk_level",
+  "class_names": [
+    "High Risk",
+    "Low Risk",
+    "Mid Risk"
+  ],
+  "class_distribution": {
+    "Low Risk": 233,
+    "High Risk": 112,
+    "Mid Risk": 106
+  },
+  "unique_feature_profiles": 415,
+  "duplicate_profile_rows": 71,
+  "split_strategy": "StratifiedGroupKFold; identical feature profiles kept in one fold",
+  "train_rows": 361,
+  "test_rows": 90,
+  "primary_scoring": "f1_macro",
+  "champion_model": "RandomForest",
+  "champion_cv_score": 0.6251441292561525,
+  "champion_test_metrics": {
+    "accuracy": 0.7555555555555555,
+    "balanced_accuracy": 0.7056430567068865,
+    "macro_f1": 0.7071957671957673,
+    "weighted_f1": 0.7413086419753085,
+    "macro_recall": 0.7056430567068865,
+    "log_loss": 0.6513106809811422,
+    "confusion_matrix": [
+      [
+        19,
+        2,
+        1
+      ],
+      [
+        1,
+        41,
+        5
+      ],
+      [
+        3,
+        10,
+        8
+      ]
+    ],
+    "classification_report": {
+      "High Risk": {
+        "precision": 0.8260869565217391,
+        "recall": 0.8636363636363636,
+        "f1-score": 0.8444444444444444,
+        "support": 22.0
+      },
+      "Low Risk": {
+        "precision": 0.7735849056603774,
+        "recall": 0.8723404255319149,
+        "f1-score": 0.82,
+        "support": 47.0
+      },
+      "Mid Risk": {
+        "precision": 0.5714285714285714,
+        "recall": 0.38095238095238093,
+        "f1-score": 0.45714285714285713,
+        "support": 21.0
+      },
+      "accuracy": 0.7555555555555555,
+      "macro avg": {
+        "precision": 0.7237001445368959,
+        "recall": 0.7056430567068865,
+        "f1-score": 0.7071957671957673,
+        "support": 90.0
+      },
+      "weighted avg": {
+        "precision": 0.7392489289946221,
+        "recall": 0.7555555555555555,
+        "f1-score": 0.7413086419753085,
+        "support": 90.0
+      }
+    },
+    "roc_auc_macro_ovr": 0.8323533385122156,
+    "pr_auc_macro": 0.7301528642605585
+  },
+  "champion_params": {
+    "model__n_estimators": 350,
+    "model__min_samples_leaf": 4,
+    "model__max_features": 0.7,
+    "model__max_depth": 5
+  },
+  "leakage_exclusions": [
+    "record_id"
+  ],
+  "limitation": "Small UCI benchmark; identical profiles may have conflicting labels; external clinical validation required."
+}

@@ -1,0 +1,101 @@
+inventory_id,facility_id,state,district,resource_name,available_quantity,reorder_level,stock_status,record_origin,required_quantity,unit,last_updated
+FAC006961_IRO,FAC006961,Kerala,Palakkad,Iron Folic Acid Tablets,105,50,Available,simulated_demo,79.0,tablets,2026-07-29T09:00:00
+FAC006961_CAL,FAC006961,Kerala,Palakkad,Calcium Tablets,367,25,Available,simulated_demo,275.0,tablets,2026-07-29T09:00:00
+FAC006961_HB,FAC006961,Kerala,Palakkad,Hb Testing Kits,487,50,Available,simulated_demo,365.0,kits,2026-07-29T09:00:00
+FAC006961_URI,FAC006961,Kerala,Palakkad,Urine Test Strips,348,50,Available,simulated_demo,261.0,strips,2026-07-29T09:00:00
+FAC006961_NUT,FAC006961,Kerala,Palakkad,Nutrition Kits,441,100,Available,simulated_demo,331.0,kits,2026-07-29T09:00:00
+FAC007765_IRO,FAC007765,Madhya Pradesh,Sagar,Iron Folic Acid Tablets,375,100,Available,simulated_demo,281.0,tablets,2026-07-29T09:00:00
+FAC007765_CAL,FAC007765,Madhya Pradesh,Sagar,Calcium Tablets,148,100,Available,simulated_demo,111.0,tablets,2026-07-29T09:00:00
+FAC007765_HB,FAC007765,Madhya Pradesh,Sagar,Hb Testing Kits,6,50,Low Stock,simulated_demo,100.0,kits,2026-07-29T09:00:00
+FAC007765_URI,FAC007765,Madhya Pradesh,Sagar,Urine Test Strips,53,25,Available,simulated_demo,40.0,strips,2026-07-29T09:00:00
+FAC007765_NUT,FAC007765,Madhya Pradesh,Sagar,Nutrition Kits,463,100,Available,simulated_demo,347.0,kits,2026-07-29T09:00:00
+FAC006246_IRO,FAC006246,Karnataka,Mandya,Iron Folic Acid Tablets,129,25,Available,simulated_demo,97.0,tablets,2026-07-29T09:00:00
+FAC006246_CAL,FAC006246,Karnataka,Mandya,Calcium Tablets,224,50,Available,simulated_demo,168.0,tablets,2026-07-29T09:00:00
+FAC006246_HB,FAC006246,Karnataka,Mandya,Hb Testing Kits,257,25,Available,simulated_demo,193.0,kits,2026-07-29T09:00:00
+FAC006246_URI,FAC006246,Karnataka,Mandya,Urine Test Strips,387,100,Available,simulated_demo,290.0,strips,2026-07-29T09:00:00
+FAC006246_NUT,FAC006246,Karnataka,Mandya,Nutrition Kits,141,100,Available,simulated_demo,106.0,kits,2026-07-29T09:00:00
+FAC003317_IRO,FAC003317,Gujarat,Vadodara,Iron Folic Acid Tablets,18,100,Low Stock,simulated_demo,150.0,tablets,2026-07-29T09:00:00
+FAC003317_CAL,FAC003317,Gujarat,Vadodara,Calcium Tablets,320,50,Available,simulated_demo,240.0,tablets,2026-07-29T09:00:00
+FAC003317_HB,FAC003317,Gujarat,Vadodara,Hb Testing Kits,144,50,Available,simulated_demo,108.0,kits,2026-07-29T09:00:00
+FAC003317_URI,FAC003317,Gujarat,Vadodara,Urine Test Strips,93,50,Available,simulated_demo,70.0,strips,2026-07-29T09:00:00
+FAC003317_NUT,FAC003317,Gujarat,Vadodara,Nutrition Kits,468,25,Available,simulated_demo,351.0,kits,2026-07-29T09:00:00
+FAC004710_IRO,FAC004710,Himachal Pradesh,Shimla,Iron Folic Acid Tablets,345,25,Available,simulated_demo,259.0,tablets,2026-07-29T09:00:00
+FAC004710_CAL,FAC004710,Himachal Pradesh,Shimla,Calcium Tablets,478,25,Available,simulated_demo,358.0,tablets,2026-07-29T09:00:00
+FAC004710_HB,FAC004710,Himachal Pradesh,Shimla,Hb Testing Kits,59,50,Available,simulated_demo,50.0,kits,2026-07-29T09:00:00
+FAC004710_URI,FAC004710,Himachal Pradesh,Shimla,Urine Test Strips,416,100,Available,simulated_demo,312.0,strips,2026-07-29T09:00:00
+FAC004710_NUT,FAC004710,Himachal Pradesh,Shimla,Nutrition Kits,478,25,Available,simulated_demo,358.0,kits,2026-07-29T09:00:00
+FAC003931_IRO,FAC003931,Haryana,Gurgaon,Iron Folic Acid Tablets,334,100,Available,simulated_demo,250.0,tablets,2026-07-29T09:00:00
+FAC003931_CAL,FAC003931,Haryana,Gurgaon,Calcium Tablets,280,100,Available,simulated_demo,210.0,tablets,2026-07-29T09:00:00
+FAC003931_HB,FAC003931,Haryana,Gurgaon,Hb Testing Kits,289,25,Available,simulated_demo,217.0,kits,2026-07-29T09:00:00
+FAC003931_URI,FAC003931,Haryana,Gurgaon,Urine Test Strips,365,50,Available,simulated_demo,274.0,strips,2026-07-29T09:00:00
+FAC003931_NUT,FAC003931,Haryana,Gurgaon,Nutrition Kits,468,25,Available,simulated_demo,351.0,kits,2026-07-29T09:00:00
+FAC002831_IRO,FAC002831,Gujarat,Mahesana,Iron Folic Acid Tablets,88,50,Available,simulated_demo,66.0,tablets,2026-07-29T09:00:00
+FAC002831_CAL,FAC002831,Gujarat,Mahesana,Calcium Tablets,62,50,Available,simulated_demo,50.0,tablets,2026-07-29T09:00:00
+FAC002831_HB,FAC002831,Gujarat,Mahesana,Hb Testing Kits,95,100,Low Stock,simulated_demo,150.0,kits,2026-07-29T09:00:00
+FAC002831_URI,FAC002831,Gujarat,Mahesana,Urine Test Strips,237,100,Available,simulated_demo,178.0,strips,2026-07-29T09:00:00
+FAC002831_NUT,FAC002831,Gujarat,Mahesana,Nutrition Kits,166,100,Available,simulated_demo,124.0,kits,2026-07-29T09:00:00
+FAC003053_IRO,FAC003053,Gujarat,Rajkot,Iron Folic Acid Tablets,282,100,Available,simulated_demo,212.0,tablets,2026-07-29T09:00:00
+FAC003053_CAL,FAC003053,Gujarat,Rajkot,Calcium Tablets,362,50,Available,simulated_demo,272.0,tablets,2026-07-29T09:00:00
+FAC003053_HB,FAC003053,Gujarat,Rajkot,Hb Testing Kits,452,100,Available,simulated_demo,339.0,kits,2026-07-29T09:00:00
+FAC003053_URI,FAC003053,Gujarat,Rajkot,Urine Test Strips,478,25,Available,simulated_demo,358.0,strips,2026-07-29T09:00:00
+FAC003053_NUT,FAC003053,Gujarat,Rajkot,Nutrition Kits,500,50,Available,simulated_demo,375.0,kits,2026-07-29T09:00:00
+FAC003719_IRO,FAC003719,Haryana,Faridabad,Iron Folic Acid Tablets,467,50,Available,simulated_demo,350.0,tablets,2026-07-29T09:00:00
+FAC003719_CAL,FAC003719,Haryana,Faridabad,Calcium Tablets,392,50,Available,simulated_demo,294.0,tablets,2026-07-29T09:00:00
+FAC003719_HB,FAC003719,Haryana,Faridabad,Hb Testing Kits,428,25,Available,simulated_demo,321.0,kits,2026-07-29T09:00:00
+FAC003719_URI,FAC003719,Haryana,Faridabad,Urine Test Strips,333,100,Available,simulated_demo,250.0,strips,2026-07-29T09:00:00
+FAC003719_NUT,FAC003719,Haryana,Faridabad,Nutrition Kits,307,50,Available,simulated_demo,230.0,kits,2026-07-29T09:00:00
+FAC004613_IRO,FAC004613,Himachal Pradesh,Kinnaur,Iron Folic Acid Tablets,109,25,Available,simulated_demo,82.0,tablets,2026-07-29T09:00:00
+FAC004613_CAL,FAC004613,Himachal Pradesh,Kinnaur,Calcium Tablets,206,25,Available,simulated_demo,154.0,tablets,2026-07-29T09:00:00
+FAC004613_HB,FAC004613,Himachal Pradesh,Kinnaur,Hb Testing Kits,367,50,Available,simulated_demo,275.0,kits,2026-07-29T09:00:00
+FAC004613_URI,FAC004613,Himachal Pradesh,Kinnaur,Urine Test Strips,81,100,Low Stock,simulated_demo,150.0,strips,2026-07-29T09:00:00
+FAC004613_NUT,FAC004613,Himachal Pradesh,Kinnaur,Nutrition Kits,99,25,Available,simulated_demo,74.0,kits,2026-07-29T09:00:00
+FAC008469_IRO,FAC008469,Maharashtra,Mumbai,Iron Folic Acid Tablets,287,50,Available,simulated_demo,215.0,tablets,2026-07-29T09:00:00
+FAC008469_CAL,FAC008469,Maharashtra,Mumbai,Calcium Tablets,345,100,Available,simulated_demo,259.0,tablets,2026-07-29T09:00:00
+FAC008469_HB,FAC008469,Maharashtra,Mumbai,Hb Testing Kits,472,50,Available,simulated_demo,354.0,kits,2026-07-29T09:00:00
+FAC008469_URI,FAC008469,Maharashtra,Mumbai,Urine Test Strips,116,25,Available,simulated_demo,87.0,strips,2026-07-29T09:00:00
+FAC008469_NUT,FAC008469,Maharashtra,Mumbai,Nutrition Kits,416,100,Available,simulated_demo,312.0,kits,2026-07-29T09:00:00
+FAC002176_IRO,FAC002176,Gujarat,Ahmedabad,Iron Folic Acid Tablets,485,25,Available,simulated_demo,364.0,tablets,2026-07-29T09:00:00
+FAC002176_CAL,FAC002176,Gujarat,Ahmedabad,Calcium Tablets,370,25,Available,simulated_demo,278.0,tablets,2026-07-29T09:00:00
+FAC002176_HB,FAC002176,Gujarat,Ahmedabad,Hb Testing Kits,298,50,Available,simulated_demo,224.0,kits,2026-07-29T09:00:00
+FAC002176_URI,FAC002176,Gujarat,Ahmedabad,Urine Test Strips,30,100,Low Stock,simulated_demo,150.0,strips,2026-07-29T09:00:00
+FAC002176_NUT,FAC002176,Gujarat,Ahmedabad,Nutrition Kits,60,25,Available,simulated_demo,45.0,kits,2026-07-29T09:00:00
+FAC007499_IRO,FAC007499,Madhya Pradesh,Indore,Iron Folic Acid Tablets,329,100,Available,simulated_demo,247.0,tablets,2026-07-29T09:00:00
+FAC007499_CAL,FAC007499,Madhya Pradesh,Indore,Calcium Tablets,260,50,Available,simulated_demo,195.0,tablets,2026-07-29T09:00:00
+FAC007499_HB,FAC007499,Madhya Pradesh,Indore,Hb Testing Kits,182,100,Available,simulated_demo,136.0,kits,2026-07-29T09:00:00
+FAC007499_URI,FAC007499,Madhya Pradesh,Indore,Urine Test Strips,165,25,Available,simulated_demo,124.0,strips,2026-07-29T09:00:00
+FAC007499_NUT,FAC007499,Madhya Pradesh,Indore,Nutrition Kits,19,100,Low Stock,simulated_demo,150.0,kits,2026-07-29T09:00:00
+FAC005250_IRO,FAC005250,Karnataka,Belagavi,Iron Folic Acid Tablets,43,25,Available,simulated_demo,32.0,tablets,2026-07-29T09:00:00
+FAC005250_CAL,FAC005250,Karnataka,Belagavi,Calcium Tablets,38,100,Low Stock,simulated_demo,150.0,tablets,2026-07-29T09:00:00
+FAC005250_HB,FAC005250,Karnataka,Belagavi,Hb Testing Kits,277,100,Available,simulated_demo,208.0,kits,2026-07-29T09:00:00
+FAC005250_URI,FAC005250,Karnataka,Belagavi,Urine Test Strips,341,100,Available,simulated_demo,256.0,strips,2026-07-29T09:00:00
+FAC005250_NUT,FAC005250,Karnataka,Belagavi,Nutrition Kits,267,100,Available,simulated_demo,200.0,kits,2026-07-29T09:00:00
+FAC009390_IRO,FAC009390,Maharashtra,Mumbai,Iron Folic Acid Tablets,323,25,Available,simulated_demo,242.0,tablets,2026-07-29T09:00:00
+FAC009390_CAL,FAC009390,Maharashtra,Mumbai,Calcium Tablets,136,25,Available,simulated_demo,102.0,tablets,2026-07-29T09:00:00
+FAC009390_HB,FAC009390,Maharashtra,Mumbai,Hb Testing Kits,68,50,Available,simulated_demo,51.0,kits,2026-07-29T09:00:00
+FAC009390_URI,FAC009390,Maharashtra,Mumbai,Urine Test Strips,55,25,Available,simulated_demo,41.0,strips,2026-07-29T09:00:00
+FAC009390_NUT,FAC009390,Maharashtra,Mumbai,Nutrition Kits,290,25,Available,simulated_demo,218.0,kits,2026-07-29T09:00:00
+FAC005309_IRO,FAC005309,Karnataka,Ballari,Iron Folic Acid Tablets,287,25,Available,simulated_demo,215.0,tablets,2026-07-29T09:00:00
+FAC005309_CAL,FAC005309,Karnataka,Ballari,Calcium Tablets,173,25,Available,simulated_demo,130.0,tablets,2026-07-29T09:00:00
+FAC005309_HB,FAC005309,Karnataka,Ballari,Hb Testing Kits,389,100,Available,simulated_demo,292.0,kits,2026-07-29T09:00:00
+FAC005309_URI,FAC005309,Karnataka,Ballari,Urine Test Strips,417,50,Available,simulated_demo,313.0,strips,2026-07-29T09:00:00
+FAC005309_NUT,FAC005309,Karnataka,Ballari,Nutrition Kits,131,25,Available,simulated_demo,98.0,kits,2026-07-29T09:00:00
+FAC005643_IRO,FAC005643,Karnataka,Bengaluru Urban,Iron Folic Acid Tablets,146,100,Available,simulated_demo,110.0,tablets,2026-07-29T09:00:00
+FAC005643_CAL,FAC005643,Karnataka,Bengaluru Urban,Calcium Tablets,457,50,Available,simulated_demo,343.0,tablets,2026-07-29T09:00:00
+FAC005643_HB,FAC005643,Karnataka,Bengaluru Urban,Hb Testing Kits,244,100,Available,simulated_demo,183.0,kits,2026-07-29T09:00:00
+FAC005643_URI,FAC005643,Karnataka,Bengaluru Urban,Urine Test Strips,280,50,Available,simulated_demo,210.0,strips,2026-07-29T09:00:00
+FAC005643_NUT,FAC005643,Karnataka,Bengaluru Urban,Nutrition Kits,296,100,Available,simulated_demo,222.0,kits,2026-07-29T09:00:00
+FAC003429_IRO,FAC003429,Gujarat,Vadodara,Iron Folic Acid Tablets,170,50,Available,simulated_demo,128.0,tablets,2026-07-29T09:00:00
+FAC003429_CAL,FAC003429,Gujarat,Vadodara,Calcium Tablets,428,25,Available,simulated_demo,321.0,tablets,2026-07-29T09:00:00
+FAC003429_HB,FAC003429,Gujarat,Vadodara,Hb Testing Kits,258,100,Available,simulated_demo,194.0,kits,2026-07-29T09:00:00
+FAC003429_URI,FAC003429,Gujarat,Vadodara,Urine Test Strips,436,50,Available,simulated_demo,327.0,strips,2026-07-29T09:00:00
+FAC003429_NUT,FAC003429,Gujarat,Vadodara,Nutrition Kits,358,100,Available,simulated_demo,268.0,kits,2026-07-29T09:00:00
+FAC004597_IRO,FAC004597,Himachal Pradesh,Kangra,Iron Folic Acid Tablets,434,100,Available,simulated_demo,326.0,tablets,2026-07-29T09:00:00
+FAC004597_CAL,FAC004597,Himachal Pradesh,Kangra,Calcium Tablets,334,25,Available,simulated_demo,250.0,tablets,2026-07-29T09:00:00
+FAC004597_HB,FAC004597,Himachal Pradesh,Kangra,Hb Testing Kits,46,25,Available,simulated_demo,34.0,kits,2026-07-29T09:00:00
+FAC004597_URI,FAC004597,Himachal Pradesh,Kangra,Urine Test Strips,367,50,Available,simulated_demo,275.0,strips,2026-07-29T09:00:00
+FAC004597_NUT,FAC004597,Himachal Pradesh,Kangra,Nutrition Kits,171,50,Available,simulated_demo,128.0,kits,2026-07-29T09:00:00
+FAC000565_IRO,FAC000565,Andhra Pradesh,Krishna,Iron Folic Acid Tablets,116,50,Available,simulated_demo,87.0,tablets,2026-07-29T09:00:00
+FAC000565_CAL,FAC000565,Andhra Pradesh,Krishna,Calcium Tablets,155,100,Available,simulated_demo,116.0,tablets,2026-07-29T09:00:00
+FAC000565_HB,FAC000565,Andhra Pradesh,Krishna,Hb Testing Kits,196,25,Available,simulated_demo,147.0,kits,2026-07-29T09:00:00
+FAC000565_URI,FAC000565,Andhra Pradesh,Krishna,Urine Test Strips,229,100,Available,simulated_demo,172.0,strips,2026-07-29T09:00:00
+FAC000565_NUT,FAC000565,Andhra Pradesh,Krishna,Nutrition Kits,340,50,Available,simulated_demo,255.0,kits,2026-07-29T09:00:00

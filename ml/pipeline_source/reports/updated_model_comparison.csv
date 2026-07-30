@@ -1,0 +1,6 @@
+model_version,task,validation,macro_f1,balanced_accuracy,roc_auc,pr_auc,positive_precision,positive_recall,accuracy,brier_score
+previous,ANC inadequate 4+,single grouped holdout,0.6477507395,0.6566714749,0.708629643,0.771541723,0.754950495,0.6489361702,0.6549019608,0.2200107155
+updated_baseline,ANC inadequate 4+ before first contact,nested 5-fold survey-cluster grouped CV,0.6489555429,0.6477727068,0.7104533142,0.7730261153,0.724763082,0.7462876538,0.6702266215,0.2047221245
+updated_champion,ANC inadequate 4+ after first contact,nested 5-fold survey-cluster grouped CV,0.670082862,0.6717143696,0.7511515645,0.8383706682,0.750656168,0.7280441239,0.6845532691,0.1932088846
+previous,Hypertensive pregnancy cardiac study,single 20-row holdout,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0002416204
+updated_reduced_leakage,Hypertensive cardiac research pattern,nested repeated 5x5 stratified CV,0.8677439523,0.868,0.928704,0.9469302912,,,0.868,0.1134920069

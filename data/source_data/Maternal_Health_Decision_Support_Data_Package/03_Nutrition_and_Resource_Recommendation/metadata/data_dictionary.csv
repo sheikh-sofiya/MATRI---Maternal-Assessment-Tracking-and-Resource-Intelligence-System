@@ -1,0 +1,32 @@
+﻿file,column_name,role,description
+01_patient_nutrition_input_data.csv,case_id,Join key,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,age_years,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,state_name,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,food_region,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,residence_type,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,wealth_index,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,gestational_week,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,trimester,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,current_weight_kg,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,height_cm,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,bmi,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,haemoglobin_g_dl,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,serum_ferritin_ng_ml,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,education_level,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,children_ever_born,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,household_member_count,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,diet_diversity_score_1_to_5,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,vegetarian_preference,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,ifa_adherence_ratio,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+01_patient_nutrition_input_data.csv,calcium_adherence_ratio,Rule input,"Patient nutrition, pregnancy, socioeconomic or adherence input"
+02_resource_and_diet_recommendation_output.csv,case_id,Join key,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,anemia_screening_level,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,iron_support_priority,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,calcium_supplementation_status,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,protein_energy_risk,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,nutrition_kit_priority,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,clinical_referral_required,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,recommended_nutrient_focus,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,recommended_foods,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,recommendation_reason,Rule output,Transparent recommendation output or reason code
+02_resource_and_diet_recommendation_output.csv,rule_version,Rule output,Transparent recommendation output or reason code

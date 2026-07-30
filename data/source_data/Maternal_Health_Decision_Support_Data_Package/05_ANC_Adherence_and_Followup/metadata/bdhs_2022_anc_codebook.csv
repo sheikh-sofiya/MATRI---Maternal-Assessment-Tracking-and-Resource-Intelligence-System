@@ -1,0 +1,36 @@
+﻿original_column,code,readable_value,description
+Division,0,Dhaka,Administrative division
+Division,1,Barishal,Administrative division
+Division,2,Chattogram,Administrative division
+Division,3,Khulna,Administrative division
+Division,4,Mymensingh,Administrative division
+Division,5,Rajshahi,Administrative division
+Division,6,Rangpur,Administrative division
+Division,7,Sylhet,Administrative division
+Place_residence,0,Rural,Residence
+Place_residence,1,Urban,Residence
+Mothers_Edu / Husband_Edu,0,No education,Education
+Mothers_Edu / Husband_Edu,1,Primary,Education
+Mothers_Edu / Husband_Edu,2,Secondary,Education
+Mothers_Edu / Husband_Edu,3,Higher,Education
+Mothers_age_last_birth,1,Below 20,Age category
+Mothers_age_last_birth,2,20 to 35,Age category
+Mothers_age_last_birth,3,Above 35,Age category
+Wealth_index,1,Poor,Wealth category
+Wealth_index,0,Middle,Wealth category
+Wealth_index,2,Rich,Wealth category
+Birth_order,1,First,Birth order
+Birth_order,2,Second or third,Birth order
+Birth_order,3,Fourth or higher,Birth order
+Media_Exposed,0,No,Media exposure
+Media_Exposed,1,Yes,Media exposure
+Religion,0,Other,Religion
+Religion,1,Muslim,Religion
+Migration,0,No,Migration
+Migration,1,Yes,Migration
+Sex_HH,0,Female,Sex of household head
+Sex_HH,1,Male,Sex of household head
+Skilled_4_ANC,0,No,Four or more skilled ANC visits
+Skilled_4_ANC,1,Yes,Four or more skilled ANC visits
+Skilled_8_ANC,0,No,Eight or more skilled ANC visits
+Skilled_8_ANC,1,Yes,Eight or more skilled ANC visits

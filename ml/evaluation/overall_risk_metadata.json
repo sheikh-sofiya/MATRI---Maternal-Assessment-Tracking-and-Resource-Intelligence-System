@@ -1,0 +1,146 @@
+{
+  "source_file": "model_data/01_overall_risk/nfhs5_maternal_risk_complete_cases_8930.csv",
+  "rows": 8930,
+  "columns": 18,
+  "class_distribution": {
+    "Critical": 6258,
+    "Moderate": 1291,
+    "High": 1204,
+    "Low": 177
+  },
+  "champion": "xgboost_tuned",
+  "validation_comparison": [
+    {
+      "accuracy": 0.9925373134328358,
+      "balanced_accuracy": 0.9881100944754746,
+      "macro_f1": 0.9841949300871246,
+      "weighted_f1": 0.99253817539584,
+      "macro_recall": 0.9881100944754746,
+      "roc_auc_ovr_macro": 0.9995094182292317,
+      "model": "xgboost_tuned"
+    },
+    {
+      "accuracy": 0.9869402985074627,
+      "balanced_accuracy": 0.9816113894172072,
+      "macro_f1": 0.9697467302048701,
+      "weighted_f1": 0.9869953912752985,
+      "macro_recall": 0.9816113894172072,
+      "roc_auc_ovr_macro": 0.9988532633855263,
+      "model": "random_forest_tuned"
+    },
+    {
+      "accuracy": 0.9794776119402985,
+      "balanced_accuracy": 0.9653682046402737,
+      "macro_f1": 0.9491842816504906,
+      "weighted_f1": 0.9795486236429403,
+      "macro_recall": 0.9653682046402737,
+      "roc_auc_ovr_macro": 0.9987993888702414,
+      "model": "extra_trees_tuned"
+    },
+    {
+      "accuracy": 0.9421641791044776,
+      "balanced_accuracy": 0.883521064517116,
+      "macro_f1": 0.8200337040610215,
+      "weighted_f1": 0.945424616595673,
+      "macro_recall": 0.883521064517116,
+      "roc_auc_ovr_macro": 0.9910847262837655,
+      "model": "regularized_logistic"
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.996268656716418,
+    "balanced_accuracy": 0.9949480493459656,
+    "macro_f1": 0.9908536033474941,
+    "weighted_f1": 0.996270243341816,
+    "macro_recall": 0.9949480493459656,
+    "roc_auc_ovr_macro": 0.9999867894402373
+  },
+  "confusion_matrix": [
+    [
+      1125,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      213,
+      1,
+      3
+    ],
+    [
+      0,
+      0,
+      32,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      232
+    ]
+  ],
+  "classification_report": {
+    "Critical": {
+      "precision": 1.0,
+      "recall": 0.9982253771073647,
+      "f1-score": 0.9991119005328597,
+      "support": 1127.0
+    },
+    "High": {
+      "precision": 0.9906976744186047,
+      "recall": 0.9815668202764977,
+      "f1-score": 0.9861111111111112,
+      "support": 217.0
+    },
+    "Low": {
+      "precision": 0.9696969696969697,
+      "recall": 1.0,
+      "f1-score": 0.9846153846153847,
+      "support": 32.0
+    },
+    "Moderate": {
+      "precision": 0.9872340425531915,
+      "recall": 1.0,
+      "f1-score": 0.9935760171306209,
+      "support": 232.0
+    },
+    "accuracy": 0.996268656716418,
+    "macro avg": {
+      "precision": 0.9869071716671914,
+      "recall": 0.9949480493459656,
+      "f1-score": 0.9908536033474941,
+      "support": 1608.0
+    },
+    "weighted avg": {
+      "precision": 0.9962997489126122,
+      "recall": 0.996268656716418,
+      "f1-score": 0.996270243341816,
+      "support": 1608.0
+    }
+  },
+  "feature_columns": [
+    "age",
+    "gestational_week",
+    "trimester",
+    "bmi",
+    "systolic_bp",
+    "diastolic_bp",
+    "blood_glucose",
+    "haemoglobin",
+    "previous_pregnancy_oedema",
+    "previous_severe_abdominal_pain",
+    "previous_vaginal_bleeding",
+    "previous_convulsions",
+    "previous_hypertension",
+    "multiple_birth_history",
+    "previous_caesarean",
+    "anc_visits_previous_pregnancy",
+    "missed_anc_contacts_previous_pregnancy",
+    "pulse_pressure",
+    "mean_arterial_pressure",
+    "age_bp_interaction"
+  ],
+  "selection_protocol": "70/12/18 approximately; validation used for model selection; untouched test used once."
+}

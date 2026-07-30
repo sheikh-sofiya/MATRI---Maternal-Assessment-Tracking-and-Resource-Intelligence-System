@@ -1,0 +1,19 @@
+{
+  "nutrition_field_agreement": {
+    "anemia_screening_level": 1.0,
+    "iron_support_priority": 1.0,
+    "calcium_supplementation_status": 0.9950771491550331,
+    "protein_energy_risk": 1.0,
+    "nutrition_kit_priority": 1.0,
+    "clinical_referral_required": 1.0
+  },
+  "scheme_field_agreement": {
+    "pmmvy_status": 1.0,
+    "jsy_status": 1.0,
+    "jssk_status": 1.0,
+    "pmsma_status": 1.0,
+    "suman_status": 1.0
+  },
+  "emergency_test_pass_rate": 1.0,
+  "note": "Agreement measures deterministic replay of supplied rule-generated outputs; it is not clinical accuracy."
+}

@@ -1,0 +1,5 @@
+﻿source_name,url,use
+BDHS 2022 skilled ANC study and dataset,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0346258,ANC adherence reference and model-ready transformation
+UCI Maternal Health Risk Dataset,https://archive.ics.uci.edu/dataset/863/maternal+health+risk,Academic risk benchmark
+The DHS Program India NFHS-5 dataset page,https://dhsprogram.com/data/dataset/India_Standard-DHS_2020.cfm?flag=0,India-specific survey data when individual-level access is approved
+ABDM Health Facility Registry,https://hfr.abdm.gov.in/,Facility verification and capability enrichment

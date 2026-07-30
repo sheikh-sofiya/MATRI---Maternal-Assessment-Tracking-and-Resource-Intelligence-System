@@ -1,0 +1,11 @@
+MATRI v5.1 Final QA Summary
+===========================
+- Unit/service/static tests: 15/15 PASSED
+- Python compileall: PASSED
+- UI module import smoke: PASSED
+- SQLite integrity: OK
+- Demo logins: VERIFIED
+- Legacy symptoms list/dict crash: FIXED
+- Operational rejected-name matches: 0
+- Live Streamlit browser test in artifact container: NOT AVAILABLE
+- Local browser acceptance checklist: included

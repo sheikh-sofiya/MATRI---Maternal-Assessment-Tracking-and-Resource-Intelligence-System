@@ -1,0 +1,181 @@
+case_id,state_name,district_name,rural_urban,age_years,gestational_week,trimester,current_pregnancy_order,total_children_ever_born,bpl_status,social_category,regular_government_or_psu_employee,aadhaar_available,beneficiary_bank_account_available,anc_registered,mcp_or_rch_card_available,institutional_delivery_planned,public_health_facility_planned,second_child_girl_status
+SCH000001,jammu & kashmir,kupwara,rural,30,13.0,First,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,0,UNKNOWN,1,1,1,Not Applicable
+SCH000002,jammu & kashmir,kupwara,rural,33,34.8,Third,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,0,UNKNOWN,0,0,1,Not Applicable
+SCH000003,jammu & kashmir,kupwara,rural,30,34.8,Third,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000004,jammu & kashmir,kupwara,rural,36,13.0,First,3,2,no,OBC,UNKNOWN,yes,0,yes,1,1,1,Not Applicable
+SCH000005,jammu & kashmir,kupwara,rural,35,17.4,Second,2,1,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,1,1,To Be Verified After Birth
+SCH000006,jammu & kashmir,kupwara,rural,28,26.1,Second,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000007,jammu & kashmir,kupwara,rural,29,30.4,Third,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000008,jammu & kashmir,kupwara,rural,40,30.4,Third,3,2,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,0,0,Not Applicable
+SCH000009,jammu & kashmir,kupwara,rural,32,26.1,Second,1,0,yes,OBC,no,yes,0,UNKNOWN,0,1,0,Not Applicable
+SCH000010,jammu & kashmir,kupwara,rural,25,13.0,First,1,0,yes,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,0,1,0,Not Applicable
+SCH000011,jammu & kashmir,kupwara,rural,32,4.3,First,4,3,yes,UNKNOWN,UNKNOWN,yes,1,yes,0,1,0,Not Applicable
+SCH000012,jammu & kashmir,kupwara,rural,30,30.4,Third,3,2,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000013,jammu & kashmir,kupwara,rural,27,30.4,Third,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000014,jammu & kashmir,kupwara,rural,29,26.1,Second,1,0,no,OTHER_GENERAL,no,yes,1,UNKNOWN,1,0,1,Not Applicable
+SCH000015,jammu & kashmir,kupwara,rural,25,17.4,Second,1,0,no,OTHER_GENERAL,yes,yes,0,UNKNOWN,0,1,1,Not Applicable
+SCH000016,jammu & kashmir,kupwara,rural,32,8.7,First,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000017,jammu & kashmir,kupwara,rural,32,13.0,First,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,0,To Be Verified After Birth
+SCH000018,jammu & kashmir,kupwara,rural,26,17.4,Second,1,0,no,OTHER_GENERAL,no,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000019,jammu & kashmir,kupwara,rural,30,30.4,Third,2,1,yes,OTHER_GENERAL,no,yes,1,yes,0,1,0,Verified
+SCH000020,jammu & kashmir,kupwara,rural,28,39.1,Third,1,0,yes,ST,UNKNOWN,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000021,jammu & kashmir,kupwara,rural,33,17.4,Second,3,2,yes,ST,UNKNOWN,yes,1,no,1,1,1,Not Applicable
+SCH000022,jammu & kashmir,kupwara,rural,33,17.4,Second,3,2,no,UNKNOWN,UNKNOWN,yes,0,yes,0,1,1,Not Applicable
+SCH000023,jammu & kashmir,kupwara,rural,29,13.0,First,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,To Be Verified After Birth
+SCH000024,jammu & kashmir,kupwara,rural,27,17.4,Second,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000025,jammu & kashmir,kupwara,rural,21,8.7,First,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,0,0,Not Applicable
+SCH000026,jammu & kashmir,kupwara,rural,26,13.0,First,2,1,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000027,jammu & kashmir,kupwara,rural,24,34.8,Third,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,0,0,Not Applicable
+SCH000028,jammu & kashmir,kupwara,rural,38,13.0,First,3,2,yes,OBC,no,yes,1,yes,1,1,1,Not Applicable
+SCH000029,jammu & kashmir,kupwara,rural,37,13.0,First,1,0,yes,OBC,no,yes,0,UNKNOWN,0,1,1,Not Applicable
+SCH000030,jammu & kashmir,kupwara,rural,26,8.7,First,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000031,jammu & kashmir,kupwara,rural,32,30.4,Third,2,1,no,OTHER_GENERAL,UNKNOWN,yes,0,yes,1,1,1,To Be Verified After Birth
+SCH000032,jammu & kashmir,kupwara,rural,31,8.7,First,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,0,1,0,Not Applicable
+SCH000033,jammu & kashmir,kupwara,rural,30,21.7,Second,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000034,jammu & kashmir,kupwara,rural,28,13.0,First,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000035,jammu & kashmir,kupwara,rural,33,17.4,Second,2,1,no,OTHER_GENERAL,no,yes,1,yes,1,1,0,To Be Verified After Birth
+SCH000036,jammu & kashmir,kupwara,rural,39,34.8,Third,3,2,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000037,jammu & kashmir,kupwara,rural,23,34.8,Third,1,0,no,OTHER_GENERAL,no,yes,0,UNKNOWN,0,1,1,Not Applicable
+SCH000038,jammu & kashmir,kupwara,rural,30,21.7,Second,2,1,yes,SC,no,yes,1,yes,1,0,1,To Be Verified After Birth
+SCH000039,jammu & kashmir,kupwara,rural,26,26.1,Second,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000040,jammu & kashmir,kupwara,rural,30,34.8,Third,2,1,yes,ST,UNKNOWN,yes,1,yes,1,0,1,To Be Verified After Birth
+SCH000041,jammu & kashmir,kupwara,rural,22,26.1,Second,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000042,jammu & kashmir,kupwara,rural,24,39.1,Third,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000043,jammu & kashmir,kupwara,rural,33,34.8,Third,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000044,jammu & kashmir,kupwara,rural,33,4.3,First,2,1,yes,OTHER_GENERAL,no,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000045,jammu & kashmir,kupwara,rural,32,8.7,First,4,3,yes,ST,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000046,jammu & kashmir,kupwara,rural,24,21.7,Second,2,1,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000047,jammu & kashmir,kupwara,rural,32,13.0,First,2,1,yes,ST,UNKNOWN,yes,1,yes,1,0,1,To Be Verified After Birth
+SCH000048,jammu & kashmir,kupwara,rural,24,26.1,Second,2,1,yes,ST,UNKNOWN,yes,1,UNKNOWN,1,1,0,Verified
+SCH000049,jammu & kashmir,kupwara,rural,27,13.0,First,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,0,1,1,To Be Verified After Birth
+SCH000050,jammu & kashmir,kupwara,rural,29,17.4,Second,3,2,no,OBC,UNKNOWN,yes,1,yes,1,0,1,Not Applicable
+SCH000051,jammu & kashmir,kupwara,rural,39,4.3,First,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,0,0,Not Applicable
+SCH000052,jammu & kashmir,kupwara,rural,27,21.7,Second,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000053,jammu & kashmir,kupwara,rural,30,17.4,Second,3,2,yes,SC,UNKNOWN,yes,1,yes,0,0,1,Not Applicable
+SCH000054,jammu & kashmir,kupwara,rural,26,30.4,Third,1,0,no,OBC,UNKNOWN,yes,1,UNKNOWN,0,0,1,Not Applicable
+SCH000055,jammu & kashmir,kupwara,rural,38,39.1,Third,3,2,no,OBC,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000056,jammu & kashmir,kupwara,rural,29,21.7,Second,1,0,no,OBC,no,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000057,jammu & kashmir,kupwara,rural,29,13.0,First,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,0,0,Not Applicable
+SCH000058,jammu & kashmir,kupwara,rural,29,17.4,Second,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000059,jammu & kashmir,kupwara,rural,28,17.4,Second,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000060,jammu & kashmir,kupwara,rural,28,17.4,Second,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000061,jammu & kashmir,kupwara,rural,26,34.8,Third,1,0,yes,OTHER_GENERAL,no,yes,0,UNKNOWN,0,1,0,Not Applicable
+SCH000062,jammu & kashmir,kupwara,rural,25,30.4,Third,1,0,yes,OTHER_GENERAL,no,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000063,jammu & kashmir,kupwara,rural,35,13.0,First,1,0,yes,OBC,no,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000064,jammu & kashmir,kupwara,rural,33,8.7,First,3,2,no,OBC,UNKNOWN,yes,1,yes,1,0,1,Not Applicable
+SCH000065,jammu & kashmir,kupwara,rural,36,17.4,Second,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,0,UNKNOWN,0,1,1,Not Applicable
+SCH000066,jammu & kashmir,kupwara,rural,36,13.0,First,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000067,jammu & kashmir,kupwara,rural,28,30.4,Third,1,0,no,OTHER_GENERAL,UNKNOWN,yes,0,UNKNOWN,1,0,1,Not Applicable
+SCH000068,jammu & kashmir,kupwara,rural,28,34.8,Third,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000069,jammu & kashmir,kupwara,rural,29,8.7,First,1,0,yes,ST,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000070,jammu & kashmir,kupwara,rural,35,26.1,Second,3,2,no,OTHER_GENERAL,UNKNOWN,yes,0,yes,1,1,1,Not Applicable
+SCH000071,jammu & kashmir,kupwara,rural,27,8.7,First,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,0,1,Not Applicable
+SCH000072,jammu & kashmir,kupwara,rural,38,21.7,Second,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000073,jammu & kashmir,kupwara,rural,28,8.7,First,3,2,yes,OBC,no,yes,1,yes,1,1,1,Not Applicable
+SCH000074,jammu & kashmir,kupwara,rural,25,30.4,Third,1,0,yes,OBC,no,yes,0,UNKNOWN,0,1,1,Not Applicable
+SCH000075,jammu & kashmir,kupwara,rural,22,17.4,Second,2,1,yes,UNKNOWN,UNKNOWN,yes,1,no,1,0,1,To Be Verified After Birth
+SCH000076,jammu & kashmir,kupwara,rural,24,17.4,Second,2,1,yes,ST,UNKNOWN,yes,1,yes,1,1,0,To Be Verified After Birth
+SCH000077,jammu & kashmir,kupwara,urban,27,13.0,First,1,0,no,OTHER_GENERAL,UNKNOWN,yes,0,UNKNOWN,1,1,1,Not Applicable
+SCH000078,jammu & kashmir,kupwara,urban,28,39.1,Third,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000079,jammu & kashmir,kupwara,urban,24,8.7,First,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000080,jammu & kashmir,kupwara,urban,28,30.4,Third,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,0,Not Applicable
+SCH000081,jammu & kashmir,kupwara,urban,32,21.7,Second,3,2,no,UNKNOWN,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000082,jammu & kashmir,kupwara,urban,32,39.1,Third,5,4,no,ST,UNKNOWN,yes,1,yes,1,1,0,Not Applicable
+SCH000083,jammu & kashmir,kupwara,urban,29,17.4,Second,4,3,yes,ST,UNKNOWN,yes,1,UNKNOWN,0,0,1,Not Applicable
+SCH000084,jammu & kashmir,kupwara,urban,22,26.1,Second,1,0,yes,ST,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000085,jammu & kashmir,kupwara,urban,25,8.7,First,3,2,yes,ST,yes,yes,1,yes,1,1,1,Not Applicable
+SCH000086,jammu & kashmir,badgam,rural,29,34.8,Third,2,1,yes,OTHER_GENERAL,UNKNOWN,yes,0,yes,1,1,1,To Be Verified After Birth
+SCH000087,jammu & kashmir,badgam,rural,26,21.7,Second,2,1,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000088,jammu & kashmir,badgam,rural,34,13.0,First,3,2,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000089,jammu & kashmir,badgam,rural,27,17.4,Second,1,0,no,OTHER_GENERAL,UNKNOWN,no,0,UNKNOWN,1,1,0,Not Applicable
+SCH000090,jammu & kashmir,badgam,rural,27,30.4,Third,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000091,jammu & kashmir,badgam,rural,24,8.7,First,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000092,jammu & kashmir,badgam,rural,32,21.7,Second,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000093,jammu & kashmir,badgam,rural,38,34.8,Third,1,0,no,OTHER_GENERAL,no,yes,1,UNKNOWN,0,1,0,Not Applicable
+SCH000094,jammu & kashmir,badgam,rural,28,13.0,First,1,0,yes,OTHER_GENERAL,yes,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000095,jammu & kashmir,badgam,rural,30,30.4,Third,2,1,yes,UNKNOWN,UNKNOWN,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000096,jammu & kashmir,badgam,rural,31,17.4,Second,1,0,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000097,jammu & kashmir,badgam,rural,35,13.0,First,3,2,no,UNKNOWN,UNKNOWN,yes,1,yes,1,1,0,Not Applicable
+SCH000098,jammu & kashmir,badgam,rural,32,30.4,Third,1,0,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,0,1,0,Not Applicable
+SCH000099,jammu & kashmir,badgam,rural,26,21.7,Second,1,0,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000100,jammu & kashmir,badgam,rural,30,34.8,Third,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,0,1,0,To Be Verified After Birth
+SCH000101,jammu & kashmir,badgam,rural,30,13.0,First,3,2,yes,OTHER_GENERAL,no,yes,0,yes,1,1,1,Not Applicable
+SCH000102,jammu & kashmir,badgam,rural,26,26.1,Second,3,2,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000103,jammu & kashmir,badgam,rural,28,8.7,First,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000104,jammu & kashmir,badgam,rural,33,17.4,Second,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,0,To Be Verified After Birth
+SCH000105,jammu & kashmir,badgam,rural,35,21.7,Second,3,2,yes,UNKNOWN,UNKNOWN,yes,1,yes,0,0,1,Not Applicable
+SCH000106,jammu & kashmir,badgam,rural,30,4.3,First,2,1,no,UNKNOWN,no,yes,1,yes,1,1,0,To Be Verified After Birth
+SCH000107,jammu & kashmir,badgam,rural,33,26.1,Second,3,2,yes,UNKNOWN,no,yes,0,yes,1,1,1,Not Applicable
+SCH000108,jammu & kashmir,badgam,rural,30,8.7,First,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000109,jammu & kashmir,badgam,rural,25,21.7,Second,2,1,yes,OBC,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000110,jammu & kashmir,badgam,rural,29,13.0,First,3,2,yes,OBC,UNKNOWN,yes,1,yes,1,1,0,Not Applicable
+SCH000111,jammu & kashmir,badgam,rural,30,21.7,Second,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000112,jammu & kashmir,badgam,rural,26,17.4,Second,2,1,yes,OTHER_GENERAL,yes,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000113,jammu & kashmir,badgam,rural,27,17.4,Second,1,0,yes,OTHER_GENERAL,no,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000114,jammu & kashmir,badgam,rural,30,21.7,Second,2,1,yes,UNKNOWN,UNKNOWN,yes,1,yes,1,1,0,To Be Verified After Birth
+SCH000115,jammu & kashmir,badgam,rural,27,17.4,Second,1,0,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,0,1,0,Not Applicable
+SCH000116,jammu & kashmir,badgam,rural,35,30.4,Third,2,1,yes,UNKNOWN,UNKNOWN,yes,1,yes,0,1,1,To Be Verified After Birth
+SCH000117,jammu & kashmir,badgam,rural,40,34.8,Third,3,2,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000118,jammu & kashmir,badgam,rural,30,17.4,Second,2,1,no,UNKNOWN,UNKNOWN,yes,0,yes,1,1,1,To Be Verified After Birth
+SCH000119,jammu & kashmir,badgam,rural,27,17.4,Second,3,2,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000120,jammu & kashmir,badgam,rural,35,26.1,Second,3,2,yes,UNKNOWN,UNKNOWN,yes,0,yes,1,1,1,Not Applicable
+SCH000121,jammu & kashmir,badgam,rural,32,26.1,Second,3,2,yes,UNKNOWN,UNKNOWN,yes,1,yes,0,0,0,Not Applicable
+SCH000122,jammu & kashmir,badgam,rural,32,30.4,Third,3,2,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000123,jammu & kashmir,badgam,rural,25,26.1,Second,1,0,yes,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000124,jammu & kashmir,badgam,rural,34,21.7,Second,2,1,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000125,jammu & kashmir,badgam,rural,29,17.4,Second,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,0,1,Not Applicable
+SCH000126,jammu & kashmir,badgam,rural,29,17.4,Second,2,1,yes,OBC,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000127,jammu & kashmir,badgam,rural,23,17.4,Second,1,0,yes,ST,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000128,jammu & kashmir,badgam,rural,28,8.7,First,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000129,jammu & kashmir,badgam,rural,34,21.7,Second,2,1,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000130,jammu & kashmir,badgam,rural,25,26.1,Second,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,0,1,Not Applicable
+SCH000131,jammu & kashmir,badgam,rural,26,8.7,First,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Verified
+SCH000132,jammu & kashmir,badgam,rural,28,8.7,First,3,2,yes,OBC,UNKNOWN,yes,1,yes,1,1,0,Not Applicable
+SCH000133,jammu & kashmir,badgam,rural,26,30.4,Third,3,2,yes,OBC,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000134,jammu & kashmir,badgam,rural,27,8.7,First,3,2,no,OBC,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000135,jammu & kashmir,badgam,rural,25,39.1,Third,3,2,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000136,jammu & kashmir,badgam,rural,19,26.1,Second,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000137,jammu & kashmir,badgam,rural,25,13.0,First,2,1,yes,OBC,UNKNOWN,yes,1,UNKNOWN,0,0,1,To Be Verified After Birth
+SCH000138,jammu & kashmir,badgam,rural,25,17.4,Second,2,1,yes,SC,UNKNOWN,yes,1,UNKNOWN,1,0,1,Verified
+SCH000139,jammu & kashmir,badgam,rural,28,17.4,Second,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000140,jammu & kashmir,badgam,rural,25,13.0,First,1,0,yes,OTHER_GENERAL,no,yes,1,UNKNOWN,1,0,1,Not Applicable
+SCH000141,jammu & kashmir,badgam,rural,28,17.4,Second,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000142,jammu & kashmir,badgam,rural,28,34.8,Third,1,0,no,OTHER_GENERAL,yes,yes,1,UNKNOWN,0,1,0,Not Applicable
+SCH000143,jammu & kashmir,badgam,rural,25,17.4,Second,2,1,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,0,1,To Be Verified After Birth
+SCH000144,jammu & kashmir,badgam,rural,27,8.7,First,2,1,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000145,jammu & kashmir,badgam,rural,30,17.4,Second,3,2,yes,SC,UNKNOWN,yes,1,yes,0,1,0,Not Applicable
+SCH000146,jammu & kashmir,badgam,rural,32,21.7,Second,2,1,yes,OTHER_GENERAL,yes,yes,0,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000147,jammu & kashmir,badgam,rural,24,21.7,Second,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000148,jammu & kashmir,badgam,rural,24,21.7,Second,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000149,jammu & kashmir,badgam,rural,25,30.4,Third,3,2,yes,ST,UNKNOWN,yes,1,yes,1,1,0,Not Applicable
+SCH000150,jammu & kashmir,badgam,rural,35,34.8,Third,7,6,yes,ST,no,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000151,jammu & kashmir,badgam,rural,25,21.7,Second,2,1,yes,ST,no,yes,1,UNKNOWN,0,1,1,To Be Verified After Birth
+SCH000152,jammu & kashmir,badgam,urban,37,4.3,First,2,1,no,OBC,UNKNOWN,yes,1,UNKNOWN,1,1,1,To Be Verified After Birth
+SCH000153,jammu & kashmir,badgam,urban,35,8.7,First,3,2,yes,OTHER_GENERAL,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000154,jammu & kashmir,badgam,urban,35,8.7,First,3,2,yes,OBC,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000155,jammu & kashmir,badgam,urban,29,26.1,Second,2,1,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,To Be Verified After Birth
+SCH000156,jammu & kashmir,badgam,urban,29,21.7,Second,1,0,no,UNKNOWN,UNKNOWN,yes,1,UNKNOWN,0,1,0,Not Applicable
+SCH000157,jammu & kashmir,badgam,urban,30,21.7,Second,1,0,no,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,1,1,1,Not Applicable
+SCH000158,jammu & kashmir,punch,rural,20,21.7,Second,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000159,jammu & kashmir,punch,rural,23,8.7,First,2,1,yes,SC,UNKNOWN,yes,0,yes,1,1,0,To Be Verified After Birth
+SCH000160,jammu & kashmir,punch,rural,23,8.7,First,1,0,yes,OTHER_GENERAL,UNKNOWN,yes,1,UNKNOWN,0,0,1,Not Applicable
+SCH000161,jammu & kashmir,punch,rural,40,17.4,Second,6,5,yes,OBC,UNKNOWN,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000162,jammu & kashmir,punch,rural,24,30.4,Third,3,2,yes,ST,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000163,jammu & kashmir,punch,rural,27,26.1,Second,3,2,yes,ST,UNKNOWN,yes,1,yes,1,1,0,Not Applicable
+SCH000164,jammu & kashmir,punch,rural,25,8.7,First,4,3,yes,OBC,UNKNOWN,yes,0,yes,1,0,1,Not Applicable
+SCH000165,jammu & kashmir,punch,rural,26,21.7,Second,5,4,yes,OBC,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000166,jammu & kashmir,punch,rural,24,30.4,Third,4,3,yes,OBC,UNKNOWN,yes,1,yes,1,1,1,Not Applicable
+SCH000167,jammu & kashmir,punch,rural,23,34.8,Third,3,2,yes,OBC,UNKNOWN,yes,1,no,1,0,1,Not Applicable
+SCH000168,jammu & kashmir,punch,rural,32,34.8,Third,2,1,yes,UNKNOWN,UNKNOWN,yes,1,yes,1,1,1,To Be Verified After Birth
+SCH000169,jammu & kashmir,punch,rural,36,21.7,Second,3,2,yes,UNKNOWN,no,yes,1,yes,1,0,1,Not Applicable
+SCH000170,jammu & kashmir,punch,rural,35,34.8,Third,2,1,yes,UNKNOWN,yes,yes,1,UNKNOWN,0,1,1,To Be Verified After Birth
+SCH000171,jammu & kashmir,punch,rural,33,34.8,Third,2,1,yes,UNKNOWN,UNKNOWN,yes,0,yes,1,1,1,To Be Verified After Birth
+SCH000172,jammu & kashmir,punch,rural,32,26.1,Second,3,2,yes,UNKNOWN,no,yes,1,yes,0,1,1,Not Applicable
+SCH000173,jammu & kashmir,punch,rural,27,13.0,First,1,0,yes,OBC,UNKNOWN,yes,1,UNKNOWN,1,1,0,Not Applicable
+SCH000174,jammu & kashmir,punch,rural,26,17.4,Second,2,1,yes,OBC,UNKNOWN,yes,0,yes,1,1,1,To Be Verified After Birth
+SCH000175,jammu & kashmir,punch,rural,32,17.4,Second,1,0,yes,OBC,UNKNOWN,yes,0,UNKNOWN,1,1,1,Not Applicable
+SCH000176,jammu & kashmir,punch,rural,32,13.0,First,3,2,yes,UNKNOWN,no,yes,1,UNKNOWN,0,1,1,Not Applicable
+SCH000177,jammu & kashmir,punch,rural,24,34.8,Third,3,2,yes,ST,no,no,0,yes,1,1,1,Not Applicable
+SCH000178,jammu & kashmir,punch,rural,34,34.8,Third,2,1,yes,UNKNOWN,UNKNOWN,yes,0,UNKNOWN,0,1,1,To Be Verified After Birth
+SCH000179,jammu & kashmir,punch,rural,28,30.4,Third,2,1,yes,UNKNOWN,UNKNOWN,yes,1,yes,1,0,1,To Be Verified After Birth
+SCH000180,jammu & kashmir,punch,rural,37,13.0,First,3,2,yes,ST,UNKNOWN,yes,1,UNKNOWN,0,1,1,Not Applicable

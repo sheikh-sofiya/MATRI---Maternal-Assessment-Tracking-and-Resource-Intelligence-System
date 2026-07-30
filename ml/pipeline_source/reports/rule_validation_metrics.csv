@@ -1,0 +1,13 @@
+module,data_class,metric,value,rows
+Nutrition and Resource Rules,RULE_GENERATED,exact_agreement_anemia_screening_level,1.0,27220
+Nutrition and Resource Rules,RULE_GENERATED,exact_agreement_iron_support_priority,1.0,27220
+Nutrition and Resource Rules,RULE_GENERATED,exact_agreement_calcium_supplementation_status,0.9950771491550331,27220
+Nutrition and Resource Rules,RULE_GENERATED,exact_agreement_protein_energy_risk,1.0,27220
+Nutrition and Resource Rules,RULE_GENERATED,exact_agreement_nutrition_kit_priority,1.0,27220
+Nutrition and Resource Rules,RULE_GENERATED,exact_agreement_clinical_referral_required,1.0,27220
+Government Scheme Rules,RULE_GENERATED,exact_agreement_pmmvy_status,1.0,28408
+Government Scheme Rules,RULE_GENERATED,exact_agreement_jsy_status,1.0,28408
+Government Scheme Rules,RULE_GENERATED,exact_agreement_jssk_status,1.0,28408
+Government Scheme Rules,RULE_GENERATED,exact_agreement_pmsma_status,1.0,28408
+Government Scheme Rules,RULE_GENERATED,exact_agreement_suman_status,1.0,28408
+Emergency Override Rules,GUIDELINE_RULES,unit_test_pass_rate,1.0,6

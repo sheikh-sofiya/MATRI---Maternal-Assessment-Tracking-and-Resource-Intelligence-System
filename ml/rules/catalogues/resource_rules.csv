@@ -1,0 +1,6 @@
+﻿rule_id,condition,output,requires_clinician_review
+NR001,Haemoglobin below the configured pregnancy screening threshold,Iron support priority and iron/folate/vitamin-C food focus,Yes
+NR002,Haemoglobin is very low or BMI is extremely low,Clinical referral required,Yes
+NR003,Gestational age is 14 weeks or more,Calcium supplementation/adherence reminder,Use official ANC protocol
+NR004,"Low BMI, poor diet diversity or affordability risk",Protein-energy support and nutrition-kit priority,Yes
+NR005,Ferritin below the configured threshold,Iron-deficiency assessment and support priority,Yes

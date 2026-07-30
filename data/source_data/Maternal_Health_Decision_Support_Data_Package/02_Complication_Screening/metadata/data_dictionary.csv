@@ -1,0 +1,93 @@
+﻿disease_head,column_name,description,training_role
+Preeclampsia,record_id,Synthetic record identifier,Exclude
+Preeclampsia,age_years,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,gestational_week,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,parity,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,bmi,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,systolic_bp_mmhg,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,diastolic_bp_mmhg,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,mean_arterial_pressure_mmhg,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,urine_protein,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,platelet_count_10e9_l,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,serum_creatinine_mg_dl,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,ast_u_l,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,alt_u_l,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,severe_headache,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,visual_disturbance,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,epigastric_pain,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,oedema,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,chronic_hypertension,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,previous_preeclampsia,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,diabetes_or_gdm,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,multiple_gestation,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Preeclampsia,preeclampsia_class,Prediction target for Preeclampsia,Target
+Eclampsia,record_id,Synthetic record identifier,Exclude
+Eclampsia,age_years,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,gestational_week,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,parity,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,bmi,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,anc_visits_completed,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,missed_anc_contacts,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,systolic_bp_mmhg,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,diastolic_bp_mmhg,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,urine_protein,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,platelet_count_10e9_l,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,serum_creatinine_mg_dl,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,ast_u_l,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,alt_u_l,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,severe_headache,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,visual_disturbance,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,epigastric_pain,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,oedema,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,chronic_hypertension,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,previous_preeclampsia,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Eclampsia,eclampsia_event_next_7_days,Prediction target for Eclampsia,Target
+Antepartum Haemorrhage,record_id,Synthetic record identifier,Exclude
+Antepartum Haemorrhage,age_years,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,gestational_week,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,parity,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,previous_caesarean,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,previous_aph,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,placental_position,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,previous_placental_abruption,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,chronic_hypertension,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,multiple_gestation,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,tobacco_exposure,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,recent_abdominal_trauma,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,fetal_growth_restriction,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Antepartum Haemorrhage,aph_event_next_30_days,Prediction target for Antepartum Haemorrhage,Target
+Postpartum Haemorrhage,record_id,Synthetic record identifier,Exclude
+Postpartum Haemorrhage,age_years,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,gestational_week,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,gravida,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,parity,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,haemoglobin_g_dl,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,previous_pph,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,previous_caesarean,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,multiple_gestation,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,placenta_previa,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,uterine_fibroid,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,coagulation_disorder,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,suspected_macrosomia,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Postpartum Haemorrhage,pph_event_at_delivery,Prediction target for Postpartum Haemorrhage,Target
+Severe Anaemia,record_id,Synthetic record identifier,Exclude
+Severe Anaemia,age_years,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,gestational_week,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,trimester,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,haemoglobin_g_dl,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,rbc_count_10e12_l,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,haematocrit_percent,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,mcv_fl,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,mch_pg,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,mchc_g_dl,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,serum_ferritin_ng_ml,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,vitamin_b12_pg_ml,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,serum_folate_ng_ml,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,diet_quality_score_1_to_5,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,ifa_adherence_ratio,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,deworming_completed,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,recent_bleeding,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,infection_or_inflammation,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,previous_anemia,"Pre-event demographic, obstetric, clinical, laboratory or access feature",Feature
+Severe Anaemia,current_anemia_severity,Current screening severity derived from baseline haemoglobin,Context / Exclude for future-risk model
+Severe Anaemia,severe_anemia_at_next_anc,Prediction target for Severe Anaemia,Target

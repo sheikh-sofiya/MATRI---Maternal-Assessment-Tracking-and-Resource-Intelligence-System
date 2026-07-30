@@ -1,0 +1,4 @@
+emergency_id,patient_id,created_at,latitude,longitude,location_source,location_confirmed,facility_id,status,resolution_status,worker_id,official_id,treatment_summary,patient_confirmation
+EMG-BEN00001,BEN00001,2026-07-29T10:00:00,10.757061,76.577673,Registered and demo-confirmed coordinates,1,FAC006960,Awaiting ASHA Acknowledgement,Unresolved,FW001,HO001,,Pending
+EMG-BEN00068,BEN00068,2026-07-29T10:07:00,22.281915,70.753171,Registered and demo-confirmed coordinates,1,FAC001962,Awaiting ASHA Acknowledgement,Unresolved,FW008,HO008,,Pending
+EMG-BEN00135,BEN00135,2026-07-29T10:14:00,19.16749,72.897201,Registered and demo-confirmed coordinates,1,FAC009411,Awaiting ASHA Acknowledgement,Unresolved,FW015,HO012,,Pending

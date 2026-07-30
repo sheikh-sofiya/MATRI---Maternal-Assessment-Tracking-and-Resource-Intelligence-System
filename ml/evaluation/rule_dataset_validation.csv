@@ -1,0 +1,6 @@
+module,type,rows,features,model,coverage,target_or_output,missing_rows,notice
+Eclampsia danger-sign rules,Rule-based / hybrid,149864,11,Transparent deterministic rules,1.0,eclampsia_warning_level,0,Rule outputs are validated for completeness and reproducibility; 100% replay is not clinical accuracy.
+Antepartum haemorrhage rules,Rule-based / hybrid,91495,8,Transparent deterministic rules,1.0,aph_warning_level,0,Rule outputs are validated for completeness and reproducibility; 100% replay is not clinical accuracy.
+Postpartum haemorrhage rules,Rule-based / hybrid,69831,6,Transparent deterministic rules,1.0,pph_risk_level,0,Rule outputs are validated for completeness and reproducibility; 100% replay is not clinical accuracy.
+Nutrition and resource rules,Rule-based / hybrid,27220,36,Transparent deterministic rules,1.0,recommended_nutrient_focus,0,Rule outputs are validated for completeness and reproducibility; 100% replay is not clinical accuracy.
+Government scheme rules,Rule-based / hybrid,28408,52,Transparent deterministic rules,1.0,rule_target_type,0,Rule outputs are validated for completeness and reproducibility; 100% replay is not clinical accuracy.

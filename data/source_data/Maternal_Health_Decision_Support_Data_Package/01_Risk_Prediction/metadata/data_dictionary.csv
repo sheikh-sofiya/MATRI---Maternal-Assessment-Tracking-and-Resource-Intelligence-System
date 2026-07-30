@@ -1,0 +1,26 @@
+﻿column_name,description,training_role
+record_id,Synthetic record identifier; exclude from training,Exclude
+age_years,Maternal age in completed years,Feature
+gestational_week,Estimated gestational age in weeks,Feature
+trimester,"First, Second or Third trimester",Feature
+gravida,Total number of pregnancies including current pregnancy,Feature
+parity,Number of previous births,Feature
+bmi,Body mass index in kg/m2,Feature
+systolic_bp_mmhg,Systolic blood pressure,Feature
+diastolic_bp_mmhg,Diastolic blood pressure,Feature
+blood_glucose_mg_dl,Blood glucose in mg/dL,Feature
+haemoglobin_g_dl,Haemoglobin in g/dL,Feature
+body_temperature_f,Body temperature in degrees Fahrenheit,Feature
+heart_rate_bpm,Heart rate in beats per minute,Feature
+previous_preeclampsia,History flag,Feature
+previous_obstetric_hemorrhage,History flag,Feature
+chronic_hypertension,Chronic hypertension flag,Feature
+diabetes_or_gdm,Diabetes or gestational diabetes flag,Feature
+multiple_gestation,Multiple pregnancy flag,Feature
+missed_anc_contacts,Number of missed ANC contacts,Feature
+severe_headache,Current symptom flag,Feature
+visual_disturbance,Current symptom flag,Feature
+vaginal_bleeding,Current symptom flag,Feature
+severe_abdominal_pain,Current symptom flag,Feature
+oedema,Current symptom flag,Feature
+risk_level,"Target: Low, Moderate, High or Critical screening risk",Target

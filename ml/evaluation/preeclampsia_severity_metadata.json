@@ -1,0 +1,133 @@
+{
+  "source_file": "model_data/02_preeclampsia/platelet_preeclampsia_severity_study_174.csv",
+  "rows": 174,
+  "columns": 13,
+  "class_distribution": {
+    "1": 87,
+    "0": 87
+  },
+  "champion": "rbf_svm",
+  "validation_comparison": [
+    {
+      "accuracy": 0.7142857142857143,
+      "balanced_accuracy": 0.7156862745098038,
+      "macro_f1": 0.7140522875816994,
+      "positive_recall": 0.7647058823529411,
+      "roc_auc": 0.8006535947712418,
+      "pr_auc": 0.851390570715078,
+      "model": "rbf_svm"
+    },
+    {
+      "accuracy": 0.6571428571428571,
+      "balanced_accuracy": 0.6552287581699346,
+      "macro_f1": 0.6546052631578947,
+      "positive_recall": 0.5882352941176471,
+      "roc_auc": 0.7843137254901961,
+      "pr_auc": 0.818749675369302,
+      "model": "extra_trees_tuned"
+    },
+    {
+      "accuracy": 0.6285714285714286,
+      "balanced_accuracy": 0.6258169934640523,
+      "macro_f1": 0.6236559139784946,
+      "positive_recall": 0.5294117647058824,
+      "roc_auc": 0.7352941176470588,
+      "pr_auc": 0.7804451345285761,
+      "model": "random_forest_tuned"
+    },
+    {
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.5996732026143792,
+      "macro_f1": 0.5996732026143792,
+      "positive_recall": 0.5882352941176471,
+      "roc_auc": 0.696078431372549,
+      "pr_auc": 0.7284829745979515,
+      "model": "xgboost_tuned"
+    },
+    {
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.6045751633986928,
+      "macro_f1": 0.5916666666666667,
+      "positive_recall": 0.7647058823529411,
+      "roc_auc": 0.7647058823529412,
+      "pr_auc": 0.8141420637298497,
+      "model": "regularized_logistic"
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.8857142857142857,
+    "balanced_accuracy": 0.8839869281045751,
+    "macro_f1": 0.8848684210526316,
+    "positive_recall": 0.9444444444444444,
+    "roc_auc": 0.9771241830065358,
+    "pr_auc": 0.9815656565656565
+  },
+  "repeated_cv_mean": {
+    "macro_f1": 0.8449260554988324,
+    "balanced_accuracy": 0.846078431372549,
+    "roc_auc": 0.8948096885813149,
+    "recall": 0.7775599128540305
+  },
+  "repeated_cv_std": {
+    "macro_f1": 0.0701421157112385,
+    "balanced_accuracy": 0.06915504223845663,
+    "roc_auc": 0.06064598552849308,
+    "recall": 0.09540742571538242
+  },
+  "confusion_matrix": [
+    [
+      14,
+      3
+    ],
+    [
+      1,
+      17
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9333333333333333,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.875,
+      "support": 17.0
+    },
+    "1": {
+      "precision": 0.85,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.8947368421052632,
+      "support": 18.0
+    },
+    "accuracy": 0.8857142857142857,
+    "macro avg": {
+      "precision": 0.8916666666666666,
+      "recall": 0.8839869281045751,
+      "f1-score": 0.8848684210526316,
+      "support": 35.0
+    },
+    "weighted avg": {
+      "precision": 0.8904761904761904,
+      "recall": 0.8857142857142857,
+      "f1-score": 0.8851503759398496,
+      "support": 35.0
+    }
+  },
+  "feature_columns": [
+    "age_years",
+    "parity_count",
+    "gestational_age_weeks",
+    "ast_sgot_u_l",
+    "alt_sgpt_u_l",
+    "bun_mg_dl",
+    "creatinine_mg_dl",
+    "platelet_count",
+    "plateletcrit_percent",
+    "mean_platelet_volume_fl",
+    "platelet_distribution_width",
+    "platelet_large_cell_ratio_percent",
+    "ast_alt_ratio",
+    "bun_creatinine_ratio",
+    "platelet_mass_proxy"
+  ],
+  "excluded_features": [],
+  "selection_protocol": "Validation model selection; untouched test once."
+}

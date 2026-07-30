@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-07-29T22:37:00+05:30",
+  "beneficiaries": 180,
+  "field_workers": 15,
+  "health_officials": 12,
+  "facilities": 173,
+  "vital_readings": 540,
+  "anc_visits": 395,
+  "lab_reports": 180,
+  "assessments": 180,
+  "data_statement": "Operational names and linked records are realistic fictional demonstration records. Clinical distributions, model artifacts, hospital directory entries, and rule outputs are derived from the uploaded real/reference data package."
+}

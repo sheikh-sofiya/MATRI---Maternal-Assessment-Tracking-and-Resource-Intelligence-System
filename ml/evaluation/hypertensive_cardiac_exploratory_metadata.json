@@ -1,0 +1,33 @@
+{
+  "source_file": "model_data/05_hypertensive_cardiac/hypertensive_pregnancy_cardiac_study_100.csv",
+  "rows": 100,
+  "features": 14,
+  "excluded_features": [
+    "diagnosis_label",
+    "systolic_bp_mmhg",
+    "diastolic_bp_mmhg",
+    "mean_arterial_pressure_mmhg",
+    "cardiac_work_index"
+  ],
+  "test_metrics": {
+    "accuracy": 0.84,
+    "balanced_accuracy": 0.842948717948718,
+    "macro_f1": 0.8397435897435898,
+    "positive_recall": 0.7692307692307693,
+    "roc_auc": 0.9294871794871795,
+    "pr_auc": 0.9467643467643467
+  },
+  "repeated_cv_mean": {
+    "macro_f1": 0.8747287571016202,
+    "balanced_accuracy": 0.8760000000000001,
+    "roc_auc": 0.9444000000000001,
+    "recall": 0.828
+  },
+  "repeated_cv_std": {
+    "macro_f1": 0.06150535375547727,
+    "balanced_accuracy": 0.060199667773169624,
+    "roc_auc": 0.04176888794306115,
+    "recall": 0.10007996802557444
+  },
+  "notice": "Due to only 100 study rows, this model remains exploratory and is not used alone for clinical escalation."
+}

@@ -1,0 +1,9 @@
+﻿rule_id,condition,priority,recommended_action
+ANC-P01,current_health_risk = Critical,Immediate,Notify assigned worker and doctor; arrange urgent assessment
+ANC-P02,previous_missed_visits >= 2,High,Phone contact followed by home visit if not reached
+ANC-P03,transport_available = 0 AND distance_to_facility_km >= 5,High,Arrange transport support or outreach visit
+ANC-P04,fare_affordable = 0,High,Assess entitlement or transport assistance
+ANC-P05,reminder_acknowledged = 0 AND phone_access = 1,Moderate,Worker call before scheduled visit
+ANC-P06,family_support_score_1_to_5 <= 2,Moderate,Counselling and family engagement
+ANC-P07,daily_wage_worker = 1,Moderate,Offer suitable appointment timing
+ANC-P08,children_requiring_care >= 2 AND accompanying_person_available = 0,Moderate,Discuss childcare and companion support

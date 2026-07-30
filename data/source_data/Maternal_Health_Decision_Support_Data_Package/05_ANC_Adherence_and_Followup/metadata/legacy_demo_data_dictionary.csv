@@ -1,0 +1,28 @@
+﻿column_name,description,training_role
+visit_record_id,Unique scheduled-contact record ID,Exclude
+patient_id,Synthetic patient ID; group by this ID during splitting,"Group key, not feature"
+scheduled_visit_date,Scheduled ANC date,May derive calendar features
+actual_visit_date,Observed attendance date,Outcome field; exclude
+days_late,Observed delay after scheduled date,Outcome field; exclude
+visit_status,"Attended on time, attended late or missed",Outcome field; exclude
+missed_next_anc,Target label,Target
+state_name,"Pre-schedule demographic, access or follow-up feature",Feature
+rural_urban,"Pre-schedule demographic, access or follow-up feature",Feature
+age_years,"Pre-schedule demographic, access or follow-up feature",Feature
+education_level,"Pre-schedule demographic, access or follow-up feature",Feature
+wealth_index,"Pre-schedule demographic, access or follow-up feature",Feature
+gestational_week_at_schedule,"Pre-schedule demographic, access or follow-up feature",Feature
+trimester,"Pre-schedule demographic, access or follow-up feature",Feature
+distance_to_facility_km,"Pre-schedule demographic, access or follow-up feature",Feature
+estimated_travel_time_minutes,"Pre-schedule demographic, access or follow-up feature",Feature
+transport_available,"Pre-schedule demographic, access or follow-up feature",Feature
+phone_access,"Pre-schedule demographic, access or follow-up feature",Feature
+family_support_score_1_to_5,"Pre-schedule demographic, access or follow-up feature",Feature
+previous_missed_anc_visits,"Pre-schedule demographic, access or follow-up feature",Feature
+previous_late_anc_visits,"Pre-schedule demographic, access or follow-up feature",Feature
+reminder_sent,"Pre-schedule demographic, access or follow-up feature",Feature
+asha_followup_before_visit,"Pre-schedule demographic, access or follow-up feature",Feature
+work_or_migration_barrier,"Pre-schedule demographic, access or follow-up feature",Feature
+pregnancy_complication_flag,"Pre-schedule demographic, access or follow-up feature",Feature
+rainy_season,"Pre-schedule demographic, access or follow-up feature",Feature
+expected_facility_wait_minutes,"Pre-schedule demographic, access or follow-up feature",Feature

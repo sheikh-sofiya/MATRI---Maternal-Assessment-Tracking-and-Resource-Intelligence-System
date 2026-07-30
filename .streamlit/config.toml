@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#6E2A8A"
+backgroundColor = "#FAFBFF"
+secondaryBackgroundColor = "#F4F1FA"
+textColor = "#172033"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+maxUploadSize = 10
+runOnSave = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = true

@@ -1,0 +1,18 @@
+﻿file_or_pattern,data_class,source_description,recommended_use,limitation
+01_Risk_Prediction/real_reference/nfhs_screening_reference.csv,REAL_DERIVED,Processed survey-derived screening reference,Reference analysis and baseline modelling,Risk label provenance must remain documented
+01_Risk_Prediction/real_reference/uci_maternal_risk_reference.csv,REAL_REFERENCE,UCI Maternal Health Risk dataset,External academic benchmark,Small dataset
+01_Risk_Prediction/development_demo/risk_scenario_records.csv,SIMULATED_DEMO,Source-grounded scenario generator,Pipeline and dashboard development,Not clinical validation
+02_Complication_Screening/Preeclampsia/real_reference/cardiac_study_reference.csv,REAL_REFERENCE,Published hypertensive-pregnancy cardiac study,Preliminary research reference,Only 100 records
+02_Complication_Screening/Preeclampsia/real_reference/platelet_severity_reference.csv,REAL_REFERENCE,Published platelet-index study,Preliminary severity experiment,Only 174 records
+02_Complication_Screening/Severe_Anaemia/real_reference/reproductive_age_female_cbc_reference.csv,REAL_REFERENCE,Cleaned female CBC subset,CBC distribution reference,Not confirmed pregnancy-specific
+02_Complication_Screening/*/development_demo/*.csv,SIMULATED_DEMO,Source-grounded disease scenarios,ML pipeline and alert demonstrations,Not observed hospital outcomes
+03_Nutrition_and_Resource_Recommendation/real_derived/nutrition_profile_records.csv,REAL_DERIVED,Processed pregnancy nutrition profiles,Rule-engine inputs,Some laboratory nutrients are unavailable
+03_Nutrition_and_Resource_Recommendation/rule_outputs/resource_and_diet_recommendations.csv,RULE_GENERATED,Transparent nutrition/resource rules,Application recommendations,Requires clinical review
+04_Government_Scheme_Recommendation/real_derived/socioeconomic_profile_records.csv,REAL_DERIVED,Processed socioeconomic profiles,Eligibility-rule inputs,Not application approvals
+04_Government_Scheme_Recommendation/rule_outputs/scheme_screening_results.csv,RULE_GENERATED,Official-guideline-based screening rules,Potential eligibility and workflow,Rules must be effective-dated
+05_ANC_Adherence_and_Followup/real_reference/bdhs_2022_anc_original_coded.csv,REAL_REFERENCE,BDHS 2022 records published with the PLOS study,Original source preservation,Cross-sectional retrospective survey
+05_ANC_Adherence_and_Followup/real_reference/bdhs_2022_anc_readable.csv,REAL_DERIVED,Readable transformation of the published BDHS file,Human-readable analysis,Same source limitations as original
+05_ANC_Adherence_and_Followup/model_ready/bdhs_2022_anc_adherence_model_ready.csv,REAL_DERIVED,Model-ready transformation of the published BDHS file,Overall ANC adherence model,Does not predict an exact scheduled appointment
+05_ANC_Adherence_and_Followup/development_demo/next_visit_operational_records.csv,SIMULATED_DEMO,Operational appointment scenarios,Exact next-visit pipeline development,Replace with real application history
+06_Facility_and_Region_Data/real_reference/hospital_directory_geocoded.csv,REAL_DERIVED,Cleaned uploaded facility directory,Map and facility lookup,Contacts and capabilities require verification
+07_Application_Demo_Seed/*.csv,SIMULATED_DEMO,Linked application demonstration records,"UI, database, alert, and workflow testing",Names and contacts are fictional

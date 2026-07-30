@@ -1,0 +1,38 @@
+{
+  "ANC_baseline_excluded": [
+    "CASEID",
+    "ANC_skilled",
+    "Skilled_4_ANC",
+    "Skilled_8_ANC",
+    "V001",
+    "V005",
+    "Sampling_Weight",
+    "Specialized_ANC"
+  ],
+  "ANC_post_first_contact_excluded": [
+    "CASEID",
+    "ANC_skilled",
+    "Skilled_4_ANC",
+    "Skilled_8_ANC",
+    "V001",
+    "V005",
+    "Sampling_Weight"
+  ],
+  "ANC_group_split": "V001 survey cluster; no survey cluster appears in both train and validation fold.",
+  "Specialized_ANC_policy": "Allowed only in the post-first-contact model because it is known after contact; never used for the baseline model.",
+  "Cardiac_excluded": [
+    "record_id",
+    "diagnosis_label",
+    "systolic_bp_mmhg",
+    "diastolic_bp_mmhg",
+    "mean_arterial_pressure_mmhg",
+    "cardiac_work_index"
+  ],
+  "Cardiac_complexity_controls": [
+    "Regularized logistic regression instead of tree ensemble",
+    "SelectKBest inside CV",
+    "Nested repeated cross-validation",
+    "Compact 11-feature input",
+    "BP triage kept outside ML"
+  ]
+}

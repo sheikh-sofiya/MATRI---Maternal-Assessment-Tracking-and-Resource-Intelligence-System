@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,macro_f1,positive_recall,roc_auc,pr_auc
+regularized_logistic_selectkbest,0.84,0.842948717948718,0.8397435897435898,0.7692307692307693,0.9294871794871795,0.9467643467643467

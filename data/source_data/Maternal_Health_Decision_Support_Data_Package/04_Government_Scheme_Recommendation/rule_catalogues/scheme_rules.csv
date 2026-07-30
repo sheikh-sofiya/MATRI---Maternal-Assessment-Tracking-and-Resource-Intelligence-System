@@ -1,0 +1,6 @@
+﻿scheme,screening_logic,output_type,final_approval
+PMMVY,"First-child and second-child branches are screened; category, employment, duplicate benefit, child-sex branch and documents require verification",Potential eligibility / verification / base-rule not eligible,Official authority only
+JSY,Pregnancy and institutional-delivery plan are screened; state category and facility rules require verification,Potential eligibility,Official authority only
+JSSK,Service entitlement applies when eligible maternal services are used at a public health institution,Conditional service entitlement,Facility verification
+PMSMA,Comprehensive ANC service is due from the second trimester subject to clinic availability,Due now / not yet due / verify gestation,Service scheduling
+SUMAN,No-expense respectful maternal service package through designated public facilities,Conditional service entitlement,Facility verification

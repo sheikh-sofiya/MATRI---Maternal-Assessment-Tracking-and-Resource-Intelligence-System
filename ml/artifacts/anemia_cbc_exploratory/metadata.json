@@ -1,0 +1,95 @@
+{
+  "task": "anemia_cbc_exploratory",
+  "source_file": "/mnt/data/_decision_package/Maternal_Health_Decision_Support_Data_Package/02_Complication_Screening/Severe_Anaemia/real_reference/reproductive_age_female_cbc_reference.csv",
+  "data_class": "REAL_REFERENCE_NON_PREGNANCY_SPECIFIC",
+  "rows": 284,
+  "features": [
+    "age_years",
+    "rbc_count_10e12_l",
+    "haematocrit_percent",
+    "mcv_fl",
+    "mch_pg",
+    "mchc_g_dl",
+    "mentzer_index",
+    "hct_per_rbc",
+    "mch_mchc_ratio"
+  ],
+  "target": "anemia_label",
+  "class_names": [
+    "0",
+    "1"
+  ],
+  "class_distribution": {
+    "0": 177,
+    "1": 107
+  },
+  "unique_feature_profiles": 277,
+  "duplicate_profile_rows": 14,
+  "split_strategy": "StratifiedGroupKFold; identical feature profiles kept in one fold",
+  "train_rows": 226,
+  "test_rows": 58,
+  "primary_scoring": "average_precision",
+  "champion_model": "SVM_RBF",
+  "champion_cv_score": 0.992467692827991,
+  "champion_test_metrics": {
+    "accuracy": 0.9482758620689655,
+    "balanced_accuracy": 0.9318181818181819,
+    "macro_f1": 0.9434146341463414,
+    "weighted_f1": 0.9474179983179143,
+    "macro_recall": 0.9318181818181819,
+    "log_loss": 0.14287314896618103,
+    "confusion_matrix": [
+      [
+        36,
+        0
+      ],
+      [
+        3,
+        19
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1-score": 0.96,
+        "support": 36.0
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 0.8636363636363636,
+        "f1-score": 0.926829268292683,
+        "support": 22.0
+      },
+      "accuracy": 0.9482758620689655,
+      "macro avg": {
+        "precision": 0.9615384615384616,
+        "recall": 0.9318181818181819,
+        "f1-score": 0.9434146341463414,
+        "support": 58.0
+      },
+      "weighted avg": {
+        "precision": 0.9522546419098143,
+        "recall": 0.9482758620689655,
+        "f1-score": 0.9474179983179143,
+        "support": 58.0
+      }
+    },
+    "precision_positive": 1.0,
+    "recall_positive": 0.8636363636363636,
+    "f1_positive": 0.926829268292683,
+    "roc_auc": 0.9955808080808081,
+    "pr_auc": 0.9922595520421608,
+    "brier_score": 0.04715864920803394
+  },
+  "champion_params": {
+    "model__gamma": 0.01,
+    "model__C": 10.0
+  },
+  "leakage_exclusions": [
+    "record_id",
+    "sex",
+    "haemoglobin_g_dl"
+  ],
+  "limitation": "CBC data are not confirmed pregnancy-specific; haemoglobin was excluded because the label is threshold-related."
+}

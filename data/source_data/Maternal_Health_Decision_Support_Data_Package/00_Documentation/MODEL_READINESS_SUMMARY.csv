@@ -1,0 +1,6 @@
+﻿module_number,module,approach,available_data,recommended_claim,main_limitation
+1,Overall risk prediction,ML,Real references + development scenarios,Preliminary academic screening model,Requires external clinical validation
+2,Complication screening,ML + emergency rules,Small real studies + development scenarios,Research/demo screening,Disease-specific observed outcomes remain limited
+3,Nutrition and resource recommendation,Rule-based,Real-derived profiles + guideline rules,Explainable recommendation engine,Clinical review and current guidelines required
+4,Government scheme recommendation,Rule-based,Real-derived profiles + official eligibility rules,Eligibility screening,Final approval remains with government authorities
+5,ANC adherence and follow-up,ML + operational rules,Real BDHS adherence data + application capture schema,Real-data overall adherence model,Exact next-visit model needs collected appointment history

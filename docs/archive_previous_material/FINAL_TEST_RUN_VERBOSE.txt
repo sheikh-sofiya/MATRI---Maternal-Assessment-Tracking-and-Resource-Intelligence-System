@@ -1,0 +1,20 @@
+test_01_seed_counts_and_demo_logins (test_services.MatriServiceTests.test_01_seed_counts_and_demo_logins) ... ok
+test_02_registration_blank_clinical_state_and_assignment (test_services.MatriServiceTests.test_02_registration_blank_clinical_state_and_assignment) ... ok
+test_03_models_and_combined_assessment (test_services.MatriServiceTests.test_03_models_and_combined_assessment) ... ok
+test_04_personalized_food_preference_and_allergy (test_services.MatriServiceTests.test_04_personalized_food_preference_and_allergy) ... ok
+test_05_scheme_rules (test_services.MatriServiceTests.test_05_scheme_rules) ... ok
+test_06_persistent_emergency_and_dual_confirmation (test_services.MatriServiceTests.test_06_persistent_emergency_and_dual_confirmation) ... ok
+test_07_bilingual_role_aware_chatbot (test_services.MatriServiceTests.test_07_bilingual_role_aware_chatbot) ... ok
+test_08_confirmed_location_is_preserved_in_emergency (test_services.MatriServiceTests.test_08_confirmed_location_is_preserved_in_emergency) ... ok
+test_09_legacy_symptom_list_never_crashes (test_services.MatriServiceTests.test_09_legacy_symptom_list_never_crashes) ... ok
+test_10_operational_names_and_scheme_review_seed (test_services.MatriServiceTests.test_10_operational_names_and_scheme_review_seed) ... ok
+test_11_scheme_metadata_has_benefit_and_criteria (test_services.MatriServiceTests.test_11_scheme_metadata_has_benefit_and_criteria) ... ok
+test_all_python_files_parse (test_static.StaticProjectTests.test_all_python_files_parse) ... ok
+test_auth_session_contract (test_static.StaticProjectTests.test_auth_session_contract) ... ok
+test_exact_two_primary_pages_per_role (test_static.StaticProjectTests.test_exact_two_primary_pages_per_role) ... ok
+test_required_files_exist (test_static.StaticProjectTests.test_required_files_exist) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.730s
+
+OK

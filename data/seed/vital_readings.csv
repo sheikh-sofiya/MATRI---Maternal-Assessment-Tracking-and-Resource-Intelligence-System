@@ -1,0 +1,1081 @@
+reading_id,patient_id,recorded_at,heart_rate_bpm,spo2_percent,body_temperature_f,systolic_bp_mmhg,diastolic_bp_mmhg,respiratory_rate_per_minute,reading_quality,record_origin,source,activity_level,is_simulated
+VIT-BEN00001-01,BEN00001,2026-05-21T08:00:00,76.0,97.0,97.7,116.0,61.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00001-02,BEN00001,2026-06-04T08:01:00,77.0,96.8,97.8,117.0,61.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00001-03,BEN00001,2026-06-18T08:02:00,77.8,96.6,97.8,118.0,61.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00001-04,BEN00001,2026-07-02T08:03:00,78.8,96.4,97.7,119.0,62.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00001-05,BEN00001,2026-07-16T08:04:00,79.6,96.2,97.6,120.0,62.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00001-06,BEN00001,2026-07-30T08:05:00,80.5,96.0,97.6,121.0,63.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00002-01,BEN00002,2026-05-21T08:01:00,81.0,96.0,98.6,115.0,69.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00002-02,BEN00002,2026-06-04T08:02:00,82.0,95.8,98.6,116.0,69.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00002-03,BEN00002,2026-06-18T08:03:00,82.8,95.6,98.5,117.0,69.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00002-04,BEN00002,2026-07-02T08:04:00,83.8,95.4,98.4,118.0,70.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00002-05,BEN00002,2026-07-16T08:05:00,84.6,95.2,98.4,119.0,70.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00002-06,BEN00002,2026-07-30T08:06:00,85.5,95.0,98.5,120.0,71.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00003-01,BEN00003,2026-05-21T08:02:00,76.0,98.0,98.1,81.0,68.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00003-02,BEN00003,2026-06-04T08:03:00,77.0,97.8,98.0,82.0,68.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00003-03,BEN00003,2026-06-18T08:04:00,77.8,97.6,97.9,83.0,68.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00003-04,BEN00003,2026-07-02T08:05:00,78.8,97.4,97.9,84.0,69.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00003-05,BEN00003,2026-07-16T08:06:00,79.6,97.2,98.0,85.0,69.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00003-06,BEN00003,2026-07-30T08:07:00,80.5,97.0,98.1,86.0,70.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00004-01,BEN00004,2026-05-21T08:03:00,80.0,96.0,98.3,105.0,53.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00004-02,BEN00004,2026-06-04T08:04:00,81.0,95.8,98.2,106.0,53.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00004-03,BEN00004,2026-06-18T08:05:00,81.8,95.6,98.2,107.0,53.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00004-04,BEN00004,2026-07-02T08:06:00,82.8,95.4,98.3,108.0,54.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00004-05,BEN00004,2026-07-16T08:07:00,83.6,95.2,98.4,109.0,54.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00004-06,BEN00004,2026-07-30T08:08:00,84.5,95.0,98.4,110.0,55.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00005-01,BEN00005,2026-05-21T08:04:00,78.0,98.0,98.4,100.0,67.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00005-02,BEN00005,2026-06-04T08:05:00,79.0,97.8,98.4,101.0,67.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00005-03,BEN00005,2026-06-18T08:06:00,79.8,97.6,98.5,102.0,67.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00005-04,BEN00005,2026-07-02T08:07:00,80.8,97.4,98.6,103.0,68.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00005-05,BEN00005,2026-07-16T08:08:00,81.6,97.2,98.6,104.0,68.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00005-06,BEN00005,2026-07-30T08:09:00,82.5,97.0,98.5,105.0,69.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00006-01,BEN00006,2026-05-21T08:05:00,79.0,98.0,98.3,107.0,66.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00006-02,BEN00006,2026-06-04T08:06:00,80.0,97.8,98.4,108.0,66.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00006-03,BEN00006,2026-06-18T08:07:00,80.8,97.6,98.5,109.0,66.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00006-04,BEN00006,2026-07-02T08:08:00,81.8,97.4,98.5,110.0,67.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00006-05,BEN00006,2026-07-16T08:09:00,82.6,97.2,98.4,111.0,67.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00006-06,BEN00006,2026-07-30T08:10:00,83.5,97.0,98.3,112.0,68.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00007-01,BEN00007,2026-05-21T08:06:00,75.0,98.0,98.1,99.0,71.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00007-02,BEN00007,2026-06-04T08:07:00,76.0,97.8,98.2,100.0,71.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00007-03,BEN00007,2026-06-18T08:08:00,76.8,97.6,98.2,101.0,71.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00007-04,BEN00007,2026-07-02T08:09:00,77.8,97.4,98.1,102.0,72.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00007-05,BEN00007,2026-07-16T08:10:00,78.6,97.2,98.0,103.0,72.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00007-06,BEN00007,2026-07-30T08:11:00,79.5,97.0,98.0,104.0,73.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00008-01,BEN00008,2026-05-21T08:07:00,81.0,95.0,97.7,118.0,73.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00008-02,BEN00008,2026-06-04T08:08:00,82.0,94.8,97.7,119.0,73.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00008-03,BEN00008,2026-06-18T08:09:00,82.8,94.6,97.6,120.0,73.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00008-04,BEN00008,2026-07-02T08:10:00,83.8,94.4,97.5,121.0,74.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00008-05,BEN00008,2026-07-16T08:11:00,84.6,94.2,97.5,122.0,74.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00008-06,BEN00008,2026-07-30T08:12:00,85.5,94.0,97.5,123.0,75.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00009-01,BEN00009,2026-05-21T08:08:00,74.0,94.0,98.5,113.0,74.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00009-02,BEN00009,2026-06-04T08:09:00,75.0,93.8,98.4,114.0,74.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00009-03,BEN00009,2026-06-18T08:10:00,75.8,93.6,98.3,115.0,74.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00009-04,BEN00009,2026-07-02T08:11:00,76.8,93.4,98.3,116.0,75.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00009-05,BEN00009,2026-07-16T08:12:00,77.6,93.2,98.3,117.0,75.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00009-06,BEN00009,2026-07-30T08:13:00,78.5,93.0,98.5,118.0,76.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00010-01,BEN00010,2026-05-21T08:09:00,80.0,98.0,97.9,104.0,72.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00010-02,BEN00010,2026-06-04T08:10:00,81.0,97.8,97.8,105.0,72.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00010-03,BEN00010,2026-06-18T08:11:00,81.8,97.6,97.8,106.0,72.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00010-04,BEN00010,2026-07-02T08:12:00,82.8,97.4,97.8,107.0,73.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00010-05,BEN00010,2026-07-16T08:13:00,83.6,97.2,98.0,108.0,73.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00010-06,BEN00010,2026-07-30T08:14:00,84.5,97.0,98.0,109.0,74.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00011-01,BEN00011,2026-05-21T08:10:00,77.0,98.0,97.9,112.0,72.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00011-02,BEN00011,2026-06-04T08:11:00,78.0,97.8,97.9,113.0,72.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00011-03,BEN00011,2026-06-18T08:12:00,78.8,97.6,97.9,114.0,72.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00011-04,BEN00011,2026-07-02T08:13:00,79.8,97.4,98.1,115.0,73.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00011-05,BEN00011,2026-07-16T08:14:00,80.6,97.2,98.1,116.0,73.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00011-06,BEN00011,2026-07-30T08:15:00,81.5,97.0,98.1,117.0,74.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00012-01,BEN00012,2026-05-21T08:11:00,81.0,98.0,98.6,117.0,70.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00012-02,BEN00012,2026-06-04T08:12:00,82.0,97.8,98.6,118.0,70.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00012-03,BEN00012,2026-06-18T08:13:00,82.8,97.6,98.8,119.0,70.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00012-04,BEN00012,2026-07-02T08:14:00,83.8,97.4,98.8,120.0,71.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00012-05,BEN00012,2026-07-16T08:15:00,84.6,97.2,98.8,121.0,71.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00012-06,BEN00012,2026-07-30T08:16:00,85.5,97.0,98.7,122.0,72.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00013-01,BEN00013,2026-05-21T08:12:00,63.0,98.0,98.3,102.0,65.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00013-02,BEN00013,2026-06-04T08:13:00,64.0,97.8,98.5,103.0,65.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00013-03,BEN00013,2026-06-18T08:14:00,64.8,97.6,98.5,104.0,65.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00013-04,BEN00013,2026-07-02T08:15:00,65.8,97.4,98.5,105.0,66.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00013-05,BEN00013,2026-07-16T08:16:00,66.6,97.2,98.4,106.0,66.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00013-06,BEN00013,2026-07-30T08:17:00,67.5,97.0,98.3,107.0,67.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00014-01,BEN00014,2026-05-21T08:13:00,89.0,97.0,97.4,111.0,66.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00014-02,BEN00014,2026-06-04T08:14:00,90.0,96.8,97.4,112.0,66.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00014-03,BEN00014,2026-06-18T08:15:00,90.8,96.6,97.4,113.0,66.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00014-04,BEN00014,2026-07-02T08:16:00,91.8,96.4,97.3,114.0,67.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00014-05,BEN00014,2026-07-16T08:17:00,92.6,96.2,97.2,115.0,67.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00014-06,BEN00014,2026-07-30T08:18:00,93.5,96.0,97.2,116.0,68.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00015-01,BEN00015,2026-05-21T08:14:00,78.0,98.0,98.8,102.0,76.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00015-02,BEN00015,2026-06-04T08:15:00,79.0,97.8,98.8,103.0,76.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00015-03,BEN00015,2026-06-18T08:16:00,79.8,97.6,98.7,104.0,76.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00015-04,BEN00015,2026-07-02T08:17:00,80.8,97.4,98.6,105.0,77.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00015-05,BEN00015,2026-07-16T08:18:00,81.6,97.2,98.6,106.0,77.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00015-06,BEN00015,2026-07-30T08:19:00,82.5,97.0,98.7,107.0,78.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00016-01,BEN00016,2026-05-21T08:15:00,73.0,95.0,99.0,102.0,74.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00016-02,BEN00016,2026-06-04T08:16:00,74.0,94.8,98.9,103.0,74.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00016-03,BEN00016,2026-06-18T08:17:00,74.8,94.6,98.8,104.0,74.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00016-04,BEN00016,2026-07-02T08:18:00,75.8,94.4,98.8,105.0,75.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00016-05,BEN00016,2026-07-16T08:19:00,76.6,94.2,98.9,106.0,75.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00016-06,BEN00016,2026-07-30T08:20:00,77.5,94.0,99.0,107.0,76.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00017-01,BEN00017,2026-05-21T08:16:00,82.0,98.0,98.5,90.0,84.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00017-02,BEN00017,2026-06-04T08:17:00,83.0,97.8,98.4,91.0,84.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00017-03,BEN00017,2026-06-18T08:18:00,83.8,97.6,98.4,92.0,84.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00017-04,BEN00017,2026-07-02T08:19:00,84.8,97.4,98.5,93.0,85.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00017-05,BEN00017,2026-07-16T08:20:00,85.6,97.2,98.6,94.0,85.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00017-06,BEN00017,2026-07-30T08:21:00,86.5,97.0,98.6,95.0,86.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00018-01,BEN00018,2026-05-21T08:17:00,85.0,98.0,98.5,101.0,75.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00018-02,BEN00018,2026-06-04T08:18:00,86.0,97.8,98.5,102.0,75.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00018-03,BEN00018,2026-06-18T08:19:00,86.8,97.6,98.6,103.0,75.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00018-04,BEN00018,2026-07-02T08:20:00,87.8,97.4,98.7,104.0,76.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00018-05,BEN00018,2026-07-16T08:21:00,88.6,97.2,98.7,105.0,76.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00018-06,BEN00018,2026-07-30T08:22:00,89.5,97.0,98.6,106.0,77.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00019-01,BEN00019,2026-05-21T08:18:00,74.0,100.0,98.6,117.0,67.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00019-02,BEN00019,2026-06-04T08:19:00,75.0,99.8,98.7,118.0,67.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00019-03,BEN00019,2026-06-18T08:20:00,75.8,99.6,98.8,119.0,67.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00019-04,BEN00019,2026-07-02T08:21:00,76.8,99.4,98.8,120.0,68.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00019-05,BEN00019,2026-07-16T08:22:00,77.6,99.2,98.7,121.0,68.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00019-06,BEN00019,2026-07-30T08:23:00,78.5,99.0,98.6,122.0,69.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00020-01,BEN00020,2026-05-21T08:19:00,79.0,100.0,98.6,94.0,68.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00020-02,BEN00020,2026-06-04T08:20:00,80.0,99.8,98.7,95.0,68.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00020-03,BEN00020,2026-06-18T08:21:00,80.8,99.6,98.7,96.0,68.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00020-04,BEN00020,2026-07-02T08:22:00,81.8,99.4,98.6,97.0,69.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00020-05,BEN00020,2026-07-16T08:23:00,82.6,99.2,98.5,98.0,69.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00020-06,BEN00020,2026-07-30T08:24:00,83.5,99.0,98.5,99.0,70.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00021-01,BEN00021,2026-05-21T08:20:00,73.0,97.0,98.5,115.0,78.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00021-02,BEN00021,2026-06-04T08:21:00,74.0,96.8,98.5,116.0,78.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00021-03,BEN00021,2026-06-18T08:22:00,74.8,96.6,98.4,117.0,78.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00021-04,BEN00021,2026-07-02T08:23:00,75.8,96.4,98.3,118.0,79.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00021-05,BEN00021,2026-07-16T08:24:00,76.6,96.2,98.3,119.0,79.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00021-06,BEN00021,2026-07-30T08:25:00,77.5,96.0,98.4,120.0,80.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00022-01,BEN00022,2026-05-21T08:21:00,77.0,97.0,98.3,99.0,60.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00022-02,BEN00022,2026-06-04T08:22:00,78.0,96.8,98.2,100.0,60.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00022-03,BEN00022,2026-06-18T08:23:00,78.8,96.6,98.1,101.0,60.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00022-04,BEN00022,2026-07-02T08:24:00,79.8,96.4,98.1,102.0,61.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00022-05,BEN00022,2026-07-16T08:25:00,80.6,96.2,98.2,103.0,61.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00022-06,BEN00022,2026-07-30T08:26:00,81.5,96.0,98.3,104.0,62.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00023-01,BEN00023,2026-05-21T08:22:00,74.0,98.0,98.4,102.0,69.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00023-02,BEN00023,2026-06-04T08:23:00,75.0,97.8,98.3,103.0,69.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00023-03,BEN00023,2026-06-18T08:24:00,75.8,97.6,98.3,104.0,69.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00023-04,BEN00023,2026-07-02T08:25:00,76.8,97.4,98.4,105.0,70.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00023-05,BEN00023,2026-07-16T08:26:00,77.6,97.2,98.5,106.0,70.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00023-06,BEN00023,2026-07-30T08:27:00,78.5,97.0,98.5,107.0,71.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00024-01,BEN00024,2026-05-21T08:23:00,83.0,95.0,97.8,98.0,62.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00024-02,BEN00024,2026-06-04T08:24:00,84.0,94.8,97.8,99.0,62.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00024-03,BEN00024,2026-06-18T08:25:00,84.8,94.6,97.9,100.0,62.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00024-04,BEN00024,2026-07-02T08:26:00,85.8,94.4,98.0,101.0,63.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00024-05,BEN00024,2026-07-16T08:27:00,86.6,94.2,98.0,102.0,63.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00024-06,BEN00024,2026-07-30T08:28:00,87.5,94.0,97.9,103.0,64.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00025-01,BEN00025,2026-05-21T08:24:00,63.0,98.0,98.3,134.0,83.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00025-02,BEN00025,2026-06-04T08:25:00,64.0,97.8,98.4,135.0,83.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00025-03,BEN00025,2026-06-18T08:26:00,64.8,97.6,98.5,136.0,83.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00025-04,BEN00025,2026-07-02T08:27:00,65.8,97.4,98.5,137.0,84.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00025-05,BEN00025,2026-07-16T08:28:00,66.6,97.2,98.4,138.0,84.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00025-06,BEN00025,2026-07-30T08:29:00,67.5,97.0,98.3,139.0,85.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00026-01,BEN00026,2026-05-21T08:25:00,87.0,98.0,97.9,105.0,65.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00026-02,BEN00026,2026-06-04T08:26:00,88.0,97.8,98.0,106.0,65.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00026-03,BEN00026,2026-06-18T08:27:00,88.8,97.6,98.0,107.0,65.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00026-04,BEN00026,2026-07-02T08:28:00,89.8,97.4,97.9,108.0,66.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00026-05,BEN00026,2026-07-16T08:29:00,90.6,97.2,97.8,109.0,66.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00026-06,BEN00026,2026-07-30T08:30:00,91.5,97.0,97.8,110.0,67.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00027-01,BEN00027,2026-05-21T08:26:00,78.0,98.0,98.4,107.0,73.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00027-02,BEN00027,2026-06-04T08:27:00,79.0,97.8,98.4,108.0,73.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00027-03,BEN00027,2026-06-18T08:28:00,79.8,97.6,98.3,109.0,73.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00027-04,BEN00027,2026-07-02T08:29:00,80.8,97.4,98.2,110.0,74.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00027-05,BEN00027,2026-07-16T08:30:00,81.6,97.2,98.2,111.0,74.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00027-06,BEN00027,2026-07-30T08:31:00,82.5,97.0,98.3,112.0,75.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00028-01,BEN00028,2026-05-21T08:27:00,73.0,98.0,98.8,100.0,75.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00028-02,BEN00028,2026-06-04T08:28:00,74.0,97.8,98.7,101.0,75.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00028-03,BEN00028,2026-06-18T08:29:00,74.8,97.6,98.6,102.0,75.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00028-04,BEN00028,2026-07-02T08:30:00,75.8,97.4,98.6,103.0,76.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00028-05,BEN00028,2026-07-16T08:31:00,76.6,97.2,98.7,104.0,76.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00028-06,BEN00028,2026-07-30T08:32:00,77.5,97.0,98.8,105.0,77.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00029-01,BEN00029,2026-05-21T08:28:00,78.0,98.0,98.0,105.0,68.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00029-02,BEN00029,2026-06-04T08:29:00,79.0,97.8,97.9,106.0,68.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00029-03,BEN00029,2026-06-18T08:30:00,79.8,97.6,97.9,107.0,68.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00029-04,BEN00029,2026-07-02T08:31:00,80.8,97.4,98.0,108.0,69.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00029-05,BEN00029,2026-07-16T08:32:00,81.6,97.2,98.1,109.0,69.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00029-06,BEN00029,2026-07-30T08:33:00,82.5,97.0,98.1,110.0,70.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00030-01,BEN00030,2026-05-21T08:29:00,85.0,97.0,98.2,101.0,58.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00030-02,BEN00030,2026-06-04T08:30:00,86.0,96.8,98.2,102.0,58.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00030-03,BEN00030,2026-06-18T08:31:00,86.8,96.6,98.3,103.0,58.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00030-04,BEN00030,2026-07-02T08:32:00,87.8,96.4,98.4,104.0,59.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00030-05,BEN00030,2026-07-16T08:33:00,88.6,96.2,98.4,105.0,59.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00030-06,BEN00030,2026-07-30T08:34:00,89.5,96.0,98.4,106.0,60.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00031-01,BEN00031,2026-05-21T08:30:00,86.0,98.0,98.0,114.0,60.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00031-02,BEN00031,2026-06-04T08:31:00,87.0,97.8,98.1,115.0,60.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00031-03,BEN00031,2026-06-18T08:32:00,87.8,97.6,98.2,116.0,60.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00031-04,BEN00031,2026-07-02T08:33:00,88.8,97.4,98.2,117.0,61.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00031-05,BEN00031,2026-07-16T08:34:00,89.6,97.2,98.2,118.0,61.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00031-06,BEN00031,2026-07-30T08:35:00,90.5,97.0,98.0,119.0,62.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00032-01,BEN00032,2026-05-21T08:31:00,71.0,95.0,97.8,112.0,69.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00032-02,BEN00032,2026-06-04T08:32:00,72.0,94.8,97.9,113.0,69.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00032-03,BEN00032,2026-06-18T08:33:00,72.8,94.6,97.9,114.0,69.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00032-04,BEN00032,2026-07-02T08:34:00,73.8,94.4,97.9,115.0,70.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00032-05,BEN00032,2026-07-16T08:35:00,74.6,94.2,97.7,116.0,70.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00032-06,BEN00032,2026-07-30T08:36:00,75.5,94.0,97.7,117.0,71.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00033-01,BEN00033,2026-05-21T08:32:00,74.0,97.0,98.1,108.0,69.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00033-02,BEN00033,2026-06-04T08:33:00,75.0,96.8,98.1,109.0,69.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00033-03,BEN00033,2026-06-18T08:34:00,75.8,96.6,98.1,110.0,69.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00033-04,BEN00033,2026-07-02T08:35:00,76.8,96.4,97.9,111.0,70.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00033-05,BEN00033,2026-07-16T08:36:00,77.6,96.2,97.9,112.0,70.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00033-06,BEN00033,2026-07-30T08:37:00,78.5,96.0,97.9,113.0,71.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00034-01,BEN00034,2026-05-21T08:33:00,85.0,96.0,98.2,103.0,72.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00034-02,BEN00034,2026-06-04T08:34:00,86.0,95.8,98.2,104.0,72.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00034-03,BEN00034,2026-06-18T08:35:00,86.8,95.6,98.0,105.0,72.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00034-04,BEN00034,2026-07-02T08:36:00,87.8,95.4,98.0,106.0,73.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00034-05,BEN00034,2026-07-16T08:37:00,88.6,95.2,98.0,107.0,73.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00034-06,BEN00034,2026-07-30T08:38:00,89.5,95.0,98.1,108.0,74.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00035-01,BEN00035,2026-05-21T08:34:00,81.0,98.0,98.6,104.0,65.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00035-02,BEN00035,2026-06-04T08:35:00,82.0,97.8,98.4,105.0,65.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00035-03,BEN00035,2026-06-18T08:36:00,82.8,97.6,98.4,106.0,65.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00035-04,BEN00035,2026-07-02T08:37:00,83.8,97.4,98.4,107.0,66.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00035-05,BEN00035,2026-07-16T08:38:00,84.6,97.2,98.5,108.0,66.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00035-06,BEN00035,2026-07-30T08:39:00,85.5,97.0,98.6,109.0,67.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00036-01,BEN00036,2026-05-21T08:35:00,72.0,95.0,98.3,101.0,62.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00036-02,BEN00036,2026-06-04T08:36:00,73.0,94.8,98.3,102.0,62.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00036-03,BEN00036,2026-06-18T08:37:00,73.8,94.6,98.3,103.0,62.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00036-04,BEN00036,2026-07-02T08:38:00,74.8,94.4,98.4,104.0,63.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00036-05,BEN00036,2026-07-16T08:39:00,75.6,94.2,98.5,105.0,63.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00036-06,BEN00036,2026-07-30T08:40:00,76.5,94.0,98.5,106.0,64.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00037-01,BEN00037,2026-05-21T08:36:00,76.0,96.0,98.5,103.0,70.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00037-02,BEN00037,2026-06-04T08:37:00,77.0,95.8,98.5,104.0,70.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00037-03,BEN00037,2026-06-18T08:38:00,77.8,95.6,98.6,105.0,70.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00037-04,BEN00037,2026-07-02T08:39:00,78.8,95.4,98.7,106.0,71.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00037-05,BEN00037,2026-07-16T08:40:00,79.6,95.2,98.7,107.0,71.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00037-06,BEN00037,2026-07-30T08:41:00,80.5,95.0,98.6,108.0,72.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00038-01,BEN00038,2026-05-21T08:37:00,73.0,96.0,98.0,113.0,73.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00038-02,BEN00038,2026-06-04T08:38:00,74.0,95.8,98.1,114.0,73.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00038-03,BEN00038,2026-06-18T08:39:00,74.8,95.6,98.2,115.0,73.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00038-04,BEN00038,2026-07-02T08:40:00,75.8,95.4,98.2,116.0,74.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00038-05,BEN00038,2026-07-16T08:41:00,76.6,95.2,98.1,117.0,74.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00038-06,BEN00038,2026-07-30T08:42:00,77.5,95.0,98.0,118.0,75.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00039-01,BEN00039,2026-05-21T08:38:00,77.0,95.0,97.9,115.0,69.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00039-02,BEN00039,2026-06-04T08:39:00,78.0,94.8,98.0,116.0,69.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00039-03,BEN00039,2026-06-18T08:40:00,78.8,94.6,98.0,117.0,69.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00039-04,BEN00039,2026-07-02T08:41:00,79.8,94.4,97.9,118.0,70.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00039-05,BEN00039,2026-07-16T08:42:00,80.6,94.2,97.8,119.0,70.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00039-06,BEN00039,2026-07-30T08:43:00,81.5,94.0,97.8,120.0,71.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00040-01,BEN00040,2026-05-21T08:39:00,82.0,96.0,98.1,109.0,71.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00040-02,BEN00040,2026-06-04T08:40:00,83.0,95.8,98.1,110.0,71.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00040-03,BEN00040,2026-06-18T08:41:00,83.8,95.6,98.0,111.0,71.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00040-04,BEN00040,2026-07-02T08:42:00,84.8,95.4,97.9,112.0,72.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00040-05,BEN00040,2026-07-16T08:43:00,85.6,95.2,97.9,113.0,72.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00040-06,BEN00040,2026-07-30T08:44:00,86.5,95.0,98.0,114.0,73.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00041-01,BEN00041,2026-05-21T08:40:00,73.0,98.0,98.9,93.0,57.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00041-02,BEN00041,2026-06-04T08:41:00,74.0,97.8,98.8,94.0,57.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00041-03,BEN00041,2026-06-18T08:42:00,74.8,97.6,98.7,95.0,57.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00041-04,BEN00041,2026-07-02T08:43:00,75.8,97.4,98.7,96.0,58.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00041-05,BEN00041,2026-07-16T08:44:00,76.6,97.2,98.8,97.0,58.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00041-06,BEN00041,2026-07-30T08:45:00,77.5,97.0,98.9,98.0,59.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00042-01,BEN00042,2026-05-21T08:41:00,74.0,98.0,98.2,100.0,62.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00042-02,BEN00042,2026-06-04T08:42:00,75.0,97.8,98.1,101.0,62.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00042-03,BEN00042,2026-06-18T08:43:00,75.8,97.6,98.1,102.0,62.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00042-04,BEN00042,2026-07-02T08:44:00,76.8,97.4,98.2,103.0,63.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00042-05,BEN00042,2026-07-16T08:45:00,77.6,97.2,98.3,104.0,63.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00042-06,BEN00042,2026-07-30T08:46:00,78.5,97.0,98.3,105.0,64.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00043-01,BEN00043,2026-05-21T08:42:00,68.0,96.0,98.3,100.0,71.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00043-02,BEN00043,2026-06-04T08:43:00,69.0,95.8,98.3,101.0,71.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00043-03,BEN00043,2026-06-18T08:44:00,69.8,95.6,98.4,102.0,71.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00043-04,BEN00043,2026-07-02T08:45:00,70.8,95.4,98.5,103.0,72.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00043-05,BEN00043,2026-07-16T08:46:00,71.6,95.2,98.5,104.0,72.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00043-06,BEN00043,2026-07-30T08:47:00,72.5,95.0,98.4,105.0,73.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00044-01,BEN00044,2026-05-21T08:43:00,74.0,98.0,97.5,121.0,71.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00044-02,BEN00044,2026-06-04T08:44:00,75.0,97.8,97.6,122.0,71.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00044-03,BEN00044,2026-06-18T08:45:00,75.8,97.6,97.7,123.0,71.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00044-04,BEN00044,2026-07-02T08:46:00,76.8,97.4,97.7,124.0,72.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00044-05,BEN00044,2026-07-16T08:47:00,77.6,97.2,97.6,125.0,72.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00044-06,BEN00044,2026-07-30T08:48:00,78.5,97.0,97.5,126.0,73.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00045-01,BEN00045,2026-05-21T08:44:00,67.0,96.0,98.0,121.0,73.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00045-02,BEN00045,2026-06-04T08:45:00,68.0,95.8,98.1,122.0,73.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00045-03,BEN00045,2026-06-18T08:46:00,68.8,95.6,98.1,123.0,73.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00045-04,BEN00045,2026-07-02T08:47:00,69.8,95.4,98.0,124.0,74.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00045-05,BEN00045,2026-07-16T08:48:00,70.6,95.2,97.9,125.0,74.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00045-06,BEN00045,2026-07-30T08:49:00,71.5,95.0,97.9,126.0,75.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00046-01,BEN00046,2026-05-21T08:45:00,68.0,98.0,98.9,111.0,56.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00046-02,BEN00046,2026-06-04T08:46:00,69.0,97.8,98.9,112.0,56.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00046-03,BEN00046,2026-06-18T08:47:00,69.8,97.6,98.8,113.0,56.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00046-04,BEN00046,2026-07-02T08:48:00,70.8,97.4,98.7,114.0,57.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00046-05,BEN00046,2026-07-16T08:49:00,71.6,97.2,98.7,115.0,57.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00046-06,BEN00046,2026-07-30T08:50:00,72.5,97.0,98.8,116.0,58.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00047-01,BEN00047,2026-05-21T08:46:00,76.0,98.0,98.9,111.0,63.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00047-02,BEN00047,2026-06-04T08:47:00,77.0,97.8,98.8,112.0,63.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00047-03,BEN00047,2026-06-18T08:48:00,77.8,97.6,98.7,113.0,63.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00047-04,BEN00047,2026-07-02T08:49:00,78.8,97.4,98.7,114.0,64.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00047-05,BEN00047,2026-07-16T08:50:00,79.6,97.2,98.8,115.0,64.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00047-06,BEN00047,2026-07-30T08:51:00,80.5,97.0,98.9,116.0,65.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00048-01,BEN00048,2026-05-21T08:47:00,79.0,99.0,98.6,114.0,66.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00048-02,BEN00048,2026-06-04T08:48:00,80.0,98.8,98.5,115.0,66.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00048-03,BEN00048,2026-06-18T08:49:00,80.8,98.6,98.5,116.0,66.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00048-04,BEN00048,2026-07-02T08:50:00,81.8,98.4,98.6,117.0,67.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00048-05,BEN00048,2026-07-16T08:51:00,82.6,98.2,98.7,118.0,67.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00048-06,BEN00048,2026-07-30T08:52:00,83.5,98.0,98.7,119.0,68.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00049-01,BEN00049,2026-05-21T08:48:00,76.0,93.0,98.4,97.0,70.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00049-02,BEN00049,2026-06-04T08:49:00,77.0,92.8,98.4,98.0,70.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00049-03,BEN00049,2026-06-18T08:50:00,77.8,92.6,98.5,99.0,70.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00049-04,BEN00049,2026-07-02T08:51:00,78.8,92.4,98.6,100.0,71.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00049-05,BEN00049,2026-07-16T08:52:00,79.6,92.2,98.6,101.0,71.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00049-06,BEN00049,2026-07-30T08:53:00,80.5,92.0,98.5,102.0,72.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00050-01,BEN00050,2026-05-21T08:49:00,79.0,96.0,97.7,112.0,68.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00050-02,BEN00050,2026-06-04T08:50:00,80.0,95.8,97.8,113.0,68.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00050-03,BEN00050,2026-06-18T08:51:00,80.8,95.6,97.9,114.0,68.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00050-04,BEN00050,2026-07-02T08:52:00,81.8,95.4,97.9,115.0,69.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00050-05,BEN00050,2026-07-16T08:53:00,82.6,95.2,97.8,116.0,69.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00050-06,BEN00050,2026-07-30T08:54:00,83.5,95.0,97.7,117.0,70.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00051-01,BEN00051,2026-05-21T08:50:00,79.0,95.0,98.4,116.0,61.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00051-02,BEN00051,2026-06-04T08:51:00,80.0,94.8,98.5,117.0,61.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00051-03,BEN00051,2026-06-18T08:52:00,80.8,94.6,98.5,118.0,61.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00051-04,BEN00051,2026-07-02T08:53:00,81.8,94.4,98.4,119.0,62.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00051-05,BEN00051,2026-07-16T08:54:00,82.6,94.2,98.3,120.0,62.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00051-06,BEN00051,2026-07-30T08:55:00,83.5,94.0,98.3,121.0,63.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00052-01,BEN00052,2026-05-21T08:51:00,87.0,94.0,98.1,116.0,70.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00052-02,BEN00052,2026-06-04T08:52:00,88.0,93.8,98.1,117.0,70.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00052-03,BEN00052,2026-06-18T08:53:00,88.8,93.6,98.0,118.0,70.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00052-04,BEN00052,2026-07-02T08:54:00,89.8,93.4,97.9,119.0,71.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00052-05,BEN00052,2026-07-16T08:55:00,90.6,93.2,97.9,120.0,71.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00052-06,BEN00052,2026-07-30T08:56:00,91.5,93.0,97.9,121.0,72.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00053-01,BEN00053,2026-05-21T08:52:00,68.0,98.0,98.7,108.0,65.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00053-02,BEN00053,2026-06-04T08:53:00,69.0,97.8,98.6,109.0,65.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00053-03,BEN00053,2026-06-18T08:54:00,69.8,97.6,98.5,110.0,65.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00053-04,BEN00053,2026-07-02T08:55:00,70.8,97.4,98.5,111.0,66.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00053-05,BEN00053,2026-07-16T08:56:00,71.6,97.2,98.5,112.0,66.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00053-06,BEN00053,2026-07-30T08:57:00,72.5,97.0,98.7,113.0,67.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00054-01,BEN00054,2026-05-21T08:53:00,73.0,96.0,98.3,94.0,66.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00054-02,BEN00054,2026-06-04T08:54:00,74.0,95.8,98.2,95.0,66.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00054-03,BEN00054,2026-06-18T08:55:00,74.8,95.6,98.2,96.0,66.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00054-04,BEN00054,2026-07-02T08:56:00,75.8,95.4,98.2,97.0,67.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00054-05,BEN00054,2026-07-16T08:57:00,76.6,95.2,98.4,98.0,67.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00054-06,BEN00054,2026-07-30T08:58:00,77.5,95.0,98.4,99.0,68.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00055-01,BEN00055,2026-05-21T08:54:00,77.0,94.0,98.3,107.0,69.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00055-02,BEN00055,2026-06-04T08:55:00,78.0,93.8,98.3,108.0,69.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00055-03,BEN00055,2026-06-18T08:56:00,78.8,93.6,98.3,109.0,69.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00055-04,BEN00055,2026-07-02T08:57:00,79.8,93.4,98.5,110.0,70.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00055-05,BEN00055,2026-07-16T08:58:00,80.6,93.2,98.5,111.0,70.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00055-06,BEN00055,2026-07-30T08:59:00,81.5,93.0,98.5,112.0,71.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00056-01,BEN00056,2026-05-21T08:55:00,92.0,97.0,98.5,104.0,65.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00056-02,BEN00056,2026-06-04T08:56:00,93.0,96.8,98.5,105.0,65.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00056-03,BEN00056,2026-06-18T08:57:00,93.8,96.6,98.7,106.0,65.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00056-04,BEN00056,2026-07-02T08:58:00,94.8,96.4,98.7,107.0,66.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00056-05,BEN00056,2026-07-16T08:59:00,95.6,96.2,98.7,108.0,66.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00056-06,BEN00056,2026-07-30T08:00:00,96.5,96.0,98.6,109.0,67.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00057-01,BEN00057,2026-05-21T08:56:00,72.0,98.0,97.9,107.0,73.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00057-02,BEN00057,2026-06-04T08:57:00,73.0,97.8,98.1,108.0,73.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00057-03,BEN00057,2026-06-18T08:58:00,73.8,97.6,98.1,109.0,73.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00057-04,BEN00057,2026-07-02T08:59:00,74.8,97.4,98.1,110.0,74.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00057-05,BEN00057,2026-07-16T08:00:00,75.6,97.2,98.0,111.0,74.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00057-06,BEN00057,2026-07-30T08:01:00,76.5,97.0,97.9,112.0,75.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00058-01,BEN00058,2026-05-21T08:57:00,75.0,98.0,98.6,116.0,66.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00058-02,BEN00058,2026-06-04T08:58:00,76.0,97.8,98.6,117.0,66.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00058-03,BEN00058,2026-06-18T08:59:00,76.8,97.6,98.6,118.0,66.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00058-04,BEN00058,2026-07-02T08:00:00,77.8,97.4,98.5,119.0,67.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00058-05,BEN00058,2026-07-16T08:01:00,78.6,97.2,98.4,120.0,67.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00058-06,BEN00058,2026-07-30T08:02:00,79.5,97.0,98.4,121.0,68.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00059-01,BEN00059,2026-05-21T08:58:00,70.0,97.0,98.5,120.0,71.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00059-02,BEN00059,2026-06-04T08:59:00,71.0,96.8,98.5,121.0,71.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00059-03,BEN00059,2026-06-18T08:00:00,71.8,96.6,98.4,122.0,71.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00059-04,BEN00059,2026-07-02T08:01:00,72.8,96.4,98.3,123.0,72.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00059-05,BEN00059,2026-07-16T08:02:00,73.6,96.2,98.3,124.0,72.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00059-06,BEN00059,2026-07-30T08:03:00,74.5,96.0,98.4,125.0,73.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00060-01,BEN00060,2026-05-21T08:59:00,79.0,99.0,98.2,119.0,71.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00060-02,BEN00060,2026-06-04T08:00:00,80.0,98.8,98.1,120.0,71.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00060-03,BEN00060,2026-06-18T08:01:00,80.8,98.6,98.0,121.0,71.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00060-04,BEN00060,2026-07-02T08:02:00,81.8,98.4,98.0,122.0,72.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00060-05,BEN00060,2026-07-16T08:03:00,82.6,98.2,98.1,123.0,72.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00060-06,BEN00060,2026-07-30T08:04:00,83.5,98.0,98.2,124.0,73.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00061-01,BEN00061,2026-05-21T08:00:00,83.0,98.0,98.5,89.0,61.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00061-02,BEN00061,2026-06-04T08:01:00,84.0,97.8,98.4,90.0,61.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00061-03,BEN00061,2026-06-18T08:02:00,84.8,97.6,98.4,91.0,61.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00061-04,BEN00061,2026-07-02T08:03:00,85.8,97.4,98.5,92.0,62.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00061-05,BEN00061,2026-07-16T08:04:00,86.6,97.2,98.6,93.0,62.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00061-06,BEN00061,2026-07-30T08:05:00,87.5,97.0,98.6,94.0,63.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00062-01,BEN00062,2026-05-21T08:01:00,69.0,97.0,98.5,117.0,69.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00062-02,BEN00062,2026-06-04T08:02:00,70.0,96.8,98.5,118.0,69.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00062-03,BEN00062,2026-06-18T08:03:00,70.8,96.6,98.6,119.0,69.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00062-04,BEN00062,2026-07-02T08:04:00,71.8,96.4,98.7,120.0,70.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00062-05,BEN00062,2026-07-16T08:05:00,72.6,96.2,98.7,121.0,70.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00062-06,BEN00062,2026-07-30T08:06:00,73.5,96.0,98.6,122.0,71.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00063-01,BEN00063,2026-05-21T08:02:00,85.0,91.0,98.4,128.0,81.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00063-02,BEN00063,2026-06-04T08:03:00,86.0,90.8,98.5,129.0,81.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00063-03,BEN00063,2026-06-18T08:04:00,86.8,90.6,98.6,130.0,81.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00063-04,BEN00063,2026-07-02T08:05:00,87.8,90.4,98.6,131.0,82.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00063-05,BEN00063,2026-07-16T08:06:00,88.6,90.2,98.5,132.0,82.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00063-06,BEN00063,2026-07-30T08:07:00,89.5,90.0,98.4,133.0,83.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00064-01,BEN00064,2026-05-21T08:03:00,75.0,97.0,97.6,111.0,72.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00064-02,BEN00064,2026-06-04T08:04:00,76.0,96.8,97.7,112.0,72.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00064-03,BEN00064,2026-06-18T08:05:00,76.8,96.6,97.7,113.0,72.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00064-04,BEN00064,2026-07-02T08:06:00,77.8,96.4,97.6,114.0,73.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00064-05,BEN00064,2026-07-16T08:07:00,78.6,96.2,97.5,115.0,73.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00064-06,BEN00064,2026-07-30T08:08:00,79.5,96.0,97.5,116.0,74.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00065-01,BEN00065,2026-05-21T08:04:00,83.0,96.0,98.7,106.0,73.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00065-02,BEN00065,2026-06-04T08:05:00,84.0,95.8,98.7,107.0,73.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00065-03,BEN00065,2026-06-18T08:06:00,84.8,95.6,98.6,108.0,73.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00065-04,BEN00065,2026-07-02T08:07:00,85.8,95.4,98.5,109.0,74.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00065-05,BEN00065,2026-07-16T08:08:00,86.6,95.2,98.5,110.0,74.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00065-06,BEN00065,2026-07-30T08:09:00,87.5,95.0,98.6,111.0,75.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00066-01,BEN00066,2026-05-21T08:05:00,70.0,99.0,97.9,102.0,65.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00066-02,BEN00066,2026-06-04T08:06:00,71.0,98.8,97.8,103.0,65.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00066-03,BEN00066,2026-06-18T08:07:00,71.8,98.6,97.7,104.0,65.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00066-04,BEN00066,2026-07-02T08:08:00,72.8,98.4,97.7,105.0,66.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00066-05,BEN00066,2026-07-16T08:09:00,73.6,98.2,97.8,106.0,66.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00066-06,BEN00066,2026-07-30T08:10:00,74.5,98.0,97.9,107.0,67.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00067-01,BEN00067,2026-05-21T08:06:00,73.0,98.0,98.8,93.0,75.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00067-02,BEN00067,2026-06-04T08:07:00,74.0,97.8,98.7,94.0,75.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00067-03,BEN00067,2026-06-18T08:08:00,74.8,97.6,98.7,95.0,75.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00067-04,BEN00067,2026-07-02T08:09:00,75.8,97.4,98.8,96.0,76.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00067-05,BEN00067,2026-07-16T08:10:00,76.6,97.2,98.9,97.0,76.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00067-06,BEN00067,2026-07-30T08:11:00,77.5,97.0,98.9,98.0,77.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00068-01,BEN00068,2026-05-21T08:07:00,72.0,96.0,97.9,119.0,72.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00068-02,BEN00068,2026-06-04T08:08:00,73.0,95.8,97.9,120.0,72.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00068-03,BEN00068,2026-06-18T08:09:00,73.8,95.6,98.0,121.0,72.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00068-04,BEN00068,2026-07-02T08:10:00,74.8,95.4,98.1,122.0,73.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00068-05,BEN00068,2026-07-16T08:11:00,75.6,95.2,98.1,123.0,73.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00068-06,BEN00068,2026-07-30T08:12:00,76.5,95.0,98.0,124.0,74.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00069-01,BEN00069,2026-05-21T08:08:00,64.0,97.0,97.7,121.0,71.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00069-02,BEN00069,2026-06-04T08:09:00,65.0,96.8,97.8,122.0,71.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00069-03,BEN00069,2026-06-18T08:10:00,65.8,96.6,97.9,123.0,71.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00069-04,BEN00069,2026-07-02T08:11:00,66.8,96.4,97.9,124.0,72.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00069-05,BEN00069,2026-07-16T08:12:00,67.6,96.2,97.8,125.0,72.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00069-06,BEN00069,2026-07-30T08:13:00,68.5,96.0,97.7,126.0,73.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00070-01,BEN00070,2026-05-21T08:09:00,64.0,96.0,98.7,104.0,67.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00070-02,BEN00070,2026-06-04T08:10:00,65.0,95.8,98.8,105.0,67.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00070-03,BEN00070,2026-06-18T08:11:00,65.8,95.6,98.8,106.0,67.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00070-04,BEN00070,2026-07-02T08:12:00,66.8,95.4,98.7,107.0,68.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00070-05,BEN00070,2026-07-16T08:13:00,67.6,95.2,98.6,108.0,68.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00070-06,BEN00070,2026-07-30T08:14:00,68.5,95.0,98.6,109.0,69.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00071-01,BEN00071,2026-05-21T08:10:00,77.0,98.0,98.8,104.0,61.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00071-02,BEN00071,2026-06-04T08:11:00,78.0,97.8,98.8,105.0,61.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00071-03,BEN00071,2026-06-18T08:12:00,78.8,97.6,98.7,106.0,61.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00071-04,BEN00071,2026-07-02T08:13:00,79.8,97.4,98.6,107.0,62.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00071-05,BEN00071,2026-07-16T08:14:00,80.6,97.2,98.6,108.0,62.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00071-06,BEN00071,2026-07-30T08:15:00,81.5,97.0,98.7,109.0,63.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00072-01,BEN00072,2026-05-21T08:11:00,77.0,99.0,99.0,121.0,76.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00072-02,BEN00072,2026-06-04T08:12:00,78.0,98.8,98.9,122.0,76.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00072-03,BEN00072,2026-06-18T08:13:00,78.8,98.6,98.8,123.0,76.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00072-04,BEN00072,2026-07-02T08:14:00,79.8,98.4,98.8,124.0,77.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00072-05,BEN00072,2026-07-16T08:15:00,80.6,98.2,98.9,125.0,77.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00072-06,BEN00072,2026-07-30T08:16:00,81.5,98.0,99.0,126.0,78.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00073-01,BEN00073,2026-05-21T08:12:00,79.0,94.0,98.4,109.0,60.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00073-02,BEN00073,2026-06-04T08:13:00,80.0,93.8,98.3,110.0,60.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00073-03,BEN00073,2026-06-18T08:14:00,80.8,93.6,98.3,111.0,60.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00073-04,BEN00073,2026-07-02T08:15:00,81.8,93.4,98.4,112.0,61.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00073-05,BEN00073,2026-07-16T08:16:00,82.6,93.2,98.5,113.0,61.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00073-06,BEN00073,2026-07-30T08:17:00,83.5,93.0,98.5,114.0,62.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00074-01,BEN00074,2026-05-21T08:13:00,67.0,96.0,98.0,107.0,72.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00074-02,BEN00074,2026-06-04T08:14:00,68.0,95.8,98.0,108.0,72.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00074-03,BEN00074,2026-06-18T08:15:00,68.8,95.6,98.1,109.0,72.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00074-04,BEN00074,2026-07-02T08:16:00,69.8,95.4,98.2,110.0,73.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00074-05,BEN00074,2026-07-16T08:17:00,70.6,95.2,98.2,111.0,73.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00074-06,BEN00074,2026-07-30T08:18:00,71.5,95.0,98.2,112.0,74.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00075-01,BEN00075,2026-05-21T08:14:00,70.0,98.0,98.0,114.0,66.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00075-02,BEN00075,2026-06-04T08:15:00,71.0,97.8,98.1,115.0,66.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00075-03,BEN00075,2026-06-18T08:16:00,71.8,97.6,98.2,116.0,66.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00075-04,BEN00075,2026-07-02T08:17:00,72.8,97.4,98.2,117.0,67.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00075-05,BEN00075,2026-07-16T08:18:00,73.6,97.2,98.2,118.0,67.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00075-06,BEN00075,2026-07-30T08:19:00,74.5,97.0,98.0,119.0,68.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00076-01,BEN00076,2026-05-21T08:15:00,94.0,96.0,97.9,94.0,64.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00076-02,BEN00076,2026-06-04T08:16:00,95.0,95.8,98.0,95.0,64.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00076-03,BEN00076,2026-06-18T08:17:00,95.8,95.6,98.0,96.0,64.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00076-04,BEN00076,2026-07-02T08:18:00,96.8,95.4,98.0,97.0,65.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00076-05,BEN00076,2026-07-16T08:19:00,97.6,95.2,97.8,98.0,65.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00076-06,BEN00076,2026-07-30T08:20:00,98.5,95.0,97.8,99.0,66.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00077-01,BEN00077,2026-05-21T08:16:00,75.0,96.0,98.5,102.0,67.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00077-02,BEN00077,2026-06-04T08:17:00,76.0,95.8,98.5,103.0,67.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00077-03,BEN00077,2026-06-18T08:18:00,76.8,95.6,98.5,104.0,67.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00077-04,BEN00077,2026-07-02T08:19:00,77.8,95.4,98.3,105.0,68.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00077-05,BEN00077,2026-07-16T08:20:00,78.6,95.2,98.3,106.0,68.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00077-06,BEN00077,2026-07-30T08:21:00,79.5,95.0,98.3,107.0,69.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00078-01,BEN00078,2026-05-21T08:17:00,65.0,98.0,98.6,105.0,66.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00078-02,BEN00078,2026-06-04T08:18:00,66.0,97.8,98.6,106.0,66.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00078-03,BEN00078,2026-06-18T08:19:00,66.8,97.6,98.4,107.0,66.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00078-04,BEN00078,2026-07-02T08:20:00,67.8,97.4,98.4,108.0,67.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00078-05,BEN00078,2026-07-16T08:21:00,68.6,97.2,98.4,109.0,67.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00078-06,BEN00078,2026-07-30T08:22:00,69.5,97.0,98.5,110.0,68.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00079-01,BEN00079,2026-05-21T08:18:00,68.0,99.0,98.4,106.0,66.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00079-02,BEN00079,2026-06-04T08:19:00,69.0,98.8,98.2,107.0,66.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00079-03,BEN00079,2026-06-18T08:20:00,69.8,98.6,98.2,108.0,66.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00079-04,BEN00079,2026-07-02T08:21:00,70.8,98.4,98.2,109.0,67.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00079-05,BEN00079,2026-07-16T08:22:00,71.6,98.2,98.3,110.0,67.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00079-06,BEN00079,2026-07-30T08:23:00,72.5,98.0,98.4,111.0,68.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00080-01,BEN00080,2026-05-21T08:19:00,86.0,97.0,98.0,127.0,70.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00080-02,BEN00080,2026-06-04T08:20:00,87.0,96.8,98.0,128.0,70.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00080-03,BEN00080,2026-06-18T08:21:00,87.8,96.6,98.0,129.0,70.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00080-04,BEN00080,2026-07-02T08:22:00,88.8,96.4,98.1,130.0,71.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00080-05,BEN00080,2026-07-16T08:23:00,89.6,96.2,98.2,131.0,71.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00080-06,BEN00080,2026-07-30T08:24:00,90.5,96.0,98.2,132.0,72.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00081-01,BEN00081,2026-05-21T08:20:00,72.0,98.0,98.6,123.0,81.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00081-02,BEN00081,2026-06-04T08:21:00,73.0,97.8,98.6,124.0,81.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00081-03,BEN00081,2026-06-18T08:22:00,73.8,97.6,98.7,125.0,81.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00081-04,BEN00081,2026-07-02T08:23:00,74.8,97.4,98.8,126.0,82.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00081-05,BEN00081,2026-07-16T08:24:00,75.6,97.2,98.8,127.0,82.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00081-06,BEN00081,2026-07-30T08:25:00,76.5,97.0,98.7,128.0,83.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00082-01,BEN00082,2026-05-21T08:21:00,82.0,96.0,100.1,110.0,66.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00082-02,BEN00082,2026-06-04T08:22:00,83.0,95.8,100.2,111.0,66.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00082-03,BEN00082,2026-06-18T08:23:00,83.8,95.6,100.3,112.0,66.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00082-04,BEN00082,2026-07-02T08:24:00,84.8,95.4,100.3,113.0,67.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00082-05,BEN00082,2026-07-16T08:25:00,85.6,95.2,100.2,114.0,67.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00082-06,BEN00082,2026-07-30T08:26:00,86.5,95.0,100.1,115.0,68.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00083-01,BEN00083,2026-05-21T08:22:00,88.0,98.0,98.3,105.0,67.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00083-02,BEN00083,2026-06-04T08:23:00,89.0,97.8,98.4,106.0,67.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00083-03,BEN00083,2026-06-18T08:24:00,89.8,97.6,98.4,107.0,67.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00083-04,BEN00083,2026-07-02T08:25:00,90.8,97.4,98.3,108.0,68.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00083-05,BEN00083,2026-07-16T08:26:00,91.6,97.2,98.2,109.0,68.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00083-06,BEN00083,2026-07-30T08:27:00,92.5,97.0,98.2,110.0,69.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00084-01,BEN00084,2026-05-21T08:23:00,81.0,95.0,98.4,112.0,78.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00084-02,BEN00084,2026-06-04T08:24:00,82.0,94.8,98.4,113.0,78.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00084-03,BEN00084,2026-06-18T08:25:00,82.8,94.6,98.3,114.0,78.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00084-04,BEN00084,2026-07-02T08:26:00,83.8,94.4,98.2,115.0,79.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00084-05,BEN00084,2026-07-16T08:27:00,84.6,94.2,98.2,116.0,79.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00084-06,BEN00084,2026-07-30T08:28:00,85.5,94.0,98.3,117.0,80.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00085-01,BEN00085,2026-05-21T08:24:00,72.0,97.0,98.9,109.0,64.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00085-02,BEN00085,2026-06-04T08:25:00,73.0,96.8,98.8,110.0,64.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00085-03,BEN00085,2026-06-18T08:26:00,73.8,96.6,98.7,111.0,64.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00085-04,BEN00085,2026-07-02T08:27:00,74.8,96.4,98.7,112.0,65.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00085-05,BEN00085,2026-07-16T08:28:00,75.6,96.2,98.8,113.0,65.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00085-06,BEN00085,2026-07-30T08:29:00,76.5,96.0,98.9,114.0,66.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00086-01,BEN00086,2026-05-21T08:25:00,85.0,95.0,97.9,100.0,60.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00086-02,BEN00086,2026-06-04T08:26:00,86.0,94.8,97.8,101.0,60.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00086-03,BEN00086,2026-06-18T08:27:00,86.8,94.6,97.8,102.0,60.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00086-04,BEN00086,2026-07-02T08:28:00,87.8,94.4,97.9,103.0,61.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00086-05,BEN00086,2026-07-16T08:29:00,88.6,94.2,98.0,104.0,61.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00086-06,BEN00086,2026-07-30T08:30:00,89.5,94.0,98.0,105.0,62.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00087-01,BEN00087,2026-05-21T08:26:00,70.0,96.0,98.0,121.0,72.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00087-02,BEN00087,2026-06-04T08:27:00,71.0,95.8,98.0,122.0,72.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00087-03,BEN00087,2026-06-18T08:28:00,71.8,95.6,98.1,123.0,72.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00087-04,BEN00087,2026-07-02T08:29:00,72.8,95.4,98.2,124.0,73.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00087-05,BEN00087,2026-07-16T08:30:00,73.6,95.2,98.2,125.0,73.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00087-06,BEN00087,2026-07-30T08:31:00,74.5,95.0,98.1,126.0,74.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00088-01,BEN00088,2026-05-21T08:27:00,84.0,98.0,98.7,110.0,64.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00088-02,BEN00088,2026-06-04T08:28:00,85.0,97.8,98.8,111.0,64.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00088-03,BEN00088,2026-06-18T08:29:00,85.8,97.6,98.9,112.0,64.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00088-04,BEN00088,2026-07-02T08:30:00,86.8,97.4,98.9,113.0,65.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00088-05,BEN00088,2026-07-16T08:31:00,87.6,97.2,98.8,114.0,65.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00088-06,BEN00088,2026-07-30T08:32:00,88.5,97.0,98.7,115.0,66.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00089-01,BEN00089,2026-05-21T08:28:00,74.0,98.0,98.7,102.0,72.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00089-02,BEN00089,2026-06-04T08:29:00,75.0,97.8,98.8,103.0,72.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00089-03,BEN00089,2026-06-18T08:30:00,75.8,97.6,98.8,104.0,72.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00089-04,BEN00089,2026-07-02T08:31:00,76.8,97.4,98.7,105.0,73.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00089-05,BEN00089,2026-07-16T08:32:00,77.6,97.2,98.6,106.0,73.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00089-06,BEN00089,2026-07-30T08:33:00,78.5,97.0,98.6,107.0,74.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00090-01,BEN00090,2026-05-21T08:29:00,77.0,99.0,98.1,108.0,72.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00090-02,BEN00090,2026-06-04T08:30:00,78.0,98.8,98.1,109.0,72.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00090-03,BEN00090,2026-06-18T08:31:00,78.8,98.6,98.0,110.0,72.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00090-04,BEN00090,2026-07-02T08:32:00,79.8,98.4,97.9,111.0,73.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00090-05,BEN00090,2026-07-16T08:33:00,80.6,98.2,97.9,112.0,73.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00090-06,BEN00090,2026-07-30T08:34:00,81.5,98.0,98.0,113.0,74.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00091-01,BEN00091,2026-05-21T08:30:00,79.0,97.0,100.4,125.0,78.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00091-02,BEN00091,2026-06-04T08:31:00,80.0,96.8,100.3,126.0,78.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00091-03,BEN00091,2026-06-18T08:32:00,80.8,96.6,100.2,127.0,78.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00091-04,BEN00091,2026-07-02T08:33:00,81.8,96.4,100.2,128.0,79.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00091-05,BEN00091,2026-07-16T08:34:00,82.6,96.2,100.3,129.0,79.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00091-06,BEN00091,2026-07-30T08:35:00,83.5,96.0,100.4,130.0,80.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00092-01,BEN00092,2026-05-21T08:31:00,73.0,96.0,98.6,97.0,74.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00092-02,BEN00092,2026-06-04T08:32:00,74.0,95.8,98.5,98.0,74.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00092-03,BEN00092,2026-06-18T08:33:00,74.8,95.6,98.5,99.0,74.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00092-04,BEN00092,2026-07-02T08:34:00,75.8,95.4,98.6,100.0,75.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00092-05,BEN00092,2026-07-16T08:35:00,76.6,95.2,98.7,101.0,75.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00092-06,BEN00092,2026-07-30T08:36:00,77.5,95.0,98.7,102.0,76.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00093-01,BEN00093,2026-05-21T08:32:00,93.0,96.0,98.0,107.0,71.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00093-02,BEN00093,2026-06-04T08:33:00,94.0,95.8,98.0,108.0,71.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00093-03,BEN00093,2026-06-18T08:34:00,94.8,95.6,98.1,109.0,71.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00093-04,BEN00093,2026-07-02T08:35:00,95.8,95.4,98.2,110.0,72.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00093-05,BEN00093,2026-07-16T08:36:00,96.6,95.2,98.2,111.0,72.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00093-06,BEN00093,2026-07-30T08:37:00,97.5,95.0,98.1,112.0,73.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00094-01,BEN00094,2026-05-21T08:33:00,94.0,92.0,97.9,95.0,65.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00094-02,BEN00094,2026-06-04T08:34:00,95.0,91.8,98.0,96.0,65.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00094-03,BEN00094,2026-06-18T08:35:00,95.8,91.6,98.1,97.0,65.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00094-04,BEN00094,2026-07-02T08:36:00,96.8,91.4,98.1,98.0,66.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00094-05,BEN00094,2026-07-16T08:37:00,97.6,91.2,98.0,99.0,66.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00094-06,BEN00094,2026-07-30T08:38:00,98.5,91.0,97.9,100.0,67.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00095-01,BEN00095,2026-05-21T08:34:00,72.0,99.0,98.3,95.0,71.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00095-02,BEN00095,2026-06-04T08:35:00,73.0,98.8,98.4,96.0,71.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00095-03,BEN00095,2026-06-18T08:36:00,73.8,98.6,98.4,97.0,71.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00095-04,BEN00095,2026-07-02T08:37:00,74.8,98.4,98.3,98.0,72.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00095-05,BEN00095,2026-07-16T08:38:00,75.6,98.2,98.2,99.0,72.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00095-06,BEN00095,2026-07-30T08:39:00,76.5,98.0,98.2,100.0,73.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00096-01,BEN00096,2026-05-21T08:35:00,68.0,98.0,98.2,113.0,64.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00096-02,BEN00096,2026-06-04T08:36:00,69.0,97.8,98.2,114.0,64.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00096-03,BEN00096,2026-06-18T08:37:00,69.8,97.6,98.1,115.0,64.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00096-04,BEN00096,2026-07-02T08:38:00,70.8,97.4,98.0,116.0,65.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00096-05,BEN00096,2026-07-16T08:39:00,71.6,97.2,98.0,117.0,65.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00096-06,BEN00096,2026-07-30T08:40:00,72.5,97.0,98.0,118.0,66.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00097-01,BEN00097,2026-05-21T08:36:00,71.0,97.0,98.3,105.0,71.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00097-02,BEN00097,2026-06-04T08:37:00,72.0,96.8,98.2,106.0,71.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00097-03,BEN00097,2026-06-18T08:38:00,72.8,96.6,98.1,107.0,71.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00097-04,BEN00097,2026-07-02T08:39:00,73.8,96.4,98.1,108.0,72.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00097-05,BEN00097,2026-07-16T08:40:00,74.6,96.2,98.1,109.0,72.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00097-06,BEN00097,2026-07-30T08:41:00,75.5,96.0,98.3,110.0,73.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00098-01,BEN00098,2026-05-21T08:37:00,66.0,97.0,98.4,108.0,72.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00098-02,BEN00098,2026-06-04T08:38:00,67.0,96.8,98.3,109.0,72.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00098-03,BEN00098,2026-06-18T08:39:00,67.8,96.6,98.3,110.0,72.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00098-04,BEN00098,2026-07-02T08:40:00,68.8,96.4,98.3,111.0,73.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00098-05,BEN00098,2026-07-16T08:41:00,69.6,96.2,98.5,112.0,73.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00098-06,BEN00098,2026-07-30T08:42:00,70.5,96.0,98.5,113.0,74.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00099-01,BEN00099,2026-05-21T08:38:00,77.0,98.0,98.1,115.0,74.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00099-02,BEN00099,2026-06-04T08:39:00,78.0,97.8,98.1,116.0,74.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00099-03,BEN00099,2026-06-18T08:40:00,78.8,97.6,98.1,117.0,74.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00099-04,BEN00099,2026-07-02T08:41:00,79.8,97.4,98.3,118.0,75.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00099-05,BEN00099,2026-07-16T08:42:00,80.6,97.2,98.3,119.0,75.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00099-06,BEN00099,2026-07-30T08:43:00,81.5,97.0,98.3,120.0,76.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00100-01,BEN00100,2026-05-21T08:39:00,76.0,97.0,100.1,97.0,62.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00100-02,BEN00100,2026-06-04T08:40:00,77.0,96.8,100.1,98.0,62.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00100-03,BEN00100,2026-06-18T08:41:00,77.8,96.6,100.3,99.0,62.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00100-04,BEN00100,2026-07-02T08:42:00,78.8,96.4,100.3,100.0,63.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00100-05,BEN00100,2026-07-16T08:43:00,79.6,96.2,100.3,101.0,63.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00100-06,BEN00100,2026-07-30T08:44:00,80.5,96.0,100.2,102.0,64.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00101-01,BEN00101,2026-05-21T08:40:00,76.0,97.0,97.8,110.0,54.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00101-02,BEN00101,2026-06-04T08:41:00,77.0,96.8,98.0,111.0,54.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00101-03,BEN00101,2026-06-18T08:42:00,77.8,96.6,98.0,112.0,54.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00101-04,BEN00101,2026-07-02T08:43:00,78.8,96.4,98.0,113.0,55.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00101-05,BEN00101,2026-07-16T08:44:00,79.6,96.2,97.9,114.0,55.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00101-06,BEN00101,2026-07-30T08:45:00,80.5,96.0,97.8,115.0,56.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00102-01,BEN00102,2026-05-21T08:41:00,75.0,97.0,98.5,114.0,72.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00102-02,BEN00102,2026-06-04T08:42:00,76.0,96.8,98.5,115.0,72.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00102-03,BEN00102,2026-06-18T08:43:00,76.8,96.6,98.5,116.0,72.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00102-04,BEN00102,2026-07-02T08:44:00,77.8,96.4,98.4,117.0,73.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00102-05,BEN00102,2026-07-16T08:45:00,78.6,96.2,98.3,118.0,73.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00102-06,BEN00102,2026-07-30T08:46:00,79.5,96.0,98.3,119.0,74.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00103-01,BEN00103,2026-05-21T08:42:00,68.0,97.0,98.2,106.0,68.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00103-02,BEN00103,2026-06-04T08:43:00,69.0,96.8,98.2,107.0,68.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00103-03,BEN00103,2026-06-18T08:44:00,69.8,96.6,98.1,108.0,68.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00103-04,BEN00103,2026-07-02T08:45:00,70.8,96.4,98.0,109.0,69.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00103-05,BEN00103,2026-07-16T08:46:00,71.6,96.2,98.0,110.0,69.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00103-06,BEN00103,2026-07-30T08:47:00,72.5,96.0,98.1,111.0,70.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00104-01,BEN00104,2026-05-21T08:43:00,79.0,98.0,98.7,126.0,61.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00104-02,BEN00104,2026-06-04T08:44:00,80.0,97.8,98.6,127.0,61.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00104-03,BEN00104,2026-06-18T08:45:00,80.8,97.6,98.5,128.0,61.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00104-04,BEN00104,2026-07-02T08:46:00,81.8,97.4,98.5,129.0,62.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00104-05,BEN00104,2026-07-16T08:47:00,82.6,97.2,98.6,130.0,62.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00104-06,BEN00104,2026-07-30T08:48:00,83.5,97.0,98.7,131.0,63.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00105-01,BEN00105,2026-05-21T08:44:00,73.0,97.0,98.2,102.0,69.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00105-02,BEN00105,2026-06-04T08:45:00,74.0,96.8,98.1,103.0,69.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00105-03,BEN00105,2026-06-18T08:46:00,74.8,96.6,98.1,104.0,69.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00105-04,BEN00105,2026-07-02T08:47:00,75.8,96.4,98.2,105.0,70.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00105-05,BEN00105,2026-07-16T08:48:00,76.6,96.2,98.3,106.0,70.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00105-06,BEN00105,2026-07-30T08:49:00,77.5,96.0,98.3,107.0,71.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00106-01,BEN00106,2026-05-21T08:45:00,72.0,98.0,98.0,107.0,72.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00106-02,BEN00106,2026-06-04T08:46:00,73.0,97.8,98.0,108.0,72.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00106-03,BEN00106,2026-06-18T08:47:00,73.8,97.6,98.1,109.0,72.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00106-04,BEN00106,2026-07-02T08:48:00,74.8,97.4,98.2,110.0,73.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00106-05,BEN00106,2026-07-16T08:49:00,75.6,97.2,98.2,111.0,73.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00106-06,BEN00106,2026-07-30T08:50:00,76.5,97.0,98.1,112.0,74.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00107-01,BEN00107,2026-05-21T08:46:00,76.0,97.0,98.5,105.0,73.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00107-02,BEN00107,2026-06-04T08:47:00,77.0,96.8,98.6,106.0,73.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00107-03,BEN00107,2026-06-18T08:48:00,77.8,96.6,98.7,107.0,73.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00107-04,BEN00107,2026-07-02T08:49:00,78.8,96.4,98.7,108.0,74.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00107-05,BEN00107,2026-07-16T08:50:00,79.6,96.2,98.6,109.0,74.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00107-06,BEN00107,2026-07-30T08:51:00,80.5,96.0,98.5,110.0,75.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00108-01,BEN00108,2026-05-21T08:47:00,74.0,96.0,98.2,109.0,61.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00108-02,BEN00108,2026-06-04T08:48:00,75.0,95.8,98.3,110.0,61.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00108-03,BEN00108,2026-06-18T08:49:00,75.8,95.6,98.3,111.0,61.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00108-04,BEN00108,2026-07-02T08:50:00,76.8,95.4,98.2,112.0,62.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00108-05,BEN00108,2026-07-16T08:51:00,77.6,95.2,98.1,113.0,62.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00108-06,BEN00108,2026-07-30T08:52:00,78.5,95.0,98.1,114.0,63.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00109-01,BEN00109,2026-05-21T08:48:00,75.0,98.0,98.2,100.0,74.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00109-02,BEN00109,2026-06-04T08:49:00,76.0,97.8,98.2,101.0,74.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00109-03,BEN00109,2026-06-18T08:50:00,76.8,97.6,98.1,102.0,74.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00109-04,BEN00109,2026-07-02T08:51:00,77.8,97.4,98.0,103.0,75.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00109-05,BEN00109,2026-07-16T08:52:00,78.6,97.2,98.0,104.0,75.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00109-06,BEN00109,2026-07-30T08:53:00,79.5,97.0,98.1,105.0,76.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00110-01,BEN00110,2026-05-21T08:49:00,77.0,96.0,98.7,118.0,70.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00110-02,BEN00110,2026-06-04T08:50:00,78.0,95.8,98.6,119.0,70.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00110-03,BEN00110,2026-06-18T08:51:00,78.8,95.6,98.5,120.0,70.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00110-04,BEN00110,2026-07-02T08:52:00,79.8,95.4,98.5,121.0,71.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00110-05,BEN00110,2026-07-16T08:53:00,80.6,95.2,98.6,122.0,71.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00110-06,BEN00110,2026-07-30T08:54:00,81.5,95.0,98.7,123.0,72.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00111-01,BEN00111,2026-05-21T08:50:00,73.0,96.0,98.9,128.0,57.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00111-02,BEN00111,2026-06-04T08:51:00,74.0,95.8,98.8,129.0,57.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00111-03,BEN00111,2026-06-18T08:52:00,74.8,95.6,98.8,130.0,57.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00111-04,BEN00111,2026-07-02T08:53:00,75.8,95.4,98.9,131.0,58.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00111-05,BEN00111,2026-07-16T08:54:00,76.6,95.2,99.0,132.0,58.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00111-06,BEN00111,2026-07-30T08:55:00,77.5,95.0,99.0,133.0,59.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00112-01,BEN00112,2026-05-21T08:51:00,70.0,96.0,98.1,121.0,79.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00112-02,BEN00112,2026-06-04T08:52:00,71.0,95.8,98.1,122.0,79.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00112-03,BEN00112,2026-06-18T08:53:00,71.8,95.6,98.2,123.0,79.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00112-04,BEN00112,2026-07-02T08:54:00,72.8,95.4,98.3,124.0,80.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00112-05,BEN00112,2026-07-16T08:55:00,73.6,95.2,98.3,125.0,80.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00112-06,BEN00112,2026-07-30T08:56:00,74.5,95.0,98.2,126.0,81.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00113-01,BEN00113,2026-05-21T08:52:00,66.0,96.0,98.2,116.0,70.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00113-02,BEN00113,2026-06-04T08:53:00,67.0,95.8,98.3,117.0,70.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00113-03,BEN00113,2026-06-18T08:54:00,67.8,95.6,98.4,118.0,70.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00113-04,BEN00113,2026-07-02T08:55:00,68.8,95.4,98.4,119.0,71.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00113-05,BEN00113,2026-07-16T08:56:00,69.6,95.2,98.3,120.0,71.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00113-06,BEN00113,2026-07-30T08:57:00,70.5,95.0,98.2,121.0,72.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00114-01,BEN00114,2026-05-21T08:53:00,70.0,97.0,98.5,101.0,78.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00114-02,BEN00114,2026-06-04T08:54:00,71.0,96.8,98.6,102.0,78.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00114-03,BEN00114,2026-06-18T08:55:00,71.8,96.6,98.6,103.0,78.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00114-04,BEN00114,2026-07-02T08:56:00,72.8,96.4,98.5,104.0,79.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00114-05,BEN00114,2026-07-16T08:57:00,73.6,96.2,98.4,105.0,79.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00114-06,BEN00114,2026-07-30T08:58:00,74.5,96.0,98.4,106.0,80.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00115-01,BEN00115,2026-05-21T08:54:00,81.0,95.0,98.6,108.0,70.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00115-02,BEN00115,2026-06-04T08:55:00,82.0,94.8,98.6,109.0,70.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00115-03,BEN00115,2026-06-18T08:56:00,82.8,94.6,98.5,110.0,70.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00115-04,BEN00115,2026-07-02T08:57:00,83.8,94.4,98.4,111.0,71.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00115-05,BEN00115,2026-07-16T08:58:00,84.6,94.2,98.4,112.0,71.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00115-06,BEN00115,2026-07-30T08:59:00,85.5,94.0,98.5,113.0,72.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00116-01,BEN00116,2026-05-21T08:55:00,71.0,98.0,98.7,110.0,86.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00116-02,BEN00116,2026-06-04T08:56:00,72.0,97.8,98.6,111.0,86.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00116-03,BEN00116,2026-06-18T08:57:00,72.8,97.6,98.5,112.0,86.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00116-04,BEN00116,2026-07-02T08:58:00,73.8,97.4,98.5,113.0,87.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00116-05,BEN00116,2026-07-16T08:59:00,74.6,97.2,98.6,114.0,87.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00116-06,BEN00116,2026-07-30T08:00:00,75.5,97.0,98.7,115.0,88.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00117-01,BEN00117,2026-05-21T08:56:00,88.0,96.0,98.6,127.0,58.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00117-02,BEN00117,2026-06-04T08:57:00,89.0,95.8,98.5,128.0,58.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00117-03,BEN00117,2026-06-18T08:58:00,89.8,95.6,98.5,129.0,58.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00117-04,BEN00117,2026-07-02T08:59:00,90.8,95.4,98.6,130.0,59.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00117-05,BEN00117,2026-07-16T08:00:00,91.6,95.2,98.7,131.0,59.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00117-06,BEN00117,2026-07-30T08:01:00,92.5,95.0,98.7,132.0,60.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00118-01,BEN00118,2026-05-21T08:57:00,81.0,97.0,98.5,114.0,65.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00118-02,BEN00118,2026-06-04T08:58:00,82.0,96.8,98.5,115.0,65.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00118-03,BEN00118,2026-06-18T08:59:00,82.8,96.6,98.6,116.0,65.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00118-04,BEN00118,2026-07-02T08:00:00,83.8,96.4,98.7,117.0,66.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00118-05,BEN00118,2026-07-16T08:01:00,84.6,96.2,98.7,118.0,66.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00118-06,BEN00118,2026-07-30T08:02:00,85.5,96.0,98.7,119.0,67.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00119-01,BEN00119,2026-05-21T08:58:00,69.0,92.0,98.2,118.0,73.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00119-02,BEN00119,2026-06-04T08:59:00,70.0,91.8,98.3,119.0,73.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00119-03,BEN00119,2026-06-18T08:00:00,70.8,91.6,98.4,120.0,73.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00119-04,BEN00119,2026-07-02T08:01:00,71.8,91.4,98.4,121.0,74.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00119-05,BEN00119,2026-07-16T08:02:00,72.6,91.2,98.4,122.0,74.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00119-06,BEN00119,2026-07-30T08:03:00,73.5,91.0,98.2,123.0,75.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00120-01,BEN00120,2026-05-21T08:59:00,82.0,98.0,98.2,112.0,74.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00120-02,BEN00120,2026-06-04T08:00:00,83.0,97.8,98.3,113.0,74.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00120-03,BEN00120,2026-06-18T08:01:00,83.8,97.6,98.3,114.0,74.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00120-04,BEN00120,2026-07-02T08:02:00,84.8,97.4,98.3,115.0,75.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00120-05,BEN00120,2026-07-16T08:03:00,85.6,97.2,98.1,116.0,75.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00120-06,BEN00120,2026-07-30T08:04:00,86.5,97.0,98.1,117.0,76.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00121-01,BEN00121,2026-05-21T08:00:00,79.0,96.0,98.2,100.0,51.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00121-02,BEN00121,2026-06-04T08:01:00,80.0,95.8,98.2,101.0,51.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00121-03,BEN00121,2026-06-18T08:02:00,80.8,95.6,98.2,102.0,51.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00121-04,BEN00121,2026-07-02T08:03:00,81.8,95.4,98.0,103.0,52.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00121-05,BEN00121,2026-07-16T08:04:00,82.6,95.2,98.0,104.0,52.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00121-06,BEN00121,2026-07-30T08:05:00,83.5,95.0,98.0,105.0,53.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00122-01,BEN00122,2026-05-21T08:01:00,83.0,97.0,98.1,106.0,77.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00122-02,BEN00122,2026-06-04T08:02:00,84.0,96.8,98.1,107.0,77.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00122-03,BEN00122,2026-06-18T08:03:00,84.8,96.6,97.9,108.0,77.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00122-04,BEN00122,2026-07-02T08:04:00,85.8,96.4,97.9,109.0,78.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00122-05,BEN00122,2026-07-16T08:05:00,86.6,96.2,97.9,110.0,78.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00122-06,BEN00122,2026-07-30T08:06:00,87.5,96.0,98.0,111.0,79.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00123-01,BEN00123,2026-05-21T08:02:00,76.0,97.0,98.5,116.0,68.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00123-02,BEN00123,2026-06-04T08:03:00,77.0,96.8,98.3,117.0,68.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00123-03,BEN00123,2026-06-18T08:04:00,77.8,96.6,98.3,118.0,68.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00123-04,BEN00123,2026-07-02T08:05:00,78.8,96.4,98.3,119.0,69.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00123-05,BEN00123,2026-07-16T08:06:00,79.6,96.2,98.4,120.0,69.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00123-06,BEN00123,2026-07-30T08:07:00,80.5,96.0,98.5,121.0,70.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00124-01,BEN00124,2026-05-21T08:03:00,71.0,97.0,98.0,95.0,63.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00124-02,BEN00124,2026-06-04T08:04:00,72.0,96.8,98.0,96.0,63.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00124-03,BEN00124,2026-06-18T08:05:00,72.8,96.6,98.0,97.0,63.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00124-04,BEN00124,2026-07-02T08:06:00,73.8,96.4,98.1,98.0,64.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00124-05,BEN00124,2026-07-16T08:07:00,74.6,96.2,98.2,99.0,64.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00124-06,BEN00124,2026-07-30T08:08:00,75.5,96.0,98.2,100.0,65.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00125-01,BEN00125,2026-05-21T08:04:00,82.0,98.0,97.8,101.0,69.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00125-02,BEN00125,2026-06-04T08:05:00,83.0,97.8,97.8,102.0,69.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00125-03,BEN00125,2026-06-18T08:06:00,83.8,97.6,97.9,103.0,69.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00125-04,BEN00125,2026-07-02T08:07:00,84.8,97.4,98.0,104.0,70.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00125-05,BEN00125,2026-07-16T08:08:00,85.6,97.2,98.0,105.0,70.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00125-06,BEN00125,2026-07-30T08:09:00,86.5,97.0,97.9,106.0,71.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00126-01,BEN00126,2026-05-21T08:05:00,79.0,97.0,98.1,127.0,72.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00126-02,BEN00126,2026-06-04T08:06:00,80.0,96.8,98.2,128.0,72.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00126-03,BEN00126,2026-06-18T08:07:00,80.8,96.6,98.3,129.0,72.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00126-04,BEN00126,2026-07-02T08:08:00,81.8,96.4,98.3,130.0,73.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00126-05,BEN00126,2026-07-16T08:09:00,82.6,96.2,98.2,131.0,73.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00126-06,BEN00126,2026-07-30T08:10:00,83.5,96.0,98.1,132.0,74.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00127-01,BEN00127,2026-05-21T08:06:00,74.0,97.0,98.2,108.0,69.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00127-02,BEN00127,2026-06-04T08:07:00,75.0,96.8,98.3,109.0,69.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00127-03,BEN00127,2026-06-18T08:08:00,75.8,96.6,98.3,110.0,69.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00127-04,BEN00127,2026-07-02T08:09:00,76.8,96.4,98.2,111.0,70.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00127-05,BEN00127,2026-07-16T08:10:00,77.6,96.2,98.1,112.0,70.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00127-06,BEN00127,2026-07-30T08:11:00,78.5,96.0,98.1,113.0,71.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00128-01,BEN00128,2026-05-21T08:07:00,77.0,98.0,98.7,121.0,65.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00128-02,BEN00128,2026-06-04T08:08:00,78.0,97.8,98.7,122.0,65.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00128-03,BEN00128,2026-06-18T08:09:00,78.8,97.6,98.6,123.0,65.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00128-04,BEN00128,2026-07-02T08:10:00,79.8,97.4,98.5,124.0,66.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00128-05,BEN00128,2026-07-16T08:11:00,80.6,97.2,98.5,125.0,66.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00128-06,BEN00128,2026-07-30T08:12:00,81.5,97.0,98.6,126.0,67.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00129-01,BEN00129,2026-05-21T08:08:00,81.0,98.0,98.3,119.0,64.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00129-02,BEN00129,2026-06-04T08:09:00,82.0,97.8,98.2,120.0,64.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00129-03,BEN00129,2026-06-18T08:10:00,82.8,97.6,98.1,121.0,64.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00129-04,BEN00129,2026-07-02T08:11:00,83.8,97.4,98.1,122.0,65.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00129-05,BEN00129,2026-07-16T08:12:00,84.6,97.2,98.2,123.0,65.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00129-06,BEN00129,2026-07-30T08:13:00,85.5,97.0,98.3,124.0,66.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00130-01,BEN00130,2026-05-21T08:09:00,69.0,98.0,98.4,104.0,73.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00130-02,BEN00130,2026-06-04T08:10:00,70.0,97.8,98.3,105.0,73.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00130-03,BEN00130,2026-06-18T08:11:00,70.8,97.6,98.3,106.0,73.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00130-04,BEN00130,2026-07-02T08:12:00,71.8,97.4,98.4,107.0,74.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00130-05,BEN00130,2026-07-16T08:13:00,72.6,97.2,98.5,108.0,74.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00130-06,BEN00130,2026-07-30T08:14:00,73.5,97.0,98.5,109.0,75.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00131-01,BEN00131,2026-05-21T08:10:00,84.0,97.0,98.0,116.0,77.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00131-02,BEN00131,2026-06-04T08:11:00,85.0,96.8,98.0,117.0,77.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00131-03,BEN00131,2026-06-18T08:12:00,85.8,96.6,98.1,118.0,77.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00131-04,BEN00131,2026-07-02T08:13:00,86.8,96.4,98.2,119.0,78.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00131-05,BEN00131,2026-07-16T08:14:00,87.6,96.2,98.2,120.0,78.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00131-06,BEN00131,2026-07-30T08:15:00,88.5,96.0,98.1,121.0,79.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00132-01,BEN00132,2026-05-21T08:11:00,79.0,97.0,97.8,101.0,77.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00132-02,BEN00132,2026-06-04T08:12:00,80.0,96.8,97.9,102.0,77.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00132-03,BEN00132,2026-06-18T08:13:00,80.8,96.6,98.0,103.0,77.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00132-04,BEN00132,2026-07-02T08:14:00,81.8,96.4,98.0,104.0,78.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00132-05,BEN00132,2026-07-16T08:15:00,82.6,96.2,97.9,105.0,78.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00132-06,BEN00132,2026-07-30T08:16:00,83.5,96.0,97.8,106.0,79.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00133-01,BEN00133,2026-05-21T08:12:00,71.0,99.0,98.1,103.0,67.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00133-02,BEN00133,2026-06-04T08:13:00,72.0,98.8,98.2,104.0,67.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00133-03,BEN00133,2026-06-18T08:14:00,72.8,98.6,98.2,105.0,67.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00133-04,BEN00133,2026-07-02T08:15:00,73.8,98.4,98.1,106.0,68.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00133-05,BEN00133,2026-07-16T08:16:00,74.6,98.2,98.0,107.0,68.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00133-06,BEN00133,2026-07-30T08:17:00,75.5,98.0,98.0,108.0,69.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00134-01,BEN00134,2026-05-21T08:13:00,81.0,98.0,98.0,114.0,82.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00134-02,BEN00134,2026-06-04T08:14:00,82.0,97.8,98.0,115.0,82.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00134-03,BEN00134,2026-06-18T08:15:00,82.8,97.6,97.9,116.0,82.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00134-04,BEN00134,2026-07-02T08:16:00,83.8,97.4,97.8,117.0,83.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00134-05,BEN00134,2026-07-16T08:17:00,84.6,97.2,97.8,118.0,83.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00134-06,BEN00134,2026-07-30T08:18:00,85.5,97.0,97.9,119.0,84.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00135-01,BEN00135,2026-05-21T08:14:00,82.0,95.0,98.6,103.0,70.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00135-02,BEN00135,2026-06-04T08:15:00,83.0,94.8,98.5,104.0,70.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00135-03,BEN00135,2026-06-18T08:16:00,83.8,94.6,98.4,105.0,70.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00135-04,BEN00135,2026-07-02T08:17:00,84.8,94.4,98.4,106.0,71.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00135-05,BEN00135,2026-07-16T08:18:00,85.6,94.2,98.5,107.0,71.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00135-06,BEN00135,2026-07-30T08:19:00,86.5,94.0,98.6,108.0,72.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00136-01,BEN00136,2026-05-21T08:15:00,70.0,98.0,98.6,105.0,61.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00136-02,BEN00136,2026-06-04T08:16:00,71.0,97.8,98.5,106.0,61.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00136-03,BEN00136,2026-06-18T08:17:00,71.8,97.6,98.5,107.0,61.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00136-04,BEN00136,2026-07-02T08:18:00,72.8,97.4,98.6,108.0,62.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00136-05,BEN00136,2026-07-16T08:19:00,73.6,97.2,98.7,109.0,62.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00136-06,BEN00136,2026-07-30T08:20:00,74.5,97.0,98.7,110.0,63.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00137-01,BEN00137,2026-05-21T08:16:00,75.0,99.0,98.3,101.0,69.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00137-02,BEN00137,2026-06-04T08:17:00,76.0,98.8,98.3,102.0,69.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00137-03,BEN00137,2026-06-18T08:18:00,76.8,98.6,98.4,103.0,69.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00137-04,BEN00137,2026-07-02T08:19:00,77.8,98.4,98.5,104.0,70.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00137-05,BEN00137,2026-07-16T08:20:00,78.6,98.2,98.5,105.0,70.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00137-06,BEN00137,2026-07-30T08:21:00,79.5,98.0,98.4,106.0,71.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00138-01,BEN00138,2026-05-21T08:17:00,80.0,97.0,98.5,110.0,62.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00138-02,BEN00138,2026-06-04T08:18:00,81.0,96.8,98.6,111.0,62.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00138-03,BEN00138,2026-06-18T08:19:00,81.8,96.6,98.7,112.0,62.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00138-04,BEN00138,2026-07-02T08:20:00,82.8,96.4,98.7,113.0,63.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00138-05,BEN00138,2026-07-16T08:21:00,83.6,96.2,98.6,114.0,63.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00138-06,BEN00138,2026-07-30T08:22:00,84.5,96.0,98.5,115.0,64.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00139-01,BEN00139,2026-05-21T08:18:00,76.0,98.0,98.2,119.0,67.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00139-02,BEN00139,2026-06-04T08:19:00,77.0,97.8,98.3,120.0,67.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00139-03,BEN00139,2026-06-18T08:20:00,77.8,97.6,98.3,121.0,67.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00139-04,BEN00139,2026-07-02T08:21:00,78.8,97.4,98.2,122.0,68.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00139-05,BEN00139,2026-07-16T08:22:00,79.6,97.2,98.1,123.0,68.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00139-06,BEN00139,2026-07-30T08:23:00,80.5,97.0,98.1,124.0,69.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00140-01,BEN00140,2026-05-21T08:19:00,99.0,98.0,98.7,111.0,59.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00140-02,BEN00140,2026-06-04T08:20:00,100.0,97.8,98.7,112.0,59.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00140-03,BEN00140,2026-06-18T08:21:00,100.8,97.6,98.6,113.0,59.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00140-04,BEN00140,2026-07-02T08:22:00,101.8,97.4,98.5,114.0,60.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00140-05,BEN00140,2026-07-16T08:23:00,102.6,97.2,98.5,115.0,60.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00140-06,BEN00140,2026-07-30T08:24:00,103.5,97.0,98.5,116.0,61.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00141-01,BEN00141,2026-05-21T08:20:00,81.0,97.0,98.7,109.0,61.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00141-02,BEN00141,2026-06-04T08:21:00,82.0,96.8,98.6,110.0,61.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00141-03,BEN00141,2026-06-18T08:22:00,82.8,96.6,98.5,111.0,61.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00141-04,BEN00141,2026-07-02T08:23:00,83.8,96.4,98.5,112.0,62.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00141-05,BEN00141,2026-07-16T08:24:00,84.6,96.2,98.5,113.0,62.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00141-06,BEN00141,2026-07-30T08:25:00,85.5,96.0,98.7,114.0,63.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00142-01,BEN00142,2026-05-21T08:21:00,71.0,96.0,98.8,96.0,75.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00142-02,BEN00142,2026-06-04T08:22:00,72.0,95.8,98.7,97.0,75.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00142-03,BEN00142,2026-06-18T08:23:00,72.8,95.6,98.7,98.0,75.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00142-04,BEN00142,2026-07-02T08:24:00,73.8,95.4,98.7,99.0,76.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00142-05,BEN00142,2026-07-16T08:25:00,74.6,95.2,98.9,100.0,76.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00142-06,BEN00142,2026-07-30T08:26:00,75.5,95.0,98.9,101.0,77.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00143-01,BEN00143,2026-05-21T08:22:00,70.0,96.0,98.4,100.0,76.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00143-02,BEN00143,2026-06-04T08:23:00,71.0,95.8,98.4,101.0,76.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00143-03,BEN00143,2026-06-18T08:24:00,71.8,95.6,98.4,102.0,76.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00143-04,BEN00143,2026-07-02T08:25:00,72.8,95.4,98.6,103.0,77.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00143-05,BEN00143,2026-07-16T08:26:00,73.6,95.2,98.6,104.0,77.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00143-06,BEN00143,2026-07-30T08:27:00,74.5,95.0,98.6,105.0,78.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00144-01,BEN00144,2026-05-21T08:23:00,67.0,96.0,98.6,122.0,68.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00144-02,BEN00144,2026-06-04T08:24:00,68.0,95.8,98.6,123.0,68.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00144-03,BEN00144,2026-06-18T08:25:00,68.8,95.6,98.8,124.0,68.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00144-04,BEN00144,2026-07-02T08:26:00,69.8,95.4,98.8,125.0,69.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00144-05,BEN00144,2026-07-16T08:27:00,70.6,95.2,98.8,126.0,69.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00144-06,BEN00144,2026-07-30T08:28:00,71.5,95.0,98.7,127.0,70.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00145-01,BEN00145,2026-05-21T08:24:00,81.0,93.0,98.1,128.0,74.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00145-02,BEN00145,2026-06-04T08:25:00,82.0,92.8,98.3,129.0,74.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00145-03,BEN00145,2026-06-18T08:26:00,82.8,92.6,98.3,130.0,74.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00145-04,BEN00145,2026-07-02T08:27:00,83.8,92.4,98.3,131.0,75.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00145-05,BEN00145,2026-07-16T08:28:00,84.6,92.2,98.2,132.0,75.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00145-06,BEN00145,2026-07-30T08:29:00,85.5,92.0,98.1,133.0,76.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00146-01,BEN00146,2026-05-21T08:25:00,82.0,96.0,98.3,121.0,68.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00146-02,BEN00146,2026-06-04T08:26:00,83.0,95.8,98.3,122.0,68.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00146-03,BEN00146,2026-06-18T08:27:00,83.8,95.6,98.3,123.0,68.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00146-04,BEN00146,2026-07-02T08:28:00,84.8,95.4,98.2,124.0,69.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00146-05,BEN00146,2026-07-16T08:29:00,85.6,95.2,98.1,125.0,69.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00146-06,BEN00146,2026-07-30T08:30:00,86.5,95.0,98.1,126.0,70.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00147-01,BEN00147,2026-05-21T08:26:00,75.0,97.0,98.1,108.0,71.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00147-02,BEN00147,2026-06-04T08:27:00,76.0,96.8,98.1,109.0,71.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00147-03,BEN00147,2026-06-18T08:28:00,76.8,96.6,98.0,110.0,71.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00147-04,BEN00147,2026-07-02T08:29:00,77.8,96.4,97.9,111.0,72.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00147-05,BEN00147,2026-07-16T08:30:00,78.6,96.2,97.9,112.0,72.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00147-06,BEN00147,2026-07-30T08:31:00,79.5,96.0,98.0,113.0,73.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00148-01,BEN00148,2026-05-21T08:27:00,72.0,99.0,98.2,115.0,68.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00148-02,BEN00148,2026-06-04T08:28:00,73.0,98.8,98.1,116.0,68.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00148-03,BEN00148,2026-06-18T08:29:00,73.8,98.6,98.0,117.0,68.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00148-04,BEN00148,2026-07-02T08:30:00,74.8,98.4,98.0,118.0,69.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00148-05,BEN00148,2026-07-16T08:31:00,75.6,98.2,98.1,119.0,69.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00148-06,BEN00148,2026-07-30T08:32:00,76.5,98.0,98.2,120.0,70.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00149-01,BEN00149,2026-05-21T08:28:00,66.0,98.0,98.4,97.0,58.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00149-02,BEN00149,2026-06-04T08:29:00,67.0,97.8,98.3,98.0,58.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00149-03,BEN00149,2026-06-18T08:30:00,67.8,97.6,98.3,99.0,58.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00149-04,BEN00149,2026-07-02T08:31:00,68.8,97.4,98.4,100.0,59.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00149-05,BEN00149,2026-07-16T08:32:00,69.6,97.2,98.5,101.0,59.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00149-06,BEN00149,2026-07-30T08:33:00,70.5,97.0,98.5,102.0,60.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00150-01,BEN00150,2026-05-21T08:29:00,73.0,98.0,98.2,118.0,66.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00150-02,BEN00150,2026-06-04T08:30:00,74.0,97.8,98.2,119.0,66.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00150-03,BEN00150,2026-06-18T08:31:00,74.8,97.6,98.3,120.0,66.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00150-04,BEN00150,2026-07-02T08:32:00,75.8,97.4,98.4,121.0,67.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00150-05,BEN00150,2026-07-16T08:33:00,76.6,97.2,98.4,122.0,67.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00150-06,BEN00150,2026-07-30T08:34:00,77.5,97.0,98.3,123.0,68.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00151-01,BEN00151,2026-05-21T08:30:00,68.0,97.0,98.2,99.0,61.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00151-02,BEN00151,2026-06-04T08:31:00,69.0,96.8,98.3,100.0,61.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00151-03,BEN00151,2026-06-18T08:32:00,69.8,96.6,98.4,101.0,61.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00151-04,BEN00151,2026-07-02T08:33:00,70.8,96.4,98.4,102.0,62.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00151-05,BEN00151,2026-07-16T08:34:00,71.6,96.2,98.3,103.0,62.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00151-06,BEN00151,2026-07-30T08:35:00,72.5,96.0,98.2,104.0,63.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00152-01,BEN00152,2026-05-21T08:31:00,82.0,96.0,98.6,104.0,73.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00152-02,BEN00152,2026-06-04T08:32:00,83.0,95.8,98.7,105.0,73.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00152-03,BEN00152,2026-06-18T08:33:00,83.8,95.6,98.7,106.0,73.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00152-04,BEN00152,2026-07-02T08:34:00,84.8,95.4,98.6,107.0,74.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00152-05,BEN00152,2026-07-16T08:35:00,85.6,95.2,98.5,108.0,74.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00152-06,BEN00152,2026-07-30T08:36:00,86.5,95.0,98.5,109.0,75.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00153-01,BEN00153,2026-05-21T08:32:00,75.0,96.0,98.3,106.0,74.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00153-02,BEN00153,2026-06-04T08:33:00,76.0,95.8,98.3,107.0,74.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00153-03,BEN00153,2026-06-18T08:34:00,76.8,95.6,98.2,108.0,74.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00153-04,BEN00153,2026-07-02T08:35:00,77.8,95.4,98.1,109.0,75.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00153-05,BEN00153,2026-07-16T08:36:00,78.6,95.2,98.1,110.0,75.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00153-06,BEN00153,2026-07-30T08:37:00,79.5,95.0,98.2,111.0,76.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00154-01,BEN00154,2026-05-21T08:33:00,91.0,98.0,98.4,91.0,65.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00154-02,BEN00154,2026-06-04T08:34:00,92.0,97.8,98.3,92.0,65.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00154-03,BEN00154,2026-06-18T08:35:00,92.8,97.6,98.2,93.0,65.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00154-04,BEN00154,2026-07-02T08:36:00,93.8,97.4,98.2,94.0,66.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00154-05,BEN00154,2026-07-16T08:37:00,94.6,97.2,98.3,95.0,66.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00154-06,BEN00154,2026-07-30T08:38:00,95.5,97.0,98.4,96.0,67.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00155-01,BEN00155,2026-05-21T08:34:00,70.0,98.0,98.1,102.0,62.0,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00155-02,BEN00155,2026-06-04T08:35:00,71.0,97.8,98.0,103.0,62.4,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00155-03,BEN00155,2026-06-18T08:36:00,71.8,97.6,98.0,104.0,62.9,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00155-04,BEN00155,2026-07-02T08:37:00,72.8,97.4,98.1,105.0,63.3,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00155-05,BEN00155,2026-07-16T08:38:00,73.6,97.2,98.2,106.0,63.8,12,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00155-06,BEN00155,2026-07-30T08:39:00,74.5,97.0,98.2,107.0,64.2,12,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00156-01,BEN00156,2026-05-21T08:35:00,72.0,96.0,98.3,114.0,61.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00156-02,BEN00156,2026-06-04T08:36:00,73.0,95.8,98.3,115.0,61.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00156-03,BEN00156,2026-06-18T08:37:00,73.8,95.6,98.4,116.0,61.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00156-04,BEN00156,2026-07-02T08:38:00,74.8,95.4,98.5,117.0,62.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00156-05,BEN00156,2026-07-16T08:39:00,75.6,95.2,98.5,118.0,62.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00156-06,BEN00156,2026-07-30T08:40:00,76.5,95.0,98.4,119.0,63.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00157-01,BEN00157,2026-05-21T08:36:00,69.0,98.0,98.3,118.0,79.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00157-02,BEN00157,2026-06-04T08:37:00,70.0,97.8,98.4,119.0,79.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00157-03,BEN00157,2026-06-18T08:38:00,70.8,97.6,98.5,120.0,79.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00157-04,BEN00157,2026-07-02T08:39:00,71.8,97.4,98.5,121.0,80.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00157-05,BEN00157,2026-07-16T08:40:00,72.6,97.2,98.4,122.0,80.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00157-06,BEN00157,2026-07-30T08:41:00,73.5,97.0,98.3,123.0,81.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00158-01,BEN00158,2026-05-21T08:37:00,81.0,97.0,98.4,102.0,67.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00158-02,BEN00158,2026-06-04T08:38:00,82.0,96.8,98.5,103.0,67.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00158-03,BEN00158,2026-06-18T08:39:00,82.8,96.6,98.5,104.0,67.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00158-04,BEN00158,2026-07-02T08:40:00,83.8,96.4,98.4,105.0,68.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00158-05,BEN00158,2026-07-16T08:41:00,84.6,96.2,98.3,106.0,68.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00158-06,BEN00158,2026-07-30T08:42:00,85.5,96.0,98.3,107.0,69.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00159-01,BEN00159,2026-05-21T08:38:00,70.0,97.0,98.5,106.0,70.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00159-02,BEN00159,2026-06-04T08:39:00,71.0,96.8,98.5,107.0,70.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00159-03,BEN00159,2026-06-18T08:40:00,71.8,96.6,98.4,108.0,70.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00159-04,BEN00159,2026-07-02T08:41:00,72.8,96.4,98.3,109.0,71.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00159-05,BEN00159,2026-07-16T08:42:00,73.6,96.2,98.3,110.0,71.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00159-06,BEN00159,2026-07-30T08:43:00,74.5,96.0,98.4,111.0,72.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00160-01,BEN00160,2026-05-21T08:39:00,70.0,96.0,98.4,116.0,76.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00160-02,BEN00160,2026-06-04T08:40:00,71.0,95.8,98.3,117.0,76.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00160-03,BEN00160,2026-06-18T08:41:00,71.8,95.6,98.2,118.0,76.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00160-04,BEN00160,2026-07-02T08:42:00,72.8,95.4,98.2,119.0,77.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00160-05,BEN00160,2026-07-16T08:43:00,73.6,95.2,98.3,120.0,77.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00160-06,BEN00160,2026-07-30T08:44:00,74.5,95.0,98.4,121.0,78.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00161-01,BEN00161,2026-05-21T08:40:00,68.0,97.0,98.3,98.0,75.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00161-02,BEN00161,2026-06-04T08:41:00,69.0,96.8,98.2,99.0,75.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00161-03,BEN00161,2026-06-18T08:42:00,69.8,96.6,98.2,100.0,75.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00161-04,BEN00161,2026-07-02T08:43:00,70.8,96.4,98.3,101.0,76.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00161-05,BEN00161,2026-07-16T08:44:00,71.6,96.2,98.4,102.0,76.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00161-06,BEN00161,2026-07-30T08:45:00,72.5,96.0,98.4,103.0,77.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00162-01,BEN00162,2026-05-21T08:41:00,79.0,97.0,98.1,120.0,75.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00162-02,BEN00162,2026-06-04T08:42:00,80.0,96.8,98.1,121.0,75.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00162-03,BEN00162,2026-06-18T08:43:00,80.8,96.6,98.2,122.0,75.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00162-04,BEN00162,2026-07-02T08:44:00,81.8,96.4,98.3,123.0,76.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00162-05,BEN00162,2026-07-16T08:45:00,82.6,96.2,98.3,124.0,76.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00162-06,BEN00162,2026-07-30T08:46:00,83.5,96.0,98.3,125.0,77.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00163-01,BEN00163,2026-05-21T08:42:00,73.0,95.0,97.8,100.0,78.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00163-02,BEN00163,2026-06-04T08:43:00,74.0,94.8,97.9,101.0,78.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00163-03,BEN00163,2026-06-18T08:44:00,74.8,94.6,98.0,102.0,78.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00163-04,BEN00163,2026-07-02T08:45:00,75.8,94.4,98.0,103.0,79.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00163-05,BEN00163,2026-07-16T08:46:00,76.6,94.2,98.0,104.0,79.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00163-06,BEN00163,2026-07-30T08:47:00,77.5,94.0,97.8,105.0,80.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00164-01,BEN00164,2026-05-21T08:43:00,85.0,99.0,98.3,120.0,65.0,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00164-02,BEN00164,2026-06-04T08:44:00,86.0,98.8,98.4,121.0,65.4,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00164-03,BEN00164,2026-06-18T08:45:00,86.8,98.6,98.4,122.0,65.9,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00164-04,BEN00164,2026-07-02T08:46:00,87.8,98.4,98.4,123.0,66.3,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00164-05,BEN00164,2026-07-16T08:47:00,88.6,98.2,98.2,124.0,66.8,16,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00164-06,BEN00164,2026-07-30T08:48:00,89.5,98.0,98.2,125.0,67.2,16,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00165-01,BEN00165,2026-05-21T08:44:00,74.0,96.0,98.6,109.0,64.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00165-02,BEN00165,2026-06-04T08:45:00,75.0,95.8,98.6,110.0,64.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00165-03,BEN00165,2026-06-18T08:46:00,75.8,95.6,98.6,111.0,64.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00165-04,BEN00165,2026-07-02T08:47:00,76.8,95.4,98.4,112.0,65.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00165-05,BEN00165,2026-07-16T08:48:00,77.6,95.2,98.4,113.0,65.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00165-06,BEN00165,2026-07-30T08:49:00,78.5,95.0,98.4,114.0,66.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00166-01,BEN00166,2026-05-21T08:45:00,81.0,97.0,98.4,101.0,73.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00166-02,BEN00166,2026-06-04T08:46:00,82.0,96.8,98.4,102.0,73.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00166-03,BEN00166,2026-06-18T08:47:00,82.8,96.6,98.2,103.0,73.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00166-04,BEN00166,2026-07-02T08:48:00,83.8,96.4,98.2,104.0,74.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00166-05,BEN00166,2026-07-16T08:49:00,84.6,96.2,98.2,105.0,74.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00166-06,BEN00166,2026-07-30T08:50:00,85.5,96.0,98.3,106.0,75.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00167-01,BEN00167,2026-05-21T08:46:00,80.0,96.0,98.3,102.0,64.0,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00167-02,BEN00167,2026-06-04T08:47:00,81.0,95.8,98.1,103.0,64.4,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00167-03,BEN00167,2026-06-18T08:48:00,81.8,95.6,98.1,104.0,64.9,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00167-04,BEN00167,2026-07-02T08:49:00,82.8,95.4,98.1,105.0,65.3,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00167-05,BEN00167,2026-07-16T08:50:00,83.6,95.2,98.2,106.0,65.8,14,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00167-06,BEN00167,2026-07-30T08:51:00,84.5,95.0,98.3,107.0,66.2,14,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00168-01,BEN00168,2026-05-21T08:47:00,79.0,99.0,98.3,110.0,63.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00168-02,BEN00168,2026-06-04T08:48:00,80.0,98.8,98.3,111.0,63.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00168-03,BEN00168,2026-06-18T08:49:00,80.8,98.6,98.3,112.0,63.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00168-04,BEN00168,2026-07-02T08:50:00,81.8,98.4,98.4,113.0,64.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00168-05,BEN00168,2026-07-16T08:51:00,82.6,98.2,98.5,114.0,64.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00168-06,BEN00168,2026-07-30T08:52:00,83.5,98.0,98.5,115.0,65.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00169-01,BEN00169,2026-05-21T08:48:00,74.0,97.0,97.5,107.0,68.0,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00169-02,BEN00169,2026-06-04T08:49:00,75.0,96.8,97.5,108.0,68.4,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00169-03,BEN00169,2026-06-18T08:50:00,75.8,96.6,97.6,109.0,68.9,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00169-04,BEN00169,2026-07-02T08:51:00,76.8,96.4,97.7,110.0,69.3,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00169-05,BEN00169,2026-07-16T08:52:00,77.6,96.2,97.7,111.0,69.8,15,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00169-06,BEN00169,2026-07-30T08:53:00,78.5,96.0,97.6,112.0,70.2,15,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00170-01,BEN00170,2026-05-21T08:49:00,73.0,94.0,97.6,115.0,59.0,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00170-02,BEN00170,2026-06-04T08:50:00,74.0,93.8,97.7,116.0,59.4,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00170-03,BEN00170,2026-06-18T08:51:00,74.8,93.6,97.8,117.0,59.9,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00170-04,BEN00170,2026-07-02T08:52:00,75.8,93.4,97.8,118.0,60.3,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00170-05,BEN00170,2026-07-16T08:53:00,76.6,93.2,97.7,119.0,60.8,18,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00170-06,BEN00170,2026-07-30T08:54:00,77.5,93.0,97.6,120.0,61.2,18,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00171-01,BEN00171,2026-05-21T08:50:00,74.0,96.0,97.9,110.0,66.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00171-02,BEN00171,2026-06-04T08:51:00,75.0,95.8,98.0,111.0,66.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00171-03,BEN00171,2026-06-18T08:52:00,75.8,95.6,98.0,112.0,66.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00171-04,BEN00171,2026-07-02T08:53:00,76.8,95.4,97.9,113.0,67.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00171-05,BEN00171,2026-07-16T08:54:00,77.6,95.2,97.8,114.0,67.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00171-06,BEN00171,2026-07-30T08:55:00,78.5,95.0,97.8,115.0,68.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00172-01,BEN00172,2026-05-21T08:51:00,69.0,98.0,98.6,110.0,61.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00172-02,BEN00172,2026-06-04T08:52:00,70.0,97.8,98.6,111.0,61.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00172-03,BEN00172,2026-06-18T08:53:00,70.8,97.6,98.5,112.0,61.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00172-04,BEN00172,2026-07-02T08:54:00,71.8,97.4,98.4,113.0,62.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00172-05,BEN00172,2026-07-16T08:55:00,72.6,97.2,98.4,114.0,62.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00172-06,BEN00172,2026-07-30T08:56:00,73.5,97.0,98.5,115.0,63.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00173-01,BEN00173,2026-05-21T08:52:00,81.0,98.0,98.6,112.0,72.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00173-02,BEN00173,2026-06-04T08:53:00,82.0,97.8,98.5,113.0,72.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00173-03,BEN00173,2026-06-18T08:54:00,82.8,97.6,98.4,114.0,72.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00173-04,BEN00173,2026-07-02T08:55:00,83.8,97.4,98.4,115.0,73.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00173-05,BEN00173,2026-07-16T08:56:00,84.6,97.2,98.5,116.0,73.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00173-06,BEN00173,2026-07-30T08:57:00,85.5,97.0,98.6,117.0,74.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00174-01,BEN00174,2026-05-21T08:53:00,86.0,95.0,98.1,118.0,69.0,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00174-02,BEN00174,2026-06-04T08:54:00,87.0,94.8,98.0,119.0,69.4,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00174-03,BEN00174,2026-06-18T08:55:00,87.8,94.6,98.0,120.0,69.9,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00174-04,BEN00174,2026-07-02T08:56:00,88.8,94.4,98.1,121.0,70.3,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00174-05,BEN00174,2026-07-16T08:57:00,89.6,94.2,98.2,122.0,70.8,20,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00174-06,BEN00174,2026-07-30T08:58:00,90.5,94.0,98.2,123.0,71.2,20,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00175-01,BEN00175,2026-05-21T08:54:00,79.0,94.0,97.9,107.0,74.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00175-02,BEN00175,2026-06-04T08:55:00,80.0,93.8,97.9,108.0,74.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00175-03,BEN00175,2026-06-18T08:56:00,80.8,93.6,98.0,109.0,74.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00175-04,BEN00175,2026-07-02T08:57:00,81.8,93.4,98.1,110.0,75.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00175-05,BEN00175,2026-07-16T08:58:00,82.6,93.2,98.1,111.0,75.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00175-06,BEN00175,2026-07-30T08:59:00,83.5,93.0,98.0,112.0,76.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00176-01,BEN00176,2026-05-21T08:55:00,73.0,97.0,98.4,123.0,72.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00176-02,BEN00176,2026-06-04T08:56:00,74.0,96.8,98.5,124.0,72.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00176-03,BEN00176,2026-06-18T08:57:00,74.8,96.6,98.6,125.0,72.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00176-04,BEN00176,2026-07-02T08:58:00,75.8,96.4,98.6,126.0,73.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00176-05,BEN00176,2026-07-16T08:59:00,76.6,96.2,98.5,127.0,73.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00176-06,BEN00176,2026-07-30T08:00:00,77.5,96.0,98.4,128.0,74.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00177-01,BEN00177,2026-05-21T08:56:00,72.0,95.0,98.3,125.0,61.0,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00177-02,BEN00177,2026-06-04T08:57:00,73.0,94.8,98.4,126.0,61.4,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00177-03,BEN00177,2026-06-18T08:58:00,73.8,94.6,98.4,127.0,61.9,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00177-04,BEN00177,2026-07-02T08:59:00,74.8,94.4,98.3,128.0,62.3,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00177-05,BEN00177,2026-07-16T08:00:00,75.6,94.2,98.2,129.0,62.8,19,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00177-06,BEN00177,2026-07-30T08:01:00,76.5,94.0,98.2,130.0,63.2,19,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00178-01,BEN00178,2026-05-21T08:57:00,77.0,98.0,98.1,101.0,72.0,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00178-02,BEN00178,2026-06-04T08:58:00,78.0,97.8,98.1,102.0,72.4,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00178-03,BEN00178,2026-06-18T08:59:00,78.8,97.6,98.0,103.0,72.9,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00178-04,BEN00178,2026-07-02T08:00:00,79.8,97.4,97.9,104.0,73.3,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00178-05,BEN00178,2026-07-16T08:01:00,80.6,97.2,97.9,105.0,73.8,17,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00178-06,BEN00178,2026-07-30T08:02:00,81.5,97.0,98.0,106.0,74.2,17,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00179-01,BEN00179,2026-05-21T08:58:00,82.0,93.0,98.5,127.0,75.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00179-02,BEN00179,2026-06-04T08:59:00,83.0,92.8,98.4,128.0,75.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00179-03,BEN00179,2026-06-18T08:00:00,83.8,92.6,98.3,129.0,75.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00179-04,BEN00179,2026-07-02T08:01:00,84.8,92.4,98.3,130.0,76.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00179-05,BEN00179,2026-07-16T08:02:00,85.6,92.2,98.4,131.0,76.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00179-06,BEN00179,2026-07-30T08:03:00,86.5,92.0,98.5,132.0,77.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1
+VIT-BEN00180-01,BEN00180,2026-05-21T08:59:00,85.0,98.0,98.0,111.0,64.0,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00180-02,BEN00180,2026-06-04T08:00:00,86.0,97.8,97.9,112.0,64.4,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00180-03,BEN00180,2026-06-18T08:01:00,86.8,97.6,97.9,113.0,64.9,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00180-04,BEN00180,2026-07-02T08:02:00,87.8,97.4,98.0,114.0,65.3,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00180-05,BEN00180,2026-07-16T08:03:00,88.6,97.2,98.1,115.0,65.8,13,Acceptable,simulated_demo,Historical wearable-style demonstration reading,Light,1
+VIT-BEN00180-06,BEN00180,2026-07-30T08:04:00,89.5,97.0,98.1,116.0,66.2,13,Acceptable,simulated_demo,Simulated smartwatch reading for academic demonstration,Light,1

@@ -1,0 +1,6 @@
+﻿scheme,document_or_check,routing
+PMMVY,Identity document; beneficiary bank/post-office account; pregnancy registration or MCP/RCH evidence; category and exclusion verification,Patient upload -> ASHA verification -> official portal
+JSY,Pregnancy registration; eligibility/category evidence where applicable; institutional-delivery and facility details,ASHA/ANM verification
+JSSK,Pregnancy/service record and public-facility use,Facility entitlement workflow
+PMSMA,MCP/RCH card and gestational age,PMSMA clinic scheduling
+SUMAN,Maternal service record and designated public-facility linkage,Public facility and grievance workflow
